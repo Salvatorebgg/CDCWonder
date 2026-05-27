@@ -1,24 +1,11 @@
-Package: CDCWonderWorkbench
+Package: CDCWonderTutorial
 Type: Shiny
-Title: CDC WONDER 数据挖掘工作台
-Version: 0.1.0
+Title: CDC WONDER 交互式使用教程
+Version: 1.0.0
 Authors@R: person("Clinical Toolkit", role = c("aut", "cre"), email = "example@example.com")
-Description: 面向 CDC WONDER 公开聚合数据的 Shiny 研究工作台，覆盖官网数据包配置、本地上传、字段清洗、趋势和差异分析、图表表格、结果解释与论文模板导出。
+Description: 面向 CDC WONDER 官方网站的数据挖掘与下载教学 Shiny 应用。通过分步骤工作流、官方帮助链接和交付清单，指导用户在 CDC WONDER 平台完成查询、Results 表格、Chart 图表、Map 地图、Citation、Query Criteria、Save URL 和 API Options 归档。
 Encoding: UTF-8
 Depends: R (>= 4.1.0)
 Imports:
     shiny,
-    htmltools,
-    ggplot2,
-    scales,
-    jsonlite
-Suggests:
-    haven,
-    readxl,
-    patchwork,
-    ggrepel,
-    ragg,
-    viridis,
-    maps,
-    sf,
-    tigris
+    htmltools
