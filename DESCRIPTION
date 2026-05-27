@@ -1,0 +1,24 @@
+Package: CDCWonderWorkbench
+Type: Shiny
+Title: CDC WONDER 数据挖掘工作台
+Version: 0.1.0
+Authors@R: person("Clinical Toolkit", role = c("aut", "cre"), email = "example@example.com")
+Description: 面向 CDC WONDER 公开聚合数据的 Shiny 研究工作台，覆盖官网数据包配置、本地上传、字段清洗、趋势和差异分析、图表表格、结果解释与论文模板导出。
+Encoding: UTF-8
+Depends: R (>= 4.1.0)
+Imports:
+    shiny,
+    htmltools,
+    ggplot2,
+    scales,
+    jsonlite
+Suggests:
+    haven,
+    readxl,
+    patchwork,
+    ggrepel,
+    ragg,
+    viridis,
+    maps,
+    sf,
+    tigris

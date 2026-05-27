@@ -1,0 +1,13 @@
+.Rhistory
+.RData
+.Rproj.user/
+
+.qa-tmp/
+*.log
+
+__pycache__/
+.DS_Store
+Thumbs.db
+
+*.tmp
+*.temp

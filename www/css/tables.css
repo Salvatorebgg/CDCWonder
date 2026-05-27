@@ -1,0 +1,93 @@
+/* ═══════════════════════════════════════════════════════════
+   Tables — CDC WONDER Data Mining Workbench v3.0
+   Three-line table (compact, Basicpicture-aligned)
+   ═══════════════════════════════════════════════════════════ */
+
+/* ── Three-line Table (Clinical Standard) ────────────────── */
+.medical-table-container {
+  overflow-x: auto;
+  max-width: 100%;
+  border-radius: 8px;
+}
+
+.medical-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 12px;
+  font-family: var(--font);
+  background: #fff;
+}
+
+.medical-table caption {
+  font-size: 13px;
+  font-weight: 750;
+  color: var(--ink-heading);
+  padding: 8px 10px;
+  text-align: left;
+  caption-side: top;
+}
+
+.medical-table thead {
+  border-top: 2px solid var(--ink);
+  border-bottom: 1.5px solid var(--ink);
+}
+
+.medical-table thead th {
+  padding: 6px 8px;
+  font-weight: 750;
+  color: var(--ink-heading);
+  text-align: left;
+  background: #f7faf9;
+  white-space: nowrap;
+  font-size: 11.5px;
+}
+
+.medical-table tbody td {
+  padding: 5px 8px;
+  color: var(--text);
+  border-bottom: 1px solid var(--border);
+}
+
+.medical-table tbody tr:last-child {
+  border-bottom: 2px solid var(--ink);
+}
+
+.medical-table .col-numeric { text-align: right; font-family: var(--font-mono); font-size: 11px; }
+.medical-table .col-pvalue  { text-align: center; font-family: var(--font-mono); font-size: 11px; font-weight: 700; }
+.medical-table .col-method  { font-size: 10px; color: var(--text-muted); text-align: center; }
+
+.medical-table .row-total {
+  font-weight: 700;
+  background: rgba(247, 250, 248, 0.5);
+}
+
+.medical-table .row-variable-header {
+  background: #f7faf9;
+  font-weight: 750;
+}
+
+/* ── Table export toolbar ────────────────────────────────── */
+.table-toolbar {
+  display: flex;
+  gap: 5px;
+  flex-wrap: wrap;
+  align-items: center;
+  padding: 8px 0;
+}
+
+.table-toolbar .btn {
+  font-size: 11px;
+  min-height: 30px;
+  padding: 4px 10px;
+}
+
+/* ── P-value significance markers ────────────────────────── */
+.sig-mark { display: inline-block; margin-left: 2px; font-weight: 800; }
+.sig-star { color: var(--accent-red); }
+.sig-ns   { color: var(--text-muted); font-size: 10px; }
+
+/* ── Compact table wrap ──────────────────────────────────── */
+.compact-table-wrap {
+  overflow: auto;
+  max-width: 100%;
+}

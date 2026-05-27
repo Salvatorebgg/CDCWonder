@@ -1,0 +1,1149 @@
+﻿"row_id","year","month","state","county","age_group","sex","race","cause","deaths","population","crude_rate","adj_rate","rate_se","rate_ci_low","rate_ci_high","note","rate_per_100k","age_midpoint","suppressed","rate"
+1,2005,,"Maryland","Unknown","55-64 years","Male","Hispanic","Chronic liver disease and cirrhosis",134,683277,19.6,16.7,0.85,18,21.3,"",19.6,60,FALSE,16.7
+2,2011,,"Kentucky","Unknown","< 1 year","Male","Hispanic","Parkinson disease",38,1726392,2.2,1.9,0.18,1.9,2.6,"",2.2,0.5,FALSE,1.9
+3,2006,,"Connecticut","Unknown","45-54 years","Male","Hispanic","COVID-19",393,614549,63.9,54.4,1.61,60.8,67.1,"",63.9,50,FALSE,54.4
+4,2002,,"Nebraska","Unknown","15-24 years","Female","Hispanic","Cerebrovascular diseases",165,1171553,14.1,12,0.55,13,15.2,"",14.1,20,FALSE,12
+5,2017,,"Vermont","Unknown","35-44 years","Male","Hispanic","Diseases of heart",176,424011,41.5,35.3,1.56,38.4,44.6,"",41.5,40,FALSE,35.3
+7,2019,,"California","Unknown","35-44 years","Male","Hispanic","Nephritis",52,1382504,3.8,3.2,0.26,3.3,4.3,"",3.8,40,FALSE,3.2
+8,2008,,"New Jersey","Unknown","65-74 years","Male","Hispanic","COVID-19",380,232798,163.2,138.7,4.19,155,171.4,"",163.2,70,FALSE,138.7
+9,2015,,"West Virginia","Unknown","< 1 year","Female","Hispanic","COVID-19",73,612118,11.9,10.1,0.7,10.6,13.3,"",11.9,0.5,FALSE,10.1
+10,2010,,"North Dakota","Unknown","15-24 years","Male","Hispanic","Diabetes mellitus",46,672013,6.8,5.8,0.5,5.9,7.8,"",6.8,20,FALSE,5.8
+11,2003,,"Idaho","Unknown","55-64 years","Female","Hispanic","Malignant neoplasms",3732,1150587,324.4,275.7,2.65,319.2,329.6,"",324.4,60,FALSE,275.7
+12,2016,,"Florida","Unknown","35-44 years","Male","Hispanic","Alzheimer disease",11,144100,7.6,6.5,1.15,5.4,9.9,"",7.6,40,FALSE,6.5
+14,2005,,"Kentucky","Unknown","65-74 years","Male","Hispanic","Diabetes mellitus",1261,1720842,73.3,62.3,1.03,71.3,75.3,"",73.3,70,FALSE,62.3
+15,2001,,"Arkansas","Unknown","25-34 years","Female","Hispanic","Essential hypertension",44,1439825,3.1,2.6,0.23,2.6,3.5,"",3.1,30,FALSE,2.6
+16,2010,,"Indiana","Unknown","75-84 years","Male","Hispanic","Cerebrovascular diseases",3021,1793229,168.5,168.5,1.53,165.5,171.5,"",168.5,80,FALSE,168.5
+17,2020,,"Nevada","Unknown","85+ years","Female","Hispanic","Malignant neoplasms",4103,701836,584.6,584.6,4.56,575.7,593.6,"",584.6,90,FALSE,584.6
+18,2014,,"Vermont","Unknown","55-64 years","Male","Hispanic","Diseases of heart",249,78072,318.9,271.1,10.11,299.1,338.7,"",318.9,60,FALSE,271.1
+19,2011,,"New Jersey","Unknown","45-54 years","Male","Hispanic","Septicemia",21,222651,9.4,8,1.03,7.4,11.4,"",9.4,50,FALSE,8
+20,2016,,"Indiana","Unknown","1-4 years","Male","Hispanic","Malignant neoplasms",259,741813,34.9,29.7,1.08,32.8,37,"",34.9,2.5,FALSE,29.7
+21,2012,,"Oklahoma","Unknown","55-64 years","Male","Hispanic","Essential hypertension",143,991862,14.4,12.3,0.6,13.2,15.6,"",14.4,60,FALSE,12.3
+22,2004,,"North Carolina","Unknown","55-64 years","Male","Hispanic","Septicemia",42,202472,20.7,17.6,1.6,17.6,23.9,"",20.7,60,FALSE,17.6
+23,2014,,"Arkansas","Unknown","55-64 years","Male","Hispanic","Chronic liver disease and cirrhosis",208,1230153,16.9,14.4,0.59,15.8,18.1,"",16.9,60,FALSE,14.4
+24,2020,,"Delaware","Unknown","55-64 years","Female","Hispanic","Intentional self-harm",429,1907207,22.5,19.1,0.54,21.4,23.6,"",22.5,60,FALSE,19.1
+25,2013,,"Maine","Unknown","35-44 years","Female","Hispanic","Alzheimer disease",153,1695555,9,7.7,0.36,8.3,9.7,"",9,40,FALSE,7.7
+26,2020,,"North Carolina","Unknown","15-24 years","Female","Hispanic","Unintentional injury",88,851712,10.3,8.8,0.55,9.3,11.4,"",10.3,20,FALSE,8.8
+27,2010,,"South Dakota","Unknown","35-44 years","Male","Hispanic","Unintentional injury",144,1126859,12.8,10.9,0.53,11.7,13.8,"",12.8,40,FALSE,10.9
+28,2009,,"South Dakota","Unknown","35-44 years","Female","Hispanic","Septicemia",33,1202899,2.7,2.3,0.24,2.3,3.2,"",2.7,40,FALSE,2.3
+29,2003,,"Maryland","Unknown","15-24 years","Female","Hispanic","Diseases of heart",532,944311,56.3,47.9,1.22,53.9,58.7,"",56.3,20,FALSE,47.9
+30,2013,,"Georgia","Unknown","45-54 years","Female","Hispanic","Alzheimer disease",113,324913,34.8,29.6,1.64,31.6,38,"",34.8,50,FALSE,29.6
+31,2019,,"Minnesota","Unknown","55-64 years","Male","Hispanic","Malignant neoplasms",3240,1191703,271.9,231.1,2.39,267.2,276.6,"",271.9,60,FALSE,231.1
+32,2002,,"Virginia","Unknown","85+ years","Male","Hispanic","Unintentional injury",2984,1771173,168.5,168.5,1.54,165.5,171.5,"",168.5,90,FALSE,168.5
+33,2006,,"Minnesota","Unknown","85+ years","Female","Hispanic","Influenza and pneumonia",462,673468,68.6,68.6,1.6,65.5,71.7,"",68.6,90,FALSE,68.6
+34,1999,,"New Hampshire","Unknown","55-64 years","Female","Hispanic","Septicemia",378,1921652,19.7,16.7,0.51,18.7,20.7,"",19.7,60,FALSE,16.7
+35,2007,,"North Carolina","Unknown","85+ years","Male","Hispanic","Essential hypertension",52,152351,34.1,34.1,2.37,29.5,38.8,"",34.1,90,FALSE,34.1
+36,2013,,"Mississippi","Unknown","65-74 years","Male","American Indian/Alaska Native","Septicemia",151,562586,26.8,22.8,1.09,24.7,29,"",26.8,70,FALSE,22.8
+37,2014,,"Minnesota","Unknown","45-54 years","Female","Hispanic","Unintentional injury",645,1404306,45.9,39,0.9,44.2,47.7,"",45.9,50,FALSE,39
+38,2012,,"South Dakota","Unknown","25-34 years","Male","American Indian/Alaska Native","Diseases of heart",25,50650,49.4,42,4.94,39.7,59,"",49.4,30,FALSE,42
+39,1999,,"Washington","Unknown","35-44 years","Male","Hispanic","Influenza and pneumonia",92,1508772,6.1,5.2,0.32,5.5,6.7,"",6.1,40,FALSE,5.2
+40,2016,,"New York","Unknown","1-4 years","Female","Hispanic","Alzheimer disease",32,426976,7.5,6.4,0.66,6.2,8.8,"",7.5,2.5,FALSE,6.4
+41,2014,,"Colorado","Unknown","35-44 years","Male","Hispanic","Intentional self-harm",43,1586710,2.7,2.3,0.21,2.3,3.1,"",2.7,40,FALSE,2.3
+42,2015,,"Mississippi","Unknown","35-44 years","Male","Hispanic","Influenza and pneumonia",17,363660,4.7,4,0.57,3.6,5.8,"",4.7,40,FALSE,4
+43,2000,,"Arkansas","Unknown","55-64 years","Male","Hispanic","Essential hypertension",341,1900031,17.9,15.3,0.49,17,18.9,"",17.9,60,FALSE,15.3
+44,2006,,"Tennessee","Unknown","85+ years","Female","Hispanic","Intentional self-harm",652,1015539,64.2,64.2,1.26,61.7,66.7,"",64.2,90,FALSE,64.2
+45,2011,,"New Jersey","Unknown","< 1 year","Female","Hispanic","Alzheimer disease",33,445676,7.4,6.3,0.64,6.1,8.7,"",7.4,0.5,FALSE,6.3
+46,2016,,"Wisconsin","Unknown","85+ years","Male","Hispanic","Diabetes mellitus",90,83948,107.2,107.2,5.65,96.1,118.3,"",107.2,90,FALSE,107.2
+47,2006,,"Georgia","Unknown","5-14 years","Male","Hispanic","Nephritis",32,807500,4,3.4,0.35,3.3,4.6,"",4,10,FALSE,3.4
+48,2001,,"Delaware","Unknown","85+ years","Male","Hispanic","Diseases of heart",7340,1185165,619.3,619.3,3.61,612.2,626.4,"",619.3,90,FALSE,619.3
+49,2000,,"Utah","Unknown","1-4 years","Male","Hispanic","Diabetes mellitus",21,267364,7.9,6.7,0.86,6.2,9.5,"",7.9,2.5,FALSE,6.7
+51,2003,,"Wisconsin","Unknown","15-24 years","Female","Hispanic","Diabetes mellitus",102,1670329,6.1,5.2,0.3,5.5,6.7,"",6.1,20,FALSE,5.2
+52,2007,,"Rhode Island","Unknown","55-64 years","Female","Hispanic","Influenza and pneumonia",43,146926,29.3,24.9,2.23,24.9,33.6,"",29.3,60,FALSE,24.9
+53,2007,,"Missouri","Unknown","35-44 years","Female","Hispanic","Diabetes mellitus",110,1419510,7.7,6.6,0.37,7,8.5,"",7.7,40,FALSE,6.6
+54,2003,,"West Virginia","Unknown","1-4 years","Female","Hispanic","Influenza and pneumonia",27,574222,4.7,4,0.45,3.8,5.6,"",4.7,2.5,FALSE,4
+55,2014,,"Wyoming","Unknown","< 1 year","Male","Hispanic","Essential hypertension",27,1145838,2.4,2,0.23,1.9,2.8,"",2.4,0.5,FALSE,2
+56,2017,,"Tennessee","Unknown","5-14 years","Female","Hispanic","Essential hypertension",16,760904,2.1,1.8,0.26,1.6,2.6,"",2.1,10,FALSE,1.8
+57,2001,,"Oregon","Unknown","5-14 years","Female","Hispanic","Diseases of heart",94,162609,57.8,49.1,2.98,52,63.7,"",57.8,10,FALSE,49.1
+58,2017,,"California","Unknown","45-54 years","Male","Hispanic","Chronic liver disease and cirrhosis",69,554078,12.5,10.6,0.75,11,13.9,"",12.5,50,FALSE,10.6
+59,2008,,"North Dakota","Unknown","85+ years","Male","Hispanic","Chronic liver disease and cirrhosis",197,421214,46.8,46.8,1.67,43.5,50,"",46.8,90,FALSE,46.8
+60,2013,,"Idaho","Unknown","25-34 years","Female","Hispanic","Influenza and pneumonia",73,1674935,4.4,3.7,0.26,3.9,4.9,"",4.4,30,FALSE,3.7
+61,2017,,"Wisconsin","Unknown","25-34 years","Female","Hispanic","Diabetes mellitus",106,1611055,6.6,5.6,0.32,6,7.2,"",6.6,30,FALSE,5.6
+62,2014,,"Missouri","Unknown","85+ years","Female","Hispanic","Intentional self-harm",962,1703908,56.5,56.5,0.91,54.7,58.2,"",56.5,90,FALSE,56.5
+63,2013,,"Tennessee","Unknown","1-4 years","Male","Hispanic","Unintentional injury",151,1240000,12.2,10.4,0.5,11.2,13.1,"",12.2,2.5,FALSE,10.4
+64,2008,,"Massachusetts","Unknown","45-54 years","Female","Hispanic","Alzheimer disease",93,284661,32.7,27.8,1.69,29.4,36,"",32.7,50,FALSE,27.8
+65,2020,,"Kansas","Unknown","1-4 years","Female","Hispanic","Malignant neoplasms",409,1077350,38,32.3,0.94,36.1,39.8,"",38,2.5,FALSE,32.3
+66,2005,,"New Jersey","Unknown","1-4 years","Male","Hispanic","Cerebrovascular diseases",38,333171,11.4,9.7,0.93,9.6,13.2,"",11.4,2.5,FALSE,9.7
+67,2007,,"New Jersey","Unknown","5-14 years","Female","Hispanic","Chronic lower respiratory diseases",60,507751,11.8,10,0.76,10.3,13.3,"",11.8,10,FALSE,10
+68,2017,,"Idaho","Unknown","< 1 year","Male","Hispanic","Cerebrovascular diseases",201,1968985,10.2,8.7,0.36,9.5,10.9,"",10.2,0.5,FALSE,8.7
+69,2016,,"New Mexico","Unknown","25-34 years","Female","Asian/Pacific Islander","Essential hypertension",39,1862456,2.1,1.8,0.17,1.8,2.4,"",2.1,30,FALSE,1.8
+70,2004,,"Utah","Unknown","75-84 years","Male","Hispanic","Septicemia",205,492765,41.6,41.6,1.45,38.8,44.4,"",41.6,80,FALSE,41.6
+71,2011,,"Kentucky","Unknown","85+ years","Male","Asian/Pacific Islander","COVID-19",1938,946108,204.8,204.8,2.33,200.3,209.4,"",204.8,90,FALSE,204.8
+72,2012,,"Rhode Island","Unknown","35-44 years","Male","Hispanic","Diabetes mellitus",78,1603104,4.9,4.1,0.28,4.3,5.4,"",4.9,40,FALSE,4.1
+73,2011,,"Alaska","Unknown","35-44 years","Male","American Indian/Alaska Native","Diseases of heart",350,759263,46.1,39.2,1.23,43.7,48.5,"",46.1,40,FALSE,39.2
+74,2017,,"West Virginia","Unknown","55-64 years","Male","Hispanic","Intentional self-harm",284,1382588,20.5,17.5,0.61,19.3,21.7,"",20.5,60,FALSE,17.5
+75,2010,,"Louisiana","Unknown","75-84 years","Female","Hispanic","Parkinson disease",519,1776020,29.2,29.2,0.64,28,30.5,"",29.2,80,FALSE,29.2
+76,2017,,"Hawaii","Unknown","45-54 years","Male","Hispanic","Intentional self-harm",182,1545606,11.8,10,0.44,10.9,12.6,"",11.8,50,FALSE,10
+77,2004,,"New York","Unknown","65-74 years","Female","Hispanic","COVID-19",691,568153,121.6,103.4,2.31,117.1,126.2,"",121.6,70,FALSE,103.4
+78,1999,,"Pennsylvania","Unknown","5-14 years","Male","Hispanic","Cerebrovascular diseases",217,1684033,12.9,11,0.44,12,13.7,"",12.9,10,FALSE,11
+79,2017,,"Kentucky","Unknown","5-14 years","Male","Hispanic","Parkinson disease",27,1278521,2.1,1.8,0.2,1.7,2.5,"",2.1,10,FALSE,1.8
+80,2000,,"District of Columbia","Unknown","< 1 year","Male","Hispanic","Essential hypertension",38,1529162,2.5,2.1,0.2,2.1,2.9,"",2.5,0.5,FALSE,2.1
+81,2017,,"California","Unknown","< 1 year","Female","Hispanic","Diseases of heart",717,1629544,44,37.4,0.82,42.4,45.6,"",44,0.5,FALSE,37.4
+82,2014,,"Pennsylvania","Unknown","15-24 years","Male","Hispanic","Cerebrovascular diseases",140,1234401,11.3,9.6,0.48,10.4,12.3,"",11.3,20,FALSE,9.6
+83,2014,,"West Virginia","Unknown","5-14 years","Female","American Indian/Alaska Native","Diabetes mellitus",65,949097,6.8,5.8,0.42,6,7.7,"",6.8,10,FALSE,5.8
+84,2003,,"Minnesota","Unknown","35-44 years","Female","Hispanic","Nephritis",12,301260,4,3.4,0.57,2.9,5.1,"",4,40,FALSE,3.4
+85,2016,,"Delaware","Unknown","75-84 years","Male","Hispanic","Unintentional injury",2395,1363817,175.6,175.6,1.79,172.1,179.1,"",175.6,80,FALSE,175.6
+86,2009,,"North Carolina","Unknown","< 1 year","Female","Hispanic","Parkinson disease",22,1071329,2.1,1.7,0.22,1.6,2.5,"",2.1,0.5,FALSE,1.7
+87,2020,,"District of Columbia","Unknown","35-44 years","Female","American Indian/Alaska Native","Malignant neoplasms",146,355561,41.1,34.9,1.7,37.7,44.4,"",41.1,40,FALSE,34.9
+88,2003,,"Washington","Unknown","5-14 years","Male","Hispanic","Intentional self-harm",26,714209,3.6,3.1,0.36,2.9,4.3,"",3.6,10,FALSE,3.1
+89,2006,,"New York","Unknown","85+ years","Male","Hispanic","Unintentional injury",3198,1804401,177.2,177.2,1.57,174.2,180.3,"",177.2,90,FALSE,177.2
+90,2006,,"Florida","Unknown","15-24 years","Female","Hispanic","Cerebrovascular diseases",210,1985808,10.6,9,0.36,9.9,11.3,"",10.6,20,FALSE,9
+91,2009,,"Nebraska","Unknown","1-4 years","Female","Hispanic","COVID-19",12,78116,15.4,13.1,2.22,11,19.7,"",15.4,2.5,FALSE,13.1
+92,2013,,"Texas","Unknown","45-54 years","Female","Hispanic","Chronic liver disease and cirrhosis",242,1973205,12.3,10.4,0.39,11.5,13,"",12.3,50,FALSE,10.4
+93,2004,,"Delaware","Unknown","35-44 years","Female","Hispanic","Septicemia",29,836964,3.5,2.9,0.32,2.8,4.1,"",3.5,40,FALSE,2.9
+94,2003,,"New Hampshire","Unknown","5-14 years","Female","Hispanic","Nephritis",40,1057527,3.8,3.2,0.3,3.2,4.4,"",3.8,10,FALSE,3.2
+95,2020,,"New Hampshire","Unknown","55-64 years","Male","Hispanic","Intentional self-harm",104,457787,22.7,19.3,1.11,20.5,24.9,"",22.7,60,FALSE,19.3
+96,2013,,"Utah","Unknown","15-24 years","Male","Hispanic","Influenza and pneumonia",58,1359397,4.3,3.6,0.28,3.7,4.8,"",4.3,20,FALSE,3.6
+97,2008,,"Idaho","Unknown","5-14 years","Male","American Indian/Alaska Native","COVID-19",265,1751104,15.1,12.9,0.46,14.2,16,"",15.1,10,FALSE,12.9
+98,2002,,"Louisiana","Unknown","35-44 years","Female","American Indian/Alaska Native","COVID-19",109,685044,15.9,13.5,0.76,14.4,17.4,"",15.9,40,FALSE,13.5
+99,2016,,"District of Columbia","Unknown","15-24 years","Male","Hispanic","Diabetes mellitus",28,476836,5.9,5,0.55,4.8,7,"",5.9,20,FALSE,5
+100,2001,,"Oregon","Unknown","25-34 years","Female","Hispanic","Nephritis",47,1155299,4.1,3.5,0.3,3.5,4.6,"",4.1,30,FALSE,3.5
+101,2020,,"North Carolina","Unknown","75-84 years","Female","Hispanic","Diseases of heart",7433,1081043,687.6,687.6,3.99,679.8,695.4,"",687.6,80,FALSE,687.6
+102,2011,,"Iowa","Unknown","75-84 years","Female","American Indian/Alaska Native","Nephritis",339,602603,56.3,56.3,1.53,53.3,59.3,"",56.3,80,FALSE,56.3
+103,2001,,"North Dakota","Unknown","25-34 years","Male","Hispanic","Alzheimer disease",75,754816,9.9,8.4,0.57,8.8,11.1,"",9.9,30,FALSE,8.4
+104,2004,,"Wisconsin","Unknown","35-44 years","Female","Hispanic","Chronic liver disease and cirrhosis",36,1185373,3,2.6,0.25,2.5,3.5,"",3,40,FALSE,2.6
+105,2014,,"North Carolina","Unknown","5-14 years","Female","Hispanic","Nephritis",54,1385589,3.9,3.3,0.27,3.4,4.4,"",3.9,10,FALSE,3.3
+106,2008,,"Missouri","Unknown","45-54 years","Female","Hispanic","Chronic lower respiratory diseases",709,1635089,43.4,36.9,0.81,41.8,45,"",43.4,50,FALSE,36.9
+107,2002,,"Iowa","Unknown","35-44 years","Female","Hispanic","COVID-19",69,415326,16.6,14.1,1,14.7,18.6,"",16.6,40,FALSE,14.1
+108,2011,,"Montana","Unknown","55-64 years","Male","Hispanic","Intentional self-harm",178,796688,22.3,19,0.84,20.7,24,"",22.3,60,FALSE,19
+109,2014,,"Indiana","Unknown","25-34 years","Male","American Indian/Alaska Native","Intentional self-harm",29,777234,3.7,3.2,0.35,3.1,4.4,"",3.7,30,FALSE,3.2
+110,2016,,"Pennsylvania","Unknown","15-24 years","Male","Hispanic","COVID-19",85,575372,14.8,12.6,0.8,13.2,16.3,"",14.8,20,FALSE,12.6
+112,2017,,"Iowa","Unknown","55-64 years","Female","Hispanic","Essential hypertension",285,1906468,14.9,12.7,0.44,14.1,15.8,"",14.9,60,FALSE,12.7
+113,2014,,"Georgia","Unknown","85+ years","Female","Hispanic","Nephritis",856,1546314,55.4,55.4,0.95,53.5,57.2,"",55.4,90,FALSE,55.4
+114,2016,,"Pennsylvania","Unknown","15-24 years","Female","Hispanic","Parkinson disease",28,1337937,2.1,1.8,0.2,1.7,2.5,"",2.1,20,FALSE,1.8
+115,2018,,"Massachusetts","Unknown","35-44 years","Female","Hispanic","Chronic liver disease and cirrhosis",24,1058130,2.3,1.9,0.23,1.8,2.7,"",2.3,40,FALSE,1.9
+116,2007,,"Wisconsin","Unknown","25-34 years","Female","Hispanic","Alzheimer disease",72,873405,8.2,7,0.49,7.3,9.2,"",8.2,30,FALSE,7
+117,2008,,"Florida","Unknown","65-74 years","Male","Asian/Pacific Islander","Intentional self-harm",702,1855561,37.8,32.2,0.71,36.4,39.2,"",37.8,70,FALSE,32.2
+118,2018,,"South Carolina","Unknown","15-24 years","Male","Hispanic","Alzheimer disease",130,1831446,7.1,6,0.31,6.5,7.7,"",7.1,20,FALSE,6
+119,2006,,"Kansas","Unknown","1-4 years","Female","Hispanic","Chronic liver disease and cirrhosis",6,174140,3.4,2.9,0.7,2.1,4.8,"",3.4,2.5,TRUE,2.9
+120,2001,,"Wisconsin","Unknown","35-44 years","Female","Hispanic","Intentional self-harm",36,1062579,3.4,2.9,0.28,2.8,3.9,"",3.4,40,FALSE,2.9
+121,2005,,"Ohio","Unknown","5-14 years","Female","Hispanic","Chronic lower respiratory diseases",132,1218000,10.8,9.2,0.47,9.9,11.8,"",10.8,10,FALSE,9.2
+122,2010,,"Oklahoma","Unknown","65-74 years","Female","Hispanic","Alzheimer disease",421,543766,77.4,65.8,1.89,73.7,81.1,"",77.4,70,FALSE,65.8
+123,1999,,"Georgia","Unknown","85+ years","Male","Asian/Pacific Islander","Influenza and pneumonia",316,403713,78.3,78.3,2.2,74,82.6,"",78.3,90,FALSE,78.3
+124,2020,,"California","Unknown","85+ years","Male","Hispanic","Chronic liver disease and cirrhosis",792,1816423,43.6,43.6,0.77,42.1,45.1,"",43.6,90,FALSE,43.6
+125,2019,,"Hawaii","Unknown","75-84 years","Male","Hispanic","Diseases of heart",1846,305475,604.3,604.3,7.03,590.5,618.1,"",604.3,80,FALSE,604.3
+126,2013,,"South Dakota","Unknown","85+ years","Male","Hispanic","Parkinson disease",169,547910,30.8,30.8,1.19,28.5,33.2,"",30.8,90,FALSE,30.8
+127,2016,,"Georgia","Unknown","85+ years","Female","Hispanic","Chronic lower respiratory diseases",304,199805,152.1,152.1,4.36,143.6,160.7,"",152.1,90,FALSE,152.1
+128,1999,,"Idaho","Unknown","85+ years","Female","Hispanic","Chronic lower respiratory diseases",2647,1549818,170.8,170.8,1.66,167.5,174,"",170.8,90,FALSE,170.8
+129,2008,,"Oklahoma","Unknown","35-44 years","Male","Asian/Pacific Islander","Alzheimer disease",47,546327,8.6,7.3,0.63,7.4,9.8,"",8.6,40,FALSE,7.3
+130,2012,,"Utah","Unknown","35-44 years","Male","Asian/Pacific Islander","Essential hypertension",20,898750,2.2,1.9,0.25,1.7,2.7,"",2.2,40,FALSE,1.9
+131,2011,,"Indiana","Unknown","15-24 years","Female","Hispanic","Diabetes mellitus",80,1356893,5.9,5,0.33,5.2,6.5,"",5.9,20,FALSE,5
+132,1999,,"Virginia","Unknown","5-14 years","Female","Hispanic","Chronic lower respiratory diseases",64,500226,12.8,10.9,0.8,11.2,14.4,"",12.8,10,FALSE,10.9
+133,2015,,"Vermont","Unknown","25-34 years","Female","Hispanic","Cerebrovascular diseases",108,980412,11,9.4,0.53,10,12.1,"",11,30,FALSE,9.4
+134,2008,,"New York","Unknown","5-14 years","Female","Hispanic","Malignant neoplasms",842,1868576,45.1,38.3,0.78,43.5,46.6,"",45.1,10,FALSE,38.3
+135,2008,,"Kentucky","Unknown","45-54 years","Male","Hispanic","Unintentional injury",188,359280,52.3,44.5,1.91,48.6,56.1,"",52.3,50,FALSE,44.5
+136,2011,,"West Virginia","Unknown","25-34 years","Male","Hispanic","COVID-19",258,1820469,14.2,12,0.44,13.3,15,"",14.2,30,FALSE,12
+137,2008,,"Rhode Island","Unknown","5-14 years","Male","American Indian/Alaska Native","Parkinson disease",41,1724969,2.4,2,0.19,2,2.7,"",2.4,10,FALSE,2
+138,2008,,"Mississippi","Unknown","55-64 years","Female","American Indian/Alaska Native","Diseases of heart",3274,947249,345.6,293.8,3.02,339.7,351.6,"",345.6,60,FALSE,293.8
+139,2016,,"North Carolina","Unknown","75-84 years","Male","Hispanic","Alzheimer disease",1258,959517,131.1,131.1,1.85,127.5,134.7,"",131.1,80,FALSE,131.1
+140,2013,,"West Virginia","Unknown","85+ years","Female","Hispanic","Intentional self-harm",774,1653976,46.8,46.8,0.84,45.1,48.4,"",46.8,90,FALSE,46.8
+141,2007,,"Connecticut","Unknown","75-84 years","Female","Asian/Pacific Islander","Septicemia",104,251842,41.3,41.3,2.02,37.3,45.3,"",41.3,80,FALSE,41.3
+142,2017,,"Maryland","Unknown","< 1 year","Female","Hispanic","Chronic lower respiratory diseases",152,1436582,10.6,9,0.43,9.7,11.4,"",10.6,0.5,FALSE,9
+143,2003,,"North Dakota","Unknown","75-84 years","Male","Hispanic","Malignant neoplasms",9227,1183828,779.4,779.4,4.06,771.5,787.4,"",779.4,80,FALSE,779.4
+144,1999,,"Iowa","Unknown","< 1 year","Female","Hispanic","Intentional self-harm",29,750029,3.9,3.3,0.36,3.2,4.6,"",3.9,0.5,FALSE,3.3
+145,2007,,"Arizona","Unknown","15-24 years","Female","Hispanic","Diabetes mellitus",138,1984141,7,5.9,0.3,6.4,7.5,"",7,20,FALSE,5.9
+146,2002,,"Alabama","Unknown","65-74 years","Male","Hispanic","Unintentional injury",1225,844347,145.1,123.3,2.07,141,149.1,"",145.1,70,FALSE,123.3
+147,2020,,"New Hampshire","Unknown","25-34 years","Male","Hispanic","Unintentional injury",197,1997851,9.9,8.4,0.35,9.2,10.5,"",9.9,30,FALSE,8.4
+148,2007,,"Connecticut","Unknown","25-34 years","Male","Hispanic","Nephritis",48,1246896,3.8,3.3,0.28,3.3,4.4,"",3.8,30,FALSE,3.3
+149,2000,,"Massachusetts","Unknown","45-54 years","Female","Hispanic","Essential hypertension",82,763980,10.7,9.1,0.59,9.6,11.9,"",10.7,50,FALSE,9.1
+150,2007,,"Virginia","Unknown","65-74 years","Male","Hispanic","Essential hypertension",293,1096431,26.7,22.7,0.78,25.2,28.3,"",26.7,70,FALSE,22.7
+151,2013,,"District of Columbia","Unknown","35-44 years","Female","Hispanic","Essential hypertension",44,1927045,2.3,1.9,0.17,1.9,2.6,"",2.3,40,FALSE,1.9
+153,2002,,"Idaho","Unknown","15-24 years","Female","Hispanic","Diabetes mellitus",74,992651,7.5,6.3,0.43,6.6,8.3,"",7.5,20,FALSE,6.3
+154,2007,,"Ohio","Unknown","65-74 years","Male","Hispanic","Chronic lower respiratory diseases",2338,1989644,117.5,99.9,1.22,115.1,119.9,"",117.5,70,FALSE,99.9
+155,2000,,"North Carolina","Unknown","25-34 years","Female","Hispanic","Malignant neoplasms",699,1582912,44.2,37.5,0.84,42.5,45.8,"",44.2,30,FALSE,37.5
+156,2016,,"Louisiana","Unknown","45-54 years","Male","Hispanic","Cerebrovascular diseases",430,938781,45.8,38.9,1.1,43.6,48,"",45.8,50,FALSE,38.9
+157,2010,,"North Carolina","Unknown","25-34 years","Male","Hispanic","Septicemia",24,854883,2.8,2.4,0.29,2.2,3.4,"",2.8,30,FALSE,2.4
+158,2007,,"Louisiana","Unknown","5-14 years","Male","Hispanic","Diseases of heart",183,368186,49.7,42.2,1.84,46.1,53.3,"",49.7,10,FALSE,42.2
+159,2018,,"Pennsylvania","Unknown","< 1 year","Male","Hispanic","Alzheimer disease",52,640113,8.1,6.9,0.56,7,9.2,"",8.1,0.5,FALSE,6.9
+160,2013,,"Georgia","Unknown","1-4 years","Female","Hispanic","Cerebrovascular diseases",11,95585,11.5,9.8,1.73,8.1,14.9,"",11.5,2.5,FALSE,9.8
+161,2017,,"Oregon","Unknown","15-24 years","Male","Hispanic","COVID-19",222,1753511,12.7,10.8,0.42,11.8,13.5,"",12.7,20,FALSE,10.8
+162,2017,,"Nevada","Unknown","25-34 years","Female","Hispanic","COVID-19",34,237970,14.3,12.1,1.23,11.9,16.7,"",14.3,30,FALSE,12.1
+163,2013,,"Illinois","Unknown","5-14 years","Male","Hispanic","Parkinson disease",13,542613,2.4,2,0.33,1.7,3,"",2.4,10,FALSE,2
+165,2016,,"Mississippi","Unknown","65-74 years","Female","Hispanic","Influenza and pneumonia",870,1801921,48.3,41,0.82,46.7,49.9,"",48.3,70,FALSE,41
+166,2004,,"Alaska","Unknown","65-74 years","Female","Hispanic","Nephritis",559,1428701,39.1,33.3,0.83,37.5,40.7,"",39.1,70,FALSE,33.3
+167,2017,,"New Jersey","Unknown","15-24 years","Male","Hispanic","Cerebrovascular diseases",130,1192647,10.9,9.3,0.48,10,11.8,"",10.9,20,FALSE,9.3
+168,2016,,"Pennsylvania","Unknown","25-34 years","Male","Hispanic","Malignant neoplasms",111,270694,41,34.9,1.95,37.2,44.8,"",41,30,FALSE,34.9
+169,2006,,"South Dakota","Unknown","35-44 years","Male","Hispanic","Intentional self-harm",66,1888500,3.5,3,0.22,3.1,3.9,"",3.5,40,FALSE,3
+170,2009,,"Nevada","Unknown","25-34 years","Female","Hispanic","Alzheimer disease",77,846375,9.1,7.7,0.52,8.1,10.1,"",9.1,30,FALSE,7.7
+171,2018,,"Oregon","Unknown","55-64 years","Male","Asian/Pacific Islander","Diabetes mellitus",398,866440,45.9,39,1.15,43.7,48.2,"",45.9,60,FALSE,39
+172,2004,,"Maine","Unknown","< 1 year","Male","Hispanic","Chronic lower respiratory diseases",91,815117,11.2,9.5,0.59,10,12.3,"",11.2,0.5,FALSE,9.5
+173,2001,,"Arkansas","Unknown","55-64 years","Female","Hispanic","Unintentional injury",1058,1242245,85.2,72.4,1.31,82.6,87.7,"",85.2,60,FALSE,72.4
+174,2003,,"South Carolina","Unknown","85+ years","Male","Hispanic","Chronic lower respiratory diseases",1076,623289,172.6,172.6,2.63,167.5,177.8,"",172.6,90,FALSE,172.6
+175,2007,,"Alaska","Unknown","55-64 years","Male","Hispanic","Unintentional injury",1599,1781169,89.8,76.3,1.12,87.6,92,"",89.8,60,FALSE,76.3
+176,2006,,"Maryland","Unknown","35-44 years","Female","Hispanic","Nephritis",53,1492181,3.6,3,0.24,3.1,4,"",3.6,40,FALSE,3
+177,2005,,"Kansas","Unknown","< 1 year","Male","Hispanic","Chronic liver disease and cirrhosis",44,1292135,3.4,2.9,0.26,2.9,3.9,"",3.4,0.5,FALSE,2.9
+178,2017,,"Maine","Unknown","55-64 years","Male","Hispanic","Unintentional injury",809,1185320,68.3,58,1.2,65.9,70.6,"",68.3,60,FALSE,58
+180,2013,,"Kentucky","Unknown","55-64 years","Male","Hispanic","Essential hypertension",121,853958,14.2,12,0.64,12.9,15.4,"",14.2,60,FALSE,12
+181,2013,,"Pennsylvania","Unknown","25-34 years","Female","Hispanic","Nephritis",82,1980636,4.1,3.5,0.23,3.7,4.6,"",4.1,30,FALSE,3.5
+182,2018,,"Virginia","Unknown","5-14 years","Male","Hispanic","Malignant neoplasms",39,102242,38.1,32.4,3.05,32.2,44.1,"",38.1,10,FALSE,32.4
+183,2018,,"Pennsylvania","Unknown","55-64 years","Male","Hispanic","Malignant neoplasms",603,219785,274.4,233.2,5.59,263.4,285.3,"",274.4,60,FALSE,233.2
+184,2016,,"New Hampshire","Unknown","75-84 years","Male","Hispanic","Diabetes mellitus",690,658713,104.7,104.7,1.99,100.8,108.7,"",104.7,80,FALSE,104.7
+185,2010,,"Pennsylvania","Unknown","< 1 year","Male","American Indian/Alaska Native","Chronic lower respiratory diseases",51,441704,11.5,9.8,0.81,10,13.1,"",11.5,0.5,FALSE,9.8
+186,2004,,"Idaho","Unknown","25-34 years","Female","Hispanic","Nephritis",56,1436831,3.9,3.3,0.26,3.4,4.4,"",3.9,30,FALSE,3.3
+187,2001,,"Connecticut","Unknown","65-74 years","Female","Hispanic","Influenza and pneumonia",417,790430,52.8,44.8,1.29,50.2,55.3,"",52.8,70,FALSE,44.8
+188,2006,,"Arkansas","Unknown","15-24 years","Male","Hispanic","Cerebrovascular diseases",133,1038460,12.8,10.9,0.56,11.7,13.9,"",12.8,20,FALSE,10.9
+189,2020,,"Louisiana","Unknown","15-24 years","Female","American Indian/Alaska Native","Diabetes mellitus",56,899412,6.2,5.3,0.42,5.4,7,"",6.2,20,FALSE,5.3
+190,2016,,"New Mexico","Unknown","75-84 years","Female","Hispanic","Chronic liver disease and cirrhosis",557,1295803,43,43,0.91,41.2,44.8,"",43,80,FALSE,43
+191,2002,,"Vermont","Unknown","75-84 years","Male","Hispanic","Parkinson disease",150,413132,36.3,36.3,1.48,33.4,39.2,"",36.3,80,FALSE,36.3
+192,2001,,"Alabama","Unknown","25-34 years","Male","American Indian/Alaska Native","Chronic lower respiratory diseases",176,1518196,11.6,9.9,0.44,10.7,12.4,"",11.6,30,FALSE,9.9
+193,2001,,"Virginia","Unknown","55-64 years","Male","Hispanic","Influenza and pneumonia",158,460532,34.3,29.2,1.36,31.6,37,"",34.3,60,FALSE,29.2
+194,2004,,"New Hampshire","Unknown","25-34 years","Female","Hispanic","Chronic lower respiratory diseases",137,1343386,10.2,8.7,0.44,9.3,11.1,"",10.2,30,FALSE,8.7
+195,2004,,"Tennessee","Unknown","85+ years","Female","Asian/Pacific Islander","Diabetes mellitus",2156,1963579,109.8,109.8,1.18,107.5,112.1,"",109.8,90,FALSE,109.8
+196,2012,,"Alabama","Unknown","25-34 years","Female","Hispanic","Septicemia",37,1402504,2.6,2.2,0.22,2.2,3.1,"",2.6,30,FALSE,2.2
+197,2017,,"South Dakota","Unknown","< 1 year","Female","Hispanic","Septicemia",33,1300944,2.5,2.2,0.22,2.1,3,"",2.5,0.5,FALSE,2.2
+198,2003,,"Nevada","Unknown","55-64 years","Female","Hispanic","Septicemia",355,1812373,19.6,16.6,0.52,18.6,20.6,"",19.6,60,FALSE,16.6
+199,1999,,"Hawaii","Unknown","45-54 years","Male","Asian/Pacific Islander","Chronic liver disease and cirrhosis",193,1507947,12.8,10.9,0.46,11.9,13.7,"",12.8,50,FALSE,10.9
+200,2010,,"North Carolina","Unknown","85+ years","Female","Hispanic","Alzheimer disease",1151,895460,128.5,128.5,1.89,124.8,132.3,"",128.5,90,FALSE,128.5
+201,2010,,"Wisconsin","Unknown","45-54 years","Male","Hispanic","Unintentional injury",274,531161,51.6,43.8,1.56,48.5,54.6,"",51.6,50,FALSE,43.8
+202,2006,,"Florida","Unknown","55-64 years","Male","Hispanic","Essential hypertension",199,1094339,18.2,15.5,0.64,16.9,19.4,"",18.2,60,FALSE,15.5
+203,2020,,"Kentucky","Unknown","5-14 years","Female","Hispanic","Chronic lower respiratory diseases",32,315070,10.2,8.6,0.9,8.4,11.9,"",10.2,10,FALSE,8.6
+204,2001,,"Utah","Unknown","25-34 years","Female","Hispanic","Cerebrovascular diseases",72,620849,11.6,9.9,0.68,10.3,12.9,"",11.6,30,FALSE,9.9
+205,2010,,"California","Unknown","15-24 years","Male","Hispanic","Chronic lower respiratory diseases",230,1990462,11.6,9.8,0.38,10.8,12.3,"",11.6,20,FALSE,9.8
+206,2005,,"Missouri","Unknown","< 1 year","Female","Hispanic","Intentional self-harm",73,1797595,4.1,3.5,0.24,3.6,4.5,"",4.1,0.5,FALSE,3.5
+207,2005,,"Connecticut","Unknown","85+ years","Male","Hispanic","Alzheimer disease",515,389130,132.3,132.3,2.92,126.6,138.1,"",132.3,90,FALSE,132.3
+208,1999,,"Oregon","Unknown","75-84 years","Male","Hispanic","Septicemia",883,1773219,49.8,49.8,0.84,48.2,51.4,"",49.8,80,FALSE,49.8
+209,2016,,"Maryland","Unknown","45-54 years","Male","Hispanic","Diabetes mellitus",211,928449,22.7,19.3,0.78,21.2,24.3,"",22.7,50,FALSE,19.3
+210,2018,,"Pennsylvania","Unknown","55-64 years","Male","Hispanic","Septicemia",88,575758,15.3,13,0.81,13.7,16.9,"",15.3,60,FALSE,13
+211,2016,,"Louisiana","Unknown","75-84 years","Female","Hispanic","Cerebrovascular diseases",223,136715,163.1,163.1,5.46,152.4,173.8,"",163.1,80,FALSE,163.1
+212,2007,,"Maine","Unknown","25-34 years","Male","Hispanic","Septicemia",32,1106896,2.9,2.5,0.26,2.4,3.4,"",2.9,30,FALSE,2.5
+213,2002,,"Tennessee","Unknown","55-64 years","Female","Hispanic","Septicemia",298,1493984,19.9,17,0.58,18.8,21.1,"",19.9,60,FALSE,17
+214,2020,,"Ohio","Unknown","45-54 years","Male","Hispanic","Septicemia",173,1809917,9.6,8.1,0.36,8.8,10.3,"",9.6,50,FALSE,8.1
+215,2016,,"Florida","Unknown","55-64 years","Female","Hispanic","Septicemia",325,1852430,17.5,14.9,0.49,16.6,18.5,"",17.5,60,FALSE,14.9
+216,2009,,"Kansas","Unknown","55-64 years","Male","Hispanic","Influenza and pneumonia",269,870713,30.9,26.3,0.94,29,32.7,"",30.9,60,FALSE,26.3
+217,2010,,"Idaho","Unknown","15-24 years","Female","American Indian/Alaska Native","Influenza and pneumonia",60,1228278,4.9,4.2,0.32,4.3,5.5,"",4.9,20,FALSE,4.2
+218,2017,,"Kansas","Unknown","85+ years","Female","Hispanic","Nephritis",23,40340,57,57,5.94,45.4,68.7,"",57,90,FALSE,57
+219,2011,,"District of Columbia","Unknown","1-4 years","Female","Hispanic","Malignant neoplasms",751,1836427,40.9,34.8,0.75,39.4,42.4,"",40.9,2.5,FALSE,34.8
+221,2015,,"Virginia","Unknown","75-84 years","Male","Hispanic","COVID-19",2519,1387941,181.5,181.5,1.81,177.9,185,"",181.5,80,FALSE,181.5
+222,2011,,"New York","Unknown","45-54 years","Male","Hispanic","Chronic liver disease and cirrhosis",30,260406,11.5,9.8,1.05,9.5,13.6,"",11.5,50,FALSE,9.8
+223,1999,,"Idaho","Unknown","75-84 years","Male","Hispanic","Essential hypertension",421,887221,47.5,47.5,1.16,45.2,49.7,"",47.5,80,FALSE,47.5
+224,2014,,"District of Columbia","Unknown","25-34 years","Female","Asian/Pacific Islander","Intentional self-harm",22,768604,2.9,2.4,0.31,2.3,3.5,"",2.9,30,FALSE,2.4
+225,2010,,"Virginia","Unknown","< 1 year","Male","Hispanic","Alzheimer disease",69,723811,9.5,8.1,0.57,8.4,10.7,"",9.5,0.5,FALSE,8.1
+226,2002,,"North Carolina","Unknown","75-84 years","Female","Hispanic","Chronic lower respiratory diseases",3333,1890900,176.3,176.3,1.53,173.3,179.3,"",176.3,80,FALSE,176.3
+227,2008,,"Florida","Unknown","55-64 years","Female","Hispanic","Chronic liver disease and cirrhosis",36,199105,18.1,15.4,1.51,15.1,21,"",18.1,60,FALSE,15.4
+228,2011,,"Maine","Unknown","55-64 years","Female","Hispanic","Essential hypertension",252,1562359,16.1,13.7,0.51,15.1,17.1,"",16.1,60,FALSE,13.7
+229,2005,,"Oregon","Unknown","65-74 years","Female","Hispanic","Septicemia",108,364343,29.6,25.2,1.43,26.8,32.4,"",29.6,70,FALSE,25.2
+230,2001,,"Virginia","Unknown","85+ years","Female","Hispanic","Parkinson disease",523,1450665,36.1,36.1,0.79,34.5,37.6,"",36.1,90,FALSE,36.1
+231,2011,,"Massachusetts","Unknown","65-74 years","Male","Hispanic","Diseases of heart",10563,1854973,569.4,484,2.77,564,574.9,"",569.4,70,FALSE,484
+232,2000,,"Pennsylvania","Unknown","1-4 years","Male","Hispanic","Intentional self-harm",38,954719,4,3.4,0.32,3.3,4.6,"",4,2.5,FALSE,3.4
+233,2000,,"Nevada","Unknown","15-24 years","Male","Asian/Pacific Islander","Essential hypertension",33,1440353,2.3,1.9,0.2,1.9,2.7,"",2.3,20,FALSE,1.9
+234,2011,,"North Carolina","Unknown","75-84 years","Female","Hispanic","Septicemia",745,1944316,38.3,38.3,0.7,36.9,39.7,"",38.3,80,FALSE,38.3
+235,2002,,"Connecticut","Unknown","55-64 years","Female","Hispanic","Diseases of heart",1191,358428,332.3,282.4,4.81,322.8,341.7,"",332.3,60,FALSE,282.4
+236,2009,,"South Carolina","Unknown","45-54 years","Female","Hispanic","Alzheimer disease",400,1132424,35.3,30,0.88,33.6,37.1,"",35.3,50,FALSE,30
+237,2000,,"Nebraska","Unknown","15-24 years","Male","American Indian/Alaska Native","COVID-19",265,1362347,19.5,16.5,0.6,18.3,20.6,"",19.5,20,FALSE,16.5
+239,2006,,"Vermont","Unknown","1-4 years","Male","Hispanic","Intentional self-harm",51,1336669,3.8,3.2,0.27,3.3,4.3,"",3.8,2.5,FALSE,3.2
+240,2012,,"New Jersey","Unknown","5-14 years","Female","Hispanic","Malignant neoplasms",604,1582161,38.2,32.4,0.78,36.7,39.7,"",38.2,10,FALSE,32.4
+241,2012,,"Colorado","Unknown","35-44 years","Male","Hispanic","Intentional self-harm",47,1476767,3.2,2.7,0.23,2.7,3.6,"",3.2,40,FALSE,2.7
+242,2020,,"California","Unknown","35-44 years","Male","Hispanic","Essential hypertension",41,1879201,2.2,1.9,0.17,1.8,2.5,"",2.2,40,FALSE,1.9
+243,2007,,"North Dakota","Unknown","15-24 years","Male","Hispanic","Alzheimer disease",58,682245,8.5,7.2,0.56,7.4,9.6,"",8.5,20,FALSE,7.2
+244,2018,,"Wyoming","Unknown","5-14 years","Male","Hispanic","Alzheimer disease",24,290738,8.3,7,0.84,6.6,9.9,"",8.3,10,FALSE,7
+245,2018,,"North Carolina","Unknown","85+ years","Female","Hispanic","Septicemia",652,1650447,39.5,39.5,0.77,38,41,"",39.5,90,FALSE,39.5
+246,2012,,"Ohio","Unknown","15-24 years","Male","Hispanic","Unintentional injury",75,615250,12.2,10.4,0.7,10.8,13.6,"",12.2,20,FALSE,10.4
+247,2017,,"Rhode Island","Unknown","85+ years","Female","Hispanic","Septicemia",485,1263180,38.4,38.4,0.87,36.7,40.1,"",38.4,90,FALSE,38.4
+248,2011,,"Wyoming","Unknown","75-84 years","Male","Hispanic","Chronic liver disease and cirrhosis",647,1461132,44.3,44.3,0.87,42.6,46,"",44.3,80,FALSE,44.3
+250,2008,,"Mississippi","Unknown","15-24 years","Male","Hispanic","Essential hypertension",36,1680567,2.1,1.8,0.18,1.8,2.5,"",2.1,20,FALSE,1.8
+251,2019,,"Louisiana","Unknown","75-84 years","Female","Hispanic","COVID-19",1711,802413,213.2,213.2,2.58,208.2,218.3,"",213.2,80,FALSE,213.2
+252,2004,,"New Jersey","Unknown","35-44 years","Female","Hispanic","Cerebrovascular diseases",25,197443,12.7,10.8,1.27,10.2,15.1,"",12.7,40,FALSE,10.8
+253,2013,,"Hawaii","Unknown","< 1 year","Female","Hispanic","Alzheimer disease",14,159971,8.8,7.4,1.17,6.5,11,"",8.8,0.5,FALSE,7.4
+254,2008,,"Rhode Island","Unknown","45-54 years","Female","Hispanic","Cerebrovascular diseases",551,1142720,48.2,41,1.03,46.2,50.2,"",48.2,50,FALSE,41
+255,2010,,"Maine","Unknown","5-14 years","Female","Hispanic","Cerebrovascular diseases",51,525929,9.7,8.2,0.68,8.4,11,"",9.7,10,FALSE,8.2
+256,2019,,"Pennsylvania","Unknown","35-44 years","Female","Hispanic","Chronic liver disease and cirrhosis",52,1901167,2.7,2.3,0.19,2.4,3.1,"",2.7,40,FALSE,2.3
+257,2012,,"North Carolina","Unknown","55-64 years","Male","Hispanic","COVID-19",106,116676,90.8,77.2,4.41,82.2,99.5,"",90.8,60,FALSE,77.2
+258,2020,,"Kentucky","Unknown","25-34 years","Male","Hispanic","Alzheimer disease",123,1577808,7.8,6.6,0.35,7.1,8.5,"",7.8,30,FALSE,6.6
+259,2015,,"Nebraska","Unknown","45-54 years","Female","Hispanic","Parkinson disease",91,1245796,7.3,6.2,0.38,6.6,8.1,"",7.3,50,FALSE,6.2
+260,2017,,"New Mexico","Unknown","55-64 years","Male","Hispanic","Nephritis",200,861785,23.2,19.7,0.82,21.6,24.8,"",23.2,60,FALSE,19.7
+261,2018,,"Kentucky","Unknown","45-54 years","Female","Hispanic","Nephritis",11,81051,13.6,11.5,2.05,9.6,17.6,"",13.6,50,FALSE,11.5
+262,2008,,"West Virginia","Unknown","85+ years","Female","Asian/Pacific Islander","Unintentional injury",2955,1616700,182.8,182.8,1.68,179.5,186.1,"",182.8,90,FALSE,182.8
+263,2003,,"Arizona","Unknown","15-24 years","Male","Hispanic","Chronic lower respiratory diseases",82,713511,11.5,9.8,0.63,10.2,12.7,"",11.5,20,FALSE,9.8
+264,2009,,"Louisiana","Unknown","55-64 years","Male","Hispanic","COVID-19",145,151379,95.8,81.4,3.98,88,103.6,"",95.8,60,FALSE,81.4
+265,2010,,"South Dakota","Unknown","35-44 years","Male","Hispanic","Essential hypertension",17,844324,2,1.7,0.24,1.5,2.5,"",2,40,FALSE,1.7
+266,2019,,"Kansas","Unknown","45-54 years","Male","Hispanic","COVID-19",579,958901,60.4,51.3,1.25,57.9,62.8,"",60.4,50,FALSE,51.3
+267,2013,,"Texas","Unknown","35-44 years","Male","Hispanic","Cerebrovascular diseases",143,1336140,10.7,9.1,0.45,9.8,11.6,"",10.7,40,FALSE,9.1
+268,2015,,"Wisconsin","Unknown","5-14 years","Male","Hispanic","COVID-19",200,1387331,14.4,12.3,0.51,13.4,15.4,"",14.4,10,FALSE,12.3
+269,2004,,"Nebraska","Unknown","1-4 years","Male","Hispanic","Influenza and pneumonia",2,27183,7.4,6.3,2.6,2.3,12.5,"",7.4,2.5,TRUE,6.3
+270,2018,,"Michigan","Unknown","85+ years","Female","Hispanic","Diseases of heart",8938,1343707,665.2,665.2,3.52,658.3,672.1,"",665.2,90,FALSE,665.2
+271,2010,,"Alaska","Unknown","1-4 years","Male","Hispanic","Influenza and pneumonia",18,387090,4.7,4,0.55,3.6,5.7,"",4.7,2.5,FALSE,4
+272,2003,,"Nevada","Unknown","5-14 years","Male","Hispanic","Nephritis",29,764623,3.8,3.2,0.35,3.1,4.5,"",3.8,10,FALSE,3.2
+273,2009,,"Delaware","Unknown","< 1 year","Male","Hispanic","Alzheimer disease",47,446059,10.5,9,0.77,9,12,"",10.5,0.5,FALSE,9
+274,2004,,"Missouri","Unknown","85+ years","Male","Asian/Pacific Islander","Essential hypertension",133,339528,39.2,39.2,1.7,35.8,42.5,"",39.2,90,FALSE,39.2
+275,2019,,"District of Columbia","Unknown","75-84 years","Male","Hispanic","Diseases of heart",3111,421586,737.9,737.9,6.62,725,750.9,"",737.9,80,FALSE,737.9
+276,2007,,"New Jersey","Unknown","35-44 years","Male","Hispanic","Essential hypertension",22,1032256,2.1,1.8,0.23,1.7,2.6,"",2.1,40,FALSE,1.8
+277,2009,,"South Dakota","Unknown","1-4 years","Male","Hispanic","Unintentional injury",201,1786625,11.3,9.6,0.4,10.5,12,"",11.3,2.5,FALSE,9.6
+278,2002,,"New Hampshire","Unknown","65-74 years","Female","Hispanic","Alzheimer disease",179,188618,94.9,80.7,3.55,87.9,101.9,"",94.9,70,FALSE,80.7
+280,2019,,"Maine","Unknown","65-74 years","Female","Hispanic","Cerebrovascular diseases",1182,1039431,113.7,96.7,1.65,110.5,117,"",113.7,70,FALSE,96.7
+281,2008,,"Iowa","Unknown","5-14 years","Female","Hispanic","Essential hypertension",10,456253,2.2,1.9,0.35,1.5,2.9,"",2.2,10,FALSE,1.9
+282,2011,,"Hawaii","Unknown","75-84 years","Male","Hispanic","Intentional self-harm",36,78272,46,46,3.83,38.5,53.5,"",46,80,FALSE,46
+284,2016,,"Washington","Unknown","75-84 years","Male","Hispanic","Chronic liver disease and cirrhosis",254,587782,43.2,43.2,1.36,40.6,45.9,"",43.2,80,FALSE,43.2
+285,2005,,"Hawaii","Unknown","85+ years","Male","Hispanic","Alzheimer disease",884,739538,119.5,119.5,2.01,115.6,123.5,"",119.5,90,FALSE,119.5
+286,2018,,"Virginia","Unknown","15-24 years","Female","Hispanic","Diabetes mellitus",57,939842,6.1,5.2,0.4,5.3,6.9,"",6.1,20,FALSE,5.2
+287,2002,,"Michigan","Unknown","85+ years","Male","Hispanic","Influenza and pneumonia",1633,1930191,84.6,84.6,1.05,82.6,86.7,"",84.6,90,FALSE,84.6
+288,2003,,"Vermont","Unknown","65-74 years","Male","Hispanic","Septicemia",198,637586,31.1,26.4,1.1,28.9,33.2,"",31.1,70,FALSE,26.4
+289,2001,,"California","Unknown","35-44 years","Male","Hispanic","Cerebrovascular diseases",117,994486,11.8,10,0.54,10.7,12.8,"",11.8,40,FALSE,10
+290,2012,,"Oregon","Unknown","45-54 years","Male","American Indian/Alaska Native","COVID-19",958,1824312,52.5,44.6,0.85,50.9,54.2,"",52.5,50,FALSE,44.6
+291,2019,,"Nebraska","Unknown","5-14 years","Male","Hispanic","Diseases of heart",497,1183020,42,35.7,0.94,40.2,43.9,"",42,10,FALSE,35.7
+292,2006,,"West Virginia","Unknown","45-54 years","Male","Hispanic","Diabetes mellitus",474,1826158,26,22.1,0.6,24.8,27.1,"",26,50,FALSE,22.1
+293,2004,,"Utah","Unknown","35-44 years","Female","Hispanic","Alzheimer disease",151,1791548,8.4,7.2,0.34,7.8,9.1,"",8.4,40,FALSE,7.2
+294,2010,,"Tennessee","Unknown","25-34 years","Male","Hispanic","Influenza and pneumonia",85,1793525,4.7,4,0.26,4.2,5.2,"",4.7,30,FALSE,4
+295,2009,,"Texas","Unknown","5-14 years","Male","American Indian/Alaska Native","Diabetes mellitus",83,1241382,6.7,5.7,0.37,6,7.4,"",6.7,10,FALSE,5.7
+296,1999,,"Idaho","Unknown","55-64 years","Male","Hispanic","Intentional self-harm",193,826414,23.4,19.9,0.84,21.7,25,"",23.4,60,FALSE,19.9
+297,2019,,"Virginia","Unknown","5-14 years","Male","Hispanic","Chronic liver disease and cirrhosis",51,1861947,2.7,2.3,0.19,2.4,3.1,"",2.7,10,FALSE,2.3
+298,2005,,"Washington","Unknown","65-74 years","Female","Hispanic","Diabetes mellitus",1326,1650375,80.3,68.3,1.1,78.2,82.5,"",80.3,70,FALSE,68.3
+300,2009,,"Pennsylvania","Unknown","< 1 year","Female","Hispanic","Diabetes mellitus",108,1778914,6.1,5.2,0.29,5.5,6.6,"",6.1,0.5,FALSE,5.2
+301,2007,,"Kentucky","Unknown","1-4 years","Male","Hispanic","Cerebrovascular diseases",134,1064937,12.6,10.7,0.54,11.5,13.6,"",12.6,2.5,FALSE,10.7
+303,2015,,"Utah","Unknown","1-4 years","Female","Hispanic","COVID-19",32,226042,14.2,12,1.25,11.7,16.6,"",14.2,2.5,FALSE,12
+304,2016,,"South Carolina","Unknown","55-64 years","Male","Hispanic","Diseases of heart",4547,1601964,283.8,241.3,2.1,279.7,288,"",283.8,60,FALSE,241.3
+305,2000,,"Louisiana","Unknown","55-64 years","Male","Hispanic","Chronic liver disease and cirrhosis",27,131398,20.5,17.5,1.98,16.7,24.4,"",20.5,60,FALSE,17.5
+306,2007,,"Texas","Unknown","< 1 year","Female","Hispanic","Malignant neoplasms",730,1559642,46.8,39.8,0.87,45.1,48.5,"",46.8,0.5,FALSE,39.8
+307,2006,,"Texas","Unknown","75-84 years","Male","Hispanic","Influenza and pneumonia",244,390208,62.5,62.5,2,58.6,66.5,"",62.5,80,FALSE,62.5
+308,2010,,"Oklahoma","Unknown","75-84 years","Female","Hispanic","Parkinson disease",65,199487,32.6,32.6,2.02,28.6,36.5,"",32.6,80,FALSE,32.6
+309,2017,,"Minnesota","Unknown","65-74 years","Male","Hispanic","COVID-19",1594,1231335,129.5,110,1.62,126.3,132.6,"",129.5,70,FALSE,110
+310,2001,,"Maine","Unknown","15-24 years","Female","Hispanic","Diabetes mellitus",4,47987,8.3,7.1,2.08,4.3,12.4,"",8.3,20,TRUE,7.1
+311,2009,,"Wyoming","Unknown","65-74 years","Male","Hispanic","Diseases of heart",3112,595387,522.7,444.3,4.68,513.5,531.9,"",522.7,70,FALSE,444.3
+312,2002,,"Alabama","Unknown","85+ years","Male","Hispanic","Diseases of heart",75,10090,743.3,743.3,42.92,659.2,827.4,"",743.3,90,FALSE,743.3
+313,2011,,"Georgia","Unknown","25-34 years","Male","Hispanic","Chronic liver disease and cirrhosis",42,1481799,2.8,2.4,0.22,2.4,3.3,"",2.8,30,FALSE,2.4
+314,2020,,"Arkansas","Unknown","45-54 years","Male","Hispanic","Parkinson disease",84,981351,8.6,7.3,0.47,7.6,9.5,"",8.6,50,FALSE,7.3
+315,2015,,"Delaware","Unknown","65-74 years","Female","Hispanic","Malignant neoplasms",5925,1302047,455.1,386.8,2.96,449.3,460.8,"",455.1,70,FALSE,386.8
+316,2012,,"Wyoming","Unknown","45-54 years","Male","Hispanic","Cerebrovascular diseases",251,595845,42.1,35.8,1.33,39.5,44.7,"",42.1,50,FALSE,35.8
+317,2012,,"Montana","Unknown","45-54 years","Female","Hispanic","Parkinson disease",103,1237065,8.3,7.1,0.41,7.5,9.1,"",8.3,50,FALSE,7.1
+318,2007,,"Mississippi","Unknown","5-14 years","Male","Hispanic","Alzheimer disease",93,1015322,9.2,7.8,0.47,8.2,10.1,"",9.2,10,FALSE,7.8
+319,2016,,"Florida","Unknown","25-34 years","Female","Hispanic","Chronic lower respiratory diseases",97,979025,9.9,8.4,0.5,8.9,10.9,"",9.9,30,FALSE,8.4
+320,2000,,"South Carolina","Unknown","45-54 years","Male","Hispanic","Cerebrovascular diseases",581,1130770,51.4,43.7,1.07,49.3,53.5,"",51.4,50,FALSE,43.7
+321,2004,,"Missouri","Unknown","35-44 years","Female","Hispanic","Cerebrovascular diseases",196,1602467,12.2,10.4,0.44,11.4,13.1,"",12.2,40,FALSE,10.4
+322,2008,,"Rhode Island","Unknown","25-34 years","Female","Hispanic","Septicemia",38,1365302,2.8,2.4,0.23,2.3,3.2,"",2.8,30,FALSE,2.4
+323,2014,,"Colorado","Unknown","85+ years","Male","Hispanic","Intentional self-harm",43,84742,50.7,50.7,3.87,43.2,58.3,"",50.7,90,FALSE,50.7
+324,2001,,"Alabama","Unknown","55-64 years","Female","Hispanic","Malignant neoplasms",4522,1360723,332.3,282.5,2.47,327.5,337.2,"",332.3,60,FALSE,282.5
+325,1999,,"New Jersey","Unknown","25-34 years","Female","Hispanic","Unintentional injury",190,1314185,14.5,12.3,0.52,13.4,15.5,"",14.5,30,FALSE,12.3
+327,2000,,"Mississippi","Unknown","45-54 years","Female","Hispanic","Diabetes mellitus",344,1215677,28.3,24.1,0.76,26.8,29.8,"",28.3,50,FALSE,24.1
+328,2013,,"Vermont","Unknown","1-4 years","Male","Hispanic","COVID-19",238,1573887,15.1,12.9,0.49,14.2,16.1,"",15.1,2.5,FALSE,12.9
+329,2004,,"Pennsylvania","Unknown","25-34 years","Male","Hispanic","Nephritis",53,1365395,3.9,3.3,0.27,3.4,4.4,"",3.9,30,FALSE,3.3
+330,2000,,"New Jersey","Unknown","65-74 years","Female","Hispanic","Septicemia",80,241338,33.1,28.2,1.85,29.5,36.8,"",33.1,70,FALSE,28.2
+331,2012,,"Missouri","Unknown","< 1 year","Female","American Indian/Alaska Native","Chronic lower respiratory diseases",146,1308209,11.2,9.5,0.46,10.3,12.1,"",11.2,0.5,FALSE,9.5
+332,2005,,"Illinois","Unknown","35-44 years","Female","Hispanic","Chronic lower respiratory diseases",18,180556,10,8.5,1.17,7.7,12.3,"",10,40,FALSE,8.5
+333,2013,,"Mississippi","Unknown","< 1 year","Male","Hispanic","Alzheimer disease",93,1032253,9,7.7,0.47,8.1,9.9,"",9,0.5,FALSE,7.7
+334,2013,,"Georgia","Unknown","5-14 years","Male","Hispanic","Intentional self-harm",10,296700,3.4,2.9,0.53,2.3,4.4,"",3.4,10,FALSE,2.9
+335,2010,,"Georgia","Unknown","25-34 years","Female","Hispanic","Chronic liver disease and cirrhosis",46,1912951,2.4,2,0.18,2.1,2.8,"",2.4,30,FALSE,2
+336,2003,,"North Dakota","Unknown","15-24 years","Male","Hispanic","Intentional self-harm",34,929623,3.7,3.1,0.31,3,4.3,"",3.7,20,FALSE,3.1
+337,2008,,"Nebraska","Unknown","55-64 years","Male","Hispanic","Diseases of heart",4959,1467446,337.9,287.2,2.4,333.2,342.6,"",337.9,60,FALSE,287.2
+338,2019,,"Delaware","Unknown","1-4 years","Female","Asian/Pacific Islander","Unintentional injury",216,1947219,11.1,9.4,0.38,10.4,11.8,"",11.1,2.5,FALSE,9.4
+339,2010,,"Vermont","Unknown","85+ years","Male","Hispanic","Parkinson disease",424,1302022,32.6,32.6,0.79,31,34.1,"",32.6,90,FALSE,32.6
+340,2008,,"Oklahoma","Unknown","25-34 years","Female","Hispanic","Alzheimer disease",148,1709091,8.7,7.4,0.36,8,9.4,"",8.7,30,FALSE,7.4
+341,2010,,"Florida","Unknown","< 1 year","Male","Hispanic","COVID-19",232,1328084,17.5,14.8,0.57,16.3,18.6,"",17.5,0.5,FALSE,14.8
+342,2014,,"Mississippi","Unknown","75-84 years","Female","Hispanic","Parkinson disease",150,472228,31.8,31.8,1.3,29.2,34.3,"",31.8,80,FALSE,31.8
+343,2010,,"Maryland","Unknown","75-84 years","Male","Hispanic","Malignant neoplasms",11164,1458407,765.5,765.5,3.62,758.4,772.6,"",765.5,80,FALSE,765.5
+344,2002,,"Texas","Unknown","25-34 years","Male","Hispanic","Septicemia",52,1726903,3,2.6,0.21,2.6,3.4,"",3,30,FALSE,2.6
+345,2000,,"Florida","Unknown","55-64 years","Male","Hispanic","Chronic lower respiratory diseases",466,712349,65.4,55.6,1.52,62.4,68.4,"",65.4,60,FALSE,55.6
+346,2013,,"Idaho","Unknown","75-84 years","Female","Hispanic","Cerebrovascular diseases",1982,1123834,176.4,176.4,1.98,172.5,180.2,"",176.4,80,FALSE,176.4
+347,2007,,"North Dakota","Unknown","55-64 years","Female","Hispanic","Septicemia",160,741634,21.6,18.3,0.85,19.9,23.2,"",21.6,60,FALSE,18.3
+348,2010,,"New Hampshire","Unknown","55-64 years","Female","Hispanic","Intentional self-harm",165,682610,24.2,20.5,0.94,22.3,26,"",24.2,60,FALSE,20.5
+349,2000,,"Florida","Unknown","65-74 years","Female","Hispanic","Malignant neoplasms",3923,781070,502.3,426.9,4.01,494.4,510.1,"",502.3,70,FALSE,426.9
+350,2018,,"Nebraska","Unknown","1-4 years","Male","Hispanic","Malignant neoplasms",641,1386953,46.2,39.3,0.91,44.4,48,"",46.2,2.5,FALSE,39.3
+351,2017,,"Nebraska","Unknown","85+ years","Female","Hispanic","Nephritis",157,337069,46.6,46.6,1.86,42.9,50.2,"",46.6,90,FALSE,46.6
+352,2002,,"North Dakota","Unknown","65-74 years","Male","Hispanic","Septicemia",404,1319078,30.6,26,0.76,29.1,32.1,"",30.6,70,FALSE,26
+353,2019,,"Hawaii","Unknown","35-44 years","Female","Hispanic","Parkinson disease",22,1209044,1.8,1.5,0.19,1.4,2.2,"",1.8,40,FALSE,1.5
+354,2020,,"Delaware","Unknown","15-24 years","Female","Hispanic","Nephritis",47,1384413,3.4,2.9,0.25,2.9,3.9,"",3.4,20,FALSE,2.9
+355,2004,,"South Dakota","Unknown","75-84 years","Male","Hispanic","Diabetes mellitus",1882,1734579,108.5,108.5,1.25,106,110.9,"",108.5,80,FALSE,108.5
+356,2004,,"Massachusetts","Unknown","25-34 years","Male","Hispanic","Chronic lower respiratory diseases",198,1646290,12,10.2,0.43,11.2,12.9,"",12,30,FALSE,10.2
+357,2016,,"Alabama","Unknown","75-84 years","Male","Hispanic","Alzheimer disease",1746,1622842,107.6,107.6,1.29,105.1,110.1,"",107.6,80,FALSE,107.6
+358,2006,,"Louisiana","Unknown","75-84 years","Female","Hispanic","Essential hypertension",475,1102339,43.1,43.1,0.99,41.2,45,"",43.1,80,FALSE,43.1
+359,2013,,"Maryland","Unknown","5-14 years","Female","Hispanic","Influenza and pneumonia",49,973132,5,4.3,0.36,4.3,5.7,"",5,10,FALSE,4.3
+360,2011,,"New Jersey","Unknown","< 1 year","Female","Hispanic","Cerebrovascular diseases",23,205208,11.2,9.5,1.17,8.9,13.5,"",11.2,0.5,FALSE,9.5
+361,2013,,"New York","Unknown","15-24 years","Male","Hispanic","COVID-19",176,1159761,15.2,12.9,0.57,14.1,16.3,"",15.2,20,FALSE,12.9
+362,2008,,"Pennsylvania","Unknown","55-64 years","Female","Hispanic","Nephritis",118,443555,26.6,22.6,1.22,24.2,29,"",26.6,60,FALSE,22.6
+363,2001,,"New Hampshire","Unknown","55-64 years","Male","Hispanic","Diseases of heart",5328,1631042,326.7,277.7,2.24,322.3,331,"",326.7,60,FALSE,277.7
+364,2013,,"Nevada","Unknown","< 1 year","Male","Hispanic","Parkinson disease",25,1184314,2.1,1.8,0.21,1.7,2.5,"",2.1,0.5,FALSE,1.8
+366,1999,,"Utah","Unknown","35-44 years","Female","Hispanic","Essential hypertension",51,1627829,3.1,2.7,0.22,2.7,3.6,"",3.1,40,FALSE,2.7
+367,2010,,"Massachusetts","Unknown","75-84 years","Female","Hispanic","Parkinson disease",408,1250262,32.6,32.6,0.81,31,34.2,"",32.6,80,FALSE,32.6
+368,2020,,"Colorado","Unknown","55-64 years","Male","Asian/Pacific Islander","Chronic lower respiratory diseases",814,1340169,60.7,51.6,1.06,58.7,62.8,"",60.7,60,FALSE,51.6
+369,2005,,"Montana","Unknown","85+ years","Female","Hispanic","Malignant neoplasms",4506,558919,806.2,806.2,6.01,794.4,818,"",806.2,90,FALSE,806.2
+370,2001,,"Georgia","Unknown","15-24 years","Male","Hispanic","Diabetes mellitus",91,1225021,7.4,6.3,0.39,6.7,8.2,"",7.4,20,FALSE,6.3
+371,2015,,"Connecticut","Unknown","< 1 year","Male","Hispanic","Essential hypertension",16,640026,2.5,2.1,0.31,1.9,3.1,"",2.5,0.5,FALSE,2.1
+372,2006,,"Idaho","Unknown","< 1 year","Female","Hispanic","Nephritis",45,1200029,3.7,3.2,0.28,3.2,4.3,"",3.7,0.5,FALSE,3.2
+373,2015,,"New York","Unknown","55-64 years","Male","Hispanic","Malignant neoplasms",4629,1594759,290.3,246.7,2.13,286.1,294.4,"",290.3,60,FALSE,246.7
+374,1999,,"North Carolina","Unknown","1-4 years","Male","Hispanic","Intentional self-harm",29,712970,4.1,3.5,0.38,3.3,4.8,"",4.1,2.5,FALSE,3.5
+375,2017,,"Tennessee","Unknown","45-54 years","Male","Hispanic","Cerebrovascular diseases",460,1071903,42.9,36.5,1,41,44.9,"",42.9,50,FALSE,36.5
+376,2002,,"Wyoming","Unknown","65-74 years","Male","Hispanic","Diabetes mellitus",524,718863,72.9,62,1.59,69.8,76,"",72.9,70,FALSE,62
+377,2010,,"North Dakota","Unknown","1-4 years","Female","Hispanic","COVID-19",174,1239310,14,11.9,0.53,13,15.1,"",14,2.5,FALSE,11.9
+378,2007,,"New Jersey","Unknown","65-74 years","Male","Hispanic","Cerebrovascular diseases",285,216851,131.4,111.7,3.89,123.8,139.1,"",131.4,70,FALSE,111.7
+379,2018,,"Delaware","Unknown","1-4 years","Female","Hispanic","Alzheimer disease",116,1706562,6.8,5.8,0.32,6.2,7.4,"",6.8,2.5,FALSE,5.8
+380,2009,,"Iowa","Unknown","< 1 year","Male","Hispanic","COVID-19",151,909845,16.6,14.1,0.68,15.3,17.9,"",16.6,0.5,FALSE,14.1
+381,2006,,"Delaware","Unknown","35-44 years","Female","Hispanic","Nephritis",35,862916,4.1,3.4,0.34,3.4,4.7,"",4.1,40,FALSE,3.4
+382,2009,,"Minnesota","Unknown","< 1 year","Male","Hispanic","Parkinson disease",36,1695443,2.1,1.8,0.18,1.8,2.5,"",2.1,0.5,FALSE,1.8
+383,2017,,"Alaska","Unknown","5-14 years","Male","Hispanic","Cerebrovascular diseases",99,1002745,9.9,8.4,0.5,8.9,10.8,"",9.9,10,FALSE,8.4
+384,2010,,"Georgia","Unknown","75-84 years","Male","Hispanic","Chronic liver disease and cirrhosis",864,1793330,48.2,48.2,0.82,46.6,49.8,"",48.2,80,FALSE,48.2
+385,2009,,"Alaska","Unknown","25-34 years","Male","Hispanic","Nephritis",71,1884567,3.8,3.2,0.22,3.3,4.2,"",3.8,30,FALSE,3.2
+386,2018,,"North Dakota","Unknown","85+ years","Female","Hispanic","Unintentional injury",1778,988068,179.9,179.9,2.13,175.8,184.1,"",179.9,90,FALSE,179.9
+387,2019,,"Arkansas","Unknown","85+ years","Male","Hispanic","Septicemia",56,147042,38.1,38.1,2.54,33.1,43.1,"",38.1,90,FALSE,38.1
+388,2011,,"Michigan","Unknown","55-64 years","Female","Hispanic","Nephritis",310,1258109,24.6,20.9,0.7,23.3,26,"",24.6,60,FALSE,20.9
+389,2012,,"Georgia","Unknown","85+ years","Female","Hispanic","Influenza and pneumonia",1325,1925282,68.8,68.8,0.95,67,70.7,"",68.8,90,FALSE,68.8
+390,2009,,"Vermont","Unknown","1-4 years","Male","Hispanic","Malignant neoplasms",732,1537403,47.6,40.5,0.88,45.9,49.3,"",47.6,2.5,FALSE,40.5
+391,2019,,"New Jersey","Unknown","1-4 years","Male","Hispanic","Influenza and pneumonia",50,1114087,4.5,3.8,0.32,3.9,5.1,"",4.5,2.5,FALSE,3.8
+392,1999,,"New York","Unknown","55-64 years","Male","Hispanic","Diabetes mellitus",307,688930,44.6,37.9,1.27,42.1,47.1,"",44.6,60,FALSE,37.9
+393,2009,,"West Virginia","Unknown","45-54 years","Male","Hispanic","Unintentional injury",158,336201,47,39.9,1.87,43.3,50.7,"",47,50,FALSE,39.9
+394,2013,,"Washington","Unknown","25-34 years","Male","Hispanic","Nephritis",55,1427855,3.9,3.3,0.26,3.3,4.4,"",3.9,30,FALSE,3.3
+395,2010,,"Connecticut","Unknown","< 1 year","Female","Hispanic","Diabetes mellitus",76,1184349,6.4,5.5,0.37,5.7,7.1,"",6.4,0.5,FALSE,5.5
+396,2012,,"South Carolina","Unknown","35-44 years","Female","Hispanic","Influenza and pneumonia",54,1023829,5.3,4.5,0.36,4.6,6,"",5.3,40,FALSE,4.5
+397,1999,,"New Mexico","Unknown","35-44 years","Male","Hispanic","Chronic lower respiratory diseases",75,653716,11.5,9.8,0.66,10.2,12.8,"",11.5,40,FALSE,9.8
+398,1999,,"Texas","Unknown","1-4 years","Female","Hispanic","Malignant neoplasms",38,81177,46.8,39.8,3.8,39.4,54.3,"",46.8,2.5,FALSE,39.8
+399,2013,,"Texas","Unknown","5-14 years","Female","Hispanic","Intentional self-harm",43,1281830,3.4,2.9,0.26,2.9,3.9,"",3.4,10,FALSE,2.9
+400,2010,,"Minnesota","Unknown","< 1 year","Male","Asian/Pacific Islander","Influenza and pneumonia",101,1958175,5.2,4.4,0.26,4.7,5.7,"",5.2,0.5,FALSE,4.4
+401,2018,,"Pennsylvania","Unknown","35-44 years","Male","Hispanic","Chronic lower respiratory diseases",34,357268,9.5,8.1,0.82,7.9,11.1,"",9.5,40,FALSE,8.1
+402,2011,,"Washington","Unknown","75-84 years","Male","Hispanic","Malignant neoplasms",2678,397237,674.2,674.2,6.51,661.4,686.9,"",674.2,80,FALSE,674.2
+403,1999,,"New Mexico","Unknown","1-4 years","Female","Hispanic","Unintentional injury",124,931394,13.3,11.3,0.6,12.1,14.5,"",13.3,2.5,FALSE,11.3
+404,2009,,"Nebraska","Unknown","15-24 years","Male","Hispanic","Intentional self-harm",5,152267,3.3,2.8,0.73,1.8,4.7,"",3.3,20,TRUE,2.8
+405,2012,,"Illinois","Unknown","75-84 years","Male","Hispanic","COVID-19",164,72421,226.5,226.5,8.84,209.1,243.8,"",226.5,80,FALSE,226.5
+406,2013,,"Texas","Unknown","< 1 year","Male","Hispanic","Chronic lower respiratory diseases",13,126684,10.3,8.7,1.42,7.5,13.1,"",10.3,0.5,FALSE,8.7
+407,2011,,"West Virginia","Unknown","75-84 years","Female","Hispanic","Chronic liver disease and cirrhosis",211,472913,44.6,44.6,1.54,41.6,47.6,"",44.6,80,FALSE,44.6
+408,2009,,"Ohio","Unknown","45-54 years","Female","Asian/Pacific Islander","Parkinson disease",53,654494,8.1,6.9,0.56,7,9.2,"",8.1,50,FALSE,6.9
+409,2016,,"Georgia","Unknown","35-44 years","Female","Hispanic","Parkinson disease",26,1220229,2.1,1.8,0.21,1.7,2.5,"",2.1,40,FALSE,1.8
+410,2016,,"Alabama","Unknown","< 1 year","Female","Hispanic","Essential hypertension",21,993855,2.1,1.8,0.23,1.7,2.6,"",2.1,0.5,FALSE,1.8
+411,2010,,"Minnesota","Unknown","55-64 years","Male","Hispanic","Parkinson disease",82,579134,14.2,12,0.78,12.6,15.7,"",14.2,60,FALSE,12
+412,1999,,"Maine","Unknown","1-4 years","Male","Hispanic","Parkinson disease",35,1432828,2.4,2.1,0.21,2,2.8,"",2.4,2.5,FALSE,2.1
+413,2014,,"California","Unknown","55-64 years","Male","Hispanic","Diseases of heart",6365,1851007,343.9,292.3,2.16,339.6,348.1,"",343.9,60,FALSE,292.3
+414,2010,,"Oregon","Unknown","5-14 years","Female","Hispanic","Cerebrovascular diseases",69,603416,11.4,9.7,0.69,10.1,12.8,"",11.4,10,FALSE,9.7
+415,2005,,"Hawaii","Unknown","< 1 year","Male","American Indian/Alaska Native","Unintentional injury",119,949584,12.5,10.7,0.57,11.4,13.7,"",12.5,0.5,FALSE,10.7
+416,2000,,"Massachusetts","Unknown","1-4 years","Male","Hispanic","Chronic lower respiratory diseases",20,169419,11.8,10,1.32,9.2,14.4,"",11.8,2.5,FALSE,10
+417,2017,,"Louisiana","Unknown","5-14 years","Male","Hispanic","Septicemia",9,355205,2.5,2.2,0.42,1.7,3.4,"",2.5,10,TRUE,2.2
+418,2007,,"Kansas","Unknown","35-44 years","Male","Hispanic","Nephritis",41,904039,4.5,3.9,0.35,3.8,5.2,"",4.5,40,FALSE,3.9
+419,2019,,"Vermont","Unknown","85+ years","Male","Hispanic","Nephritis",288,504118,57.1,57.1,1.68,53.8,60.4,"",57.1,90,FALSE,57.1
+420,2002,,"Rhode Island","Unknown","5-14 years","Female","Hispanic","Influenza and pneumonia",25,536118,4.7,4,0.47,3.7,5.6,"",4.7,10,FALSE,4
+421,2018,,"Colorado","Unknown","55-64 years","Female","Hispanic","Unintentional injury",861,1110595,77.5,65.9,1.32,74.9,80.1,"",77.5,60,FALSE,65.9
+422,2007,,"Texas","Unknown","85+ years","Male","Hispanic","Unintentional injury",1906,1081540,176.2,176.2,2.02,172.3,180.2,"",176.2,90,FALSE,176.2
+423,2001,,"Georgia","Unknown","85+ years","Male","Hispanic","Nephritis",622,1015587,61.2,61.2,1.23,58.8,63.7,"",61.2,90,FALSE,61.2
+424,2008,,"Ohio","Unknown","15-24 years","Female","Hispanic","Diabetes mellitus",43,671477,6.4,5.4,0.49,5.4,7.4,"",6.4,20,FALSE,5.4
+425,2009,,"Arkansas","Unknown","65-74 years","Male","Hispanic","Chronic liver disease and cirrhosis",39,137679,28.3,24.1,2.27,23.9,32.8,"",28.3,70,FALSE,24.1
+426,2002,,"New Mexico","Unknown","35-44 years","Female","Hispanic","Cerebrovascular diseases",130,1059908,12.3,10.4,0.54,11.2,13.3,"",12.3,40,FALSE,10.4
+427,2020,,"Louisiana","Unknown","85+ years","Male","Asian/Pacific Islander","COVID-19",2237,1126845,198.5,198.5,2.1,194.4,202.6,"",198.5,90,FALSE,198.5
+428,2000,,"Tennessee","Unknown","75-84 years","Male","Hispanic","Unintentional injury",1473,829381,177.6,177.6,2.31,173.1,182.1,"",177.6,80,FALSE,177.6
+429,2010,,"Louisiana","Unknown","65-74 years","Female","Hispanic","Chronic liver disease and cirrhosis",306,873881,35,29.8,1,33.1,37,"",35,70,FALSE,29.8
+430,2007,,"Michigan","Unknown","< 1 year","Male","Hispanic","Chronic liver disease and cirrhosis",30,941443,3.2,2.7,0.29,2.6,3.8,"",3.2,0.5,FALSE,2.7
+433,2001,,"Connecticut","Unknown","65-74 years","Male","Hispanic","Essential hypertension",536,1904355,28.1,23.9,0.61,27,29.3,"",28.1,70,FALSE,23.9
+434,1999,,"Illinois","Unknown","85+ years","Male","Hispanic","Alzheimer disease",929,653705,142.1,142.1,2.33,137.5,146.7,"",142.1,90,FALSE,142.1
+435,2018,,"Vermont","Unknown","85+ years","Female","Hispanic","Unintentional injury",1760,1167795,150.7,150.7,1.8,147.2,154.2,"",150.7,90,FALSE,150.7
+436,2019,,"Vermont","Unknown","35-44 years","Female","Hispanic","Septicemia",2,62170,3.2,2.7,1.14,1,5.4,"",3.2,40,TRUE,2.7
+437,2019,,"New Mexico","Unknown","1-4 years","Male","Hispanic","Malignant neoplasms",707,1861769,38,32.3,0.71,36.6,39.4,"",38,2.5,FALSE,32.3
+438,2005,,"California","Unknown","45-54 years","Male","Hispanic","Nephritis",76,535329,14.2,12.1,0.81,12.6,15.8,"",14.2,50,FALSE,12.1
+439,2004,,"Utah","Unknown","15-24 years","Female","Hispanic","Diseases of heart",716,1423011,50.3,42.8,0.94,48.5,52.2,"",50.3,20,FALSE,42.8
+440,2013,,"West Virginia","Unknown","5-14 years","Female","Hispanic","COVID-19",229,1620818,14.1,12,0.47,13.2,15,"",14.1,10,FALSE,12
+441,2005,,"District of Columbia","Unknown","35-44 years","Female","Asian/Pacific Islander","Malignant neoplasms",642,1331676,48.2,41,0.95,46.3,50.1,"",48.2,40,FALSE,41
+442,2016,,"North Dakota","Unknown","1-4 years","Male","Hispanic","Essential hypertension",15,714811,2.1,1.8,0.27,1.6,2.6,"",2.1,2.5,FALSE,1.8
+443,2007,,"New Mexico","Unknown","25-34 years","Male","Hispanic","Cerebrovascular diseases",90,854955,10.5,8.9,0.55,9.4,11.6,"",10.5,30,FALSE,8.9
+444,2011,,"Oklahoma","Unknown","85+ years","Female","Hispanic","Influenza and pneumonia",34,44482,76.4,76.4,6.55,63.6,89.3,"",76.4,90,FALSE,76.4
+445,2010,,"Texas","Unknown","45-54 years","Male","Hispanic","Chronic liver disease and cirrhosis",93,858485,10.8,9.2,0.56,9.7,11.9,"",10.8,50,FALSE,9.2
+446,2000,,"Nevada","Unknown","55-64 years","Female","Asian/Pacific Islander","Chronic liver disease and cirrhosis",139,629632,22.1,18.8,0.94,20.2,23.9,"",22.1,60,FALSE,18.8
+447,1999,,"Utah","Unknown","25-34 years","Female","Hispanic","Cerebrovascular diseases",222,1549293,14.3,12.2,0.48,13.4,15.3,"",14.3,30,FALSE,12.2
+448,2000,,"South Dakota","Unknown","< 1 year","Female","Hispanic","Diseases of heart",802,1507775,53.2,45.2,0.94,51.4,55,"",53.2,0.5,FALSE,45.2
+449,2003,,"North Carolina","Unknown","25-34 years","Female","Hispanic","Chronic liver disease and cirrhosis",43,1293980,3.3,2.8,0.25,2.8,3.8,"",3.3,30,FALSE,2.8
+450,2010,,"Louisiana","Unknown","25-34 years","Male","Hispanic","Diabetes mellitus",83,1190884,7,5.9,0.38,6.2,7.7,"",7,30,FALSE,5.9
+451,2012,,"Georgia","Unknown","55-64 years","Female","Hispanic","Unintentional injury",1148,1446279,79.4,67.5,1.17,77.1,81.7,"",79.4,60,FALSE,67.5
+452,2010,,"Maine","Unknown","25-34 years","Male","Hispanic","Chronic liver disease and cirrhosis",47,1479364,3.2,2.7,0.23,2.7,3.6,"",3.2,30,FALSE,2.7
+454,2020,,"Kansas","Unknown","55-64 years","Female","American Indian/Alaska Native","Cerebrovascular diseases",545,816129,66.8,56.8,1.43,64,69.6,"",66.8,60,FALSE,56.8
+455,2005,,"New York","Unknown","5-14 years","Male","Hispanic","Intentional self-harm",25,588981,4.2,3.6,0.42,3.4,5.1,"",4.2,10,FALSE,3.6
+456,2012,,"Washington","Unknown","5-14 years","Female","Hispanic","Septicemia",16,712812,2.2,1.9,0.28,1.7,2.8,"",2.2,10,FALSE,1.9
+457,2016,,"Nebraska","Unknown","< 1 year","Male","Hispanic","Cerebrovascular diseases",72,814319,8.8,7.5,0.52,7.8,9.9,"",8.8,0.5,FALSE,7.5
+458,2009,,"Idaho","Unknown","65-74 years","Male","Hispanic","COVID-19",1911,1186742,161,136.9,1.84,157.4,164.6,"",161,70,FALSE,136.9
+459,1999,,"Maine","Unknown","25-34 years","Female","Hispanic","Influenza and pneumonia",89,1601213,5.6,4.7,0.29,5,6.1,"",5.6,30,FALSE,4.7
+460,2009,,"Arizona","Unknown","5-14 years","Female","Hispanic","Influenza and pneumonia",86,1753653,4.9,4.2,0.26,4.4,5.4,"",4.9,10,FALSE,4.2
+461,2002,,"Montana","Unknown","45-54 years","Female","Hispanic","Intentional self-harm",78,493098,15.8,13.4,0.9,14.1,17.6,"",15.8,50,FALSE,13.4
+462,2015,,"Delaware","Unknown","75-84 years","Male","Hispanic","COVID-19",137,58922,232.5,232.5,9.93,213,252,"",232.5,80,FALSE,232.5
+463,2010,,"Nevada","Unknown","1-4 years","Female","Hispanic","Influenza and pneumonia",76,1577721,4.8,4.1,0.28,4.3,5.4,"",4.8,2.5,FALSE,4.1
+464,2004,,"Connecticut","Unknown","35-44 years","Male","Hispanic","Cerebrovascular diseases",237,1912506,12.4,10.5,0.4,11.6,13.2,"",12.4,40,FALSE,10.5
+465,2018,,"Louisiana","Unknown","1-4 years","Male","Hispanic","Unintentional injury",13,113758,11.4,9.7,1.58,8.3,14.5,"",11.4,2.5,FALSE,9.7
+466,2009,,"Florida","Unknown","45-54 years","Female","Hispanic","COVID-19",1262,1886151,66.9,56.9,0.94,65.1,68.8,"",66.9,50,FALSE,56.9
+467,2002,,"Virginia","Unknown","35-44 years","Female","Hispanic","Nephritis",45,1094935,4.1,3.5,0.31,3.5,4.7,"",4.1,40,FALSE,3.5
+468,2003,,"Kansas","Unknown","55-64 years","Male","Hispanic","Malignant neoplasms",2965,1024430,289.4,246,2.66,284.2,294.6,"",289.4,60,FALSE,246
+469,2016,,"Connecticut","Unknown","85+ years","Male","Hispanic","Essential hypertension",557,1873235,29.7,29.7,0.63,28.5,31,"",29.7,90,FALSE,29.7
+470,2013,,"Kentucky","Unknown","< 1 year","Female","Hispanic","COVID-19",171,1257527,13.6,11.6,0.52,12.6,14.6,"",13.6,0.5,FALSE,11.6
+471,2013,,"District of Columbia","Unknown","15-24 years","Female","Hispanic","Parkinson disease",25,1166923,2.1,1.8,0.21,1.7,2.6,"",2.1,20,FALSE,1.8
+472,1999,,"Massachusetts","Unknown","5-14 years","Male","Hispanic","Unintentional injury",160,1097268,14.6,12.4,0.58,13.5,15.7,"",14.6,10,FALSE,12.4
+473,2003,,"Florida","Unknown","75-84 years","Female","American Indian/Alaska Native","Chronic lower respiratory diseases",1100,717953,153.2,153.2,2.31,148.7,157.7,"",153.2,80,FALSE,153.2
+474,1999,,"New Mexico","Unknown","1-4 years","Male","Hispanic","Intentional self-harm",27,751052,3.6,3.1,0.35,2.9,4.3,"",3.6,2.5,FALSE,3.1
+475,2011,,"South Dakota","Unknown","65-74 years","Male","Hispanic","Diseases of heart",3275,613316,534,453.9,4.67,524.8,543.1,"",534,70,FALSE,453.9
+476,2009,,"New Jersey","Unknown","65-74 years","Male","Hispanic","Essential hypertension",50,206561,24.2,20.6,1.71,20.9,27.6,"",24.2,70,FALSE,20.6
+477,2008,,"South Carolina","Unknown","55-64 years","Male","Hispanic","Chronic liver disease and cirrhosis",402,1910571,21,17.9,0.52,20,22.1,"",21,60,FALSE,17.9
+478,2009,,"Florida","Unknown","65-74 years","Female","Hispanic","Unintentional injury",554,407394,136,115.6,2.89,130.3,141.6,"",136,70,FALSE,115.6
+479,2002,,"South Carolina","Unknown","< 1 year","Male","Hispanic","Unintentional injury",238,1851166,12.9,10.9,0.42,12,13.7,"",12.9,0.5,FALSE,10.9
+480,2015,,"South Carolina","Unknown","25-34 years","Male","Hispanic","Diseases of heart",366,888536,41.2,35,1.08,39.1,43.3,"",41.2,30,FALSE,35
+481,2018,,"West Virginia","Unknown","25-34 years","Female","Asian/Pacific Islander","Cerebrovascular diseases",53,545950,9.7,8.3,0.67,8.4,11,"",9.7,30,FALSE,8.3
+482,2012,,"District of Columbia","Unknown","85+ years","Male","American Indian/Alaska Native","Parkinson disease",335,1226720,27.3,27.3,0.75,25.8,28.8,"",27.3,90,FALSE,27.3
+483,2016,,"New Jersey","Unknown","45-54 years","Male","Hispanic","Unintentional injury",34,73337,46.4,39.4,3.98,38.6,54.2,"",46.4,50,FALSE,39.4
+484,2017,,"Tennessee","Unknown","35-44 years","Female","Hispanic","Diseases of heart",784,1727429,45.4,38.6,0.81,43.8,47,"",45.4,40,FALSE,38.6
+485,2012,,"Arkansas","Unknown","65-74 years","Male","Hispanic","Nephritis",676,1815955,37.2,31.6,0.72,35.8,38.6,"",37.2,70,FALSE,31.6
+486,1999,,"California","Unknown","65-74 years","Male","Asian/Pacific Islander","Nephritis",779,1497487,52,44.2,0.93,50.2,53.8,"",52,70,FALSE,44.2
+487,2007,,"Texas","Unknown","45-54 years","Female","Hispanic","COVID-19",854,1374295,62.1,52.8,1.06,60.1,64.2,"",62.1,50,FALSE,52.8
+489,2003,,"Illinois","Unknown","25-34 years","Male","Hispanic","Malignant neoplasms",443,1028564,43.1,36.6,1.02,41.1,45.1,"",43.1,30,FALSE,36.6
+490,2011,,"Wyoming","Unknown","55-64 years","Female","Hispanic","Influenza and pneumonia",319,943463,33.8,28.7,0.95,32,35.7,"",33.8,60,FALSE,28.7
+491,2004,,"Louisiana","Unknown","15-24 years","Male","Hispanic","Intentional self-harm",65,1854114,3.5,3,0.22,3.1,3.9,"",3.5,20,FALSE,3
+492,2017,,"Utah","Unknown","< 1 year","Female","Hispanic","Cerebrovascular diseases",85,929185,9.1,7.8,0.5,8.2,10.1,"",9.1,0.5,FALSE,7.8
+493,2005,,"Tennessee","Unknown","55-64 years","Male","Hispanic","Unintentional injury",315,343557,91.7,77.9,2.58,86.6,96.8,"",91.7,60,FALSE,77.9
+494,2007,,"South Carolina","Unknown","45-54 years","Female","Hispanic","Influenza and pneumonia",379,1871899,20.2,17.2,0.52,19.2,21.3,"",20.2,50,FALSE,17.2
+495,2011,,"Vermont","Unknown","45-54 years","Female","Hispanic","Influenza and pneumonia",209,1056826,19.8,16.8,0.68,18.4,21.1,"",19.8,50,FALSE,16.8
+496,1999,,"New York","Unknown","5-14 years","Male","Asian/Pacific Islander","COVID-19",110,691351,15.9,13.5,0.76,14.4,17.4,"",15.9,10,FALSE,13.5
+497,2018,,"Maine","Unknown","45-54 years","Female","Hispanic","Unintentional injury",55,108695,50.6,43,3.41,43.9,57.3,"",50.6,50,FALSE,43
+498,2011,,"District of Columbia","Unknown","85+ years","Female","Hispanic","Cerebrovascular diseases",120,65154,184.2,184.2,8.41,167.7,200.7,"",184.2,90,FALSE,184.2
+499,2013,,"Tennessee","Unknown","35-44 years","Male","American Indian/Alaska Native","Nephritis",54,1414579,3.8,3.2,0.26,3.3,4.3,"",3.8,40,FALSE,3.2
+500,2014,,"Kentucky","Unknown","85+ years","Female","Hispanic","Unintentional injury",327,187091,174.8,174.8,4.83,165.3,184.3,"",174.8,90,FALSE,174.8
+501,2007,,"West Virginia","Unknown","45-54 years","Female","Hispanic","Intentional self-harm",118,750107,15.7,13.4,0.72,14.3,17.2,"",15.7,50,FALSE,13.4
+502,2009,,"Maryland","Unknown","35-44 years","Female","Hispanic","Influenza and pneumonia",31,607382,5.1,4.3,0.46,4.2,6,"",5.1,40,FALSE,4.3
+503,2006,,"West Virginia","Unknown","55-64 years","Male","Hispanic","Diseases of heart",1481,427564,346.4,294.4,4.5,337.6,355.2,"",346.4,60,FALSE,294.4
+504,2010,,"New York","Unknown","35-44 years","Male","American Indian/Alaska Native","COVID-19",227,1672872,13.6,11.5,0.45,12.7,14.5,"",13.6,40,FALSE,11.5
+505,2015,,"New Mexico","Unknown","55-64 years","Male","Hispanic","Nephritis",196,835142,23.5,19.9,0.84,21.8,25.1,"",23.5,60,FALSE,19.9
+506,2020,,"Missouri","Unknown","45-54 years","Male","Asian/Pacific Islander","Diabetes mellitus",347,1522614,22.8,19.4,0.61,21.6,24,"",22.8,50,FALSE,19.4
+507,1999,,"Alabama","Unknown","35-44 years","Male","Hispanic","Chronic lower respiratory diseases",89,706794,12.6,10.7,0.67,11.3,13.9,"",12.6,40,FALSE,10.7
+508,1999,,"South Dakota","Unknown","65-74 years","Male","Hispanic","Alzheimer disease",1008,981257,102.7,87.3,1.62,99.6,105.9,"",102.7,70,FALSE,87.3
+509,2008,,"South Dakota","Unknown","1-4 years","Female","Hispanic","Diseases of heart",243,536585,45.3,38.5,1.45,42.4,48.1,"",45.3,2.5,FALSE,38.5
+510,2009,,"West Virginia","Unknown","15-24 years","Female","American Indian/Alaska Native","Chronic lower respiratory diseases",171,1646184,10.4,8.8,0.4,9.6,11.2,"",10.4,20,FALSE,8.8
+511,2006,,"New Mexico","Unknown","85+ years","Male","Hispanic","Alzheimer disease",720,536459,134.2,134.2,2.5,129.3,139.1,"",134.2,90,FALSE,134.2
+512,2018,,"South Dakota","Unknown","65-74 years","Female","Hispanic","Alzheimer disease",912,1117487,81.6,69.4,1.35,79,84.3,"",81.6,70,FALSE,69.4
+513,2002,,"Wisconsin","Unknown","65-74 years","Male","Hispanic","Chronic lower respiratory diseases",1076,830081,129.6,110.2,1.98,125.8,133.5,"",129.6,70,FALSE,110.2
+514,2018,,"Nebraska","Unknown","1-4 years","Male","Hispanic","Diseases of heart",141,299496,47.1,40,1.98,43.2,51,"",47.1,2.5,FALSE,40
+515,2010,,"Nevada","Unknown","65-74 years","Male","Hispanic","Septicemia",175,564560,31,26.3,1.17,28.7,33.3,"",31,70,FALSE,26.3
+516,2006,,"Georgia","Unknown","65-74 years","Female","Hispanic","COVID-19",627,420241,149.2,126.8,2.98,143.4,155,"",149.2,70,FALSE,126.8
+517,2014,,"Iowa","Unknown","75-84 years","Female","Asian/Pacific Islander","Chronic lower respiratory diseases",729,490325,148.7,148.7,2.75,143.3,154.1,"",148.7,80,FALSE,148.7
+518,2013,,"Mississippi","Unknown","55-64 years","Male","Hispanic","Chronic lower respiratory diseases",782,1127197,69.4,59,1.24,66.9,71.8,"",69.4,60,FALSE,59
+519,2013,,"Michigan","Unknown","45-54 years","Male","Hispanic","Alzheimer disease",225,663817,33.9,28.8,1.13,31.7,36.1,"",33.9,50,FALSE,28.8
+520,2013,,"District of Columbia","Unknown","35-44 years","Male","Hispanic","Septicemia",19,833892,2.3,1.9,0.26,1.8,2.8,"",2.3,40,FALSE,1.9
+521,2016,,"Mississippi","Unknown","35-44 years","Male","Hispanic","Essential hypertension",25,1070944,2.3,2,0.23,1.9,2.8,"",2.3,40,FALSE,2
+522,2010,,"New Jersey","Unknown","55-64 years","Male","Asian/Pacific Islander","Chronic lower respiratory diseases",1032,1586714,65,55.3,1.01,63.1,67,"",65,60,FALSE,55.3
+523,2004,,"Michigan","Unknown","75-84 years","Female","Hispanic","Intentional self-harm",980,1731361,56.6,56.6,0.9,54.8,58.4,"",56.6,80,FALSE,56.6
+524,2000,,"New Hampshire","Unknown","15-24 years","Female","Hispanic","Diabetes mellitus",88,1378940,6.4,5.4,0.34,5.7,7,"",6.4,20,FALSE,5.4
+525,2015,,"Connecticut","Unknown","15-24 years","Male","Hispanic","Diabetes mellitus",82,1197540,6.8,5.8,0.38,6.1,7.6,"",6.8,20,FALSE,5.8
+526,2007,,"Delaware","Unknown","< 1 year","Male","Hispanic","Alzheimer disease",52,657501,7.9,6.7,0.55,6.8,9,"",7.9,0.5,FALSE,6.7
+527,2012,,"Wisconsin","Unknown","< 1 year","Female","Hispanic","Essential hypertension",40,1646480,2.4,2.1,0.19,2.1,2.8,"",2.4,0.5,FALSE,2.1
+528,2005,,"Montana","Unknown","5-14 years","Female","American Indian/Alaska Native","Parkinson disease",31,1503092,2.1,1.8,0.19,1.7,2.4,"",2.1,10,FALSE,1.8
+529,2006,,"Tennessee","Unknown","55-64 years","Female","Hispanic","Intentional self-harm",215,903626,23.8,20.2,0.81,22.2,25.4,"",23.8,60,FALSE,20.2
+530,2012,,"Illinois","Unknown","< 1 year","Male","Hispanic","Cerebrovascular diseases",75,606436,12.4,10.5,0.71,11,13.8,"",12.4,0.5,FALSE,10.5
+531,2005,,"North Dakota","Unknown","55-64 years","Female","Hispanic","Nephritis",454,1768927,25.7,21.8,0.6,24.5,26.8,"",25.7,60,FALSE,21.8
+532,2002,,"Alabama","Unknown","5-14 years","Female","Hispanic","Chronic liver disease and cirrhosis",19,595392,3.2,2.7,0.37,2.5,3.9,"",3.2,10,FALSE,2.7
+533,2010,,"Rhode Island","Unknown","< 1 year","Female","Hispanic","Unintentional injury",27,211652,12.8,10.8,1.23,10.4,15.2,"",12.8,0.5,FALSE,10.8
+534,2010,,"New Jersey","Unknown","45-54 years","Male","Hispanic","Chronic lower respiratory diseases",279,587125,47.5,40.4,1.42,44.7,50.3,"",47.5,50,FALSE,40.4
+535,2005,,"Indiana","Unknown","25-34 years","Male","Hispanic","Alzheimer disease",181,1932359,9.4,8,0.35,8.7,10,"",9.4,30,FALSE,8
+536,2018,,"Arkansas","Unknown","65-74 years","Male","Hispanic","Chronic liver disease and cirrhosis",64,205478,31.1,26.5,1.95,27.3,35,"",31.1,70,FALSE,26.5
+537,2020,,"Wyoming","Unknown","55-64 years","Male","Hispanic","Diseases of heart",5378,1646119,326.7,277.7,2.23,322.3,331.1,"",326.7,60,FALSE,277.7
+538,2013,,"West Virginia","Unknown","1-4 years","Female","Hispanic","Alzheimer disease",78,953269,8.2,7,0.46,7.3,9.1,"",8.2,2.5,FALSE,7
+539,2016,,"South Dakota","Unknown","55-64 years","Female","Hispanic","Chronic liver disease and cirrhosis",151,839458,18,15.3,0.73,16.6,19.4,"",18,60,FALSE,15.3
+540,2006,,"Missouri","Unknown","45-54 years","Male","Hispanic","Essential hypertension",91,920606,9.9,8.4,0.52,8.9,10.9,"",9.9,50,FALSE,8.4
+541,2004,,"Texas","Unknown","25-34 years","Male","Hispanic","Essential hypertension",19,700561,2.7,2.3,0.31,2.1,3.3,"",2.7,30,FALSE,2.3
+542,2020,,"Wyoming","Unknown","15-24 years","Male","Hispanic","Diseases of heart",626,1550576,40.4,34.3,0.81,38.8,42,"",40.4,20,FALSE,34.3
+544,2006,,"Alaska","Unknown","45-54 years","Female","Hispanic","Chronic lower respiratory diseases",406,1032365,39.3,33.4,0.98,37.4,41.2,"",39.3,50,FALSE,33.4
+545,2016,,"Maryland","Unknown","35-44 years","Female","American Indian/Alaska Native","Nephritis",28,732782,3.8,3.2,0.36,3.1,4.5,"",3.8,40,FALSE,3.2
+546,2001,,"Tennessee","Unknown","5-14 years","Male","Hispanic","Influenza and pneumonia",71,1399225,5.1,4.3,0.3,4.5,5.7,"",5.1,10,FALSE,4.3
+547,2016,,"West Virginia","Unknown","65-74 years","Female","Hispanic","Alzheimer disease",197,230447,85.5,72.7,3.05,79.5,91.5,"",85.5,70,FALSE,72.7
+548,2013,,"Missouri","Unknown","75-84 years","Male","Hispanic","Influenza and pneumonia",763,1185284,64.4,64.4,1.17,62.1,66.7,"",64.4,80,FALSE,64.4
+549,2000,,"Oklahoma","Unknown","25-34 years","Female","American Indian/Alaska Native","Diabetes mellitus",34,507544,6.7,5.7,0.57,5.6,7.8,"",6.7,30,FALSE,5.7
+550,2016,,"Alabama","Unknown","< 1 year","Female","Hispanic","Cerebrovascular diseases",88,712929,12.3,10.5,0.66,11.1,13.6,"",12.3,0.5,FALSE,10.5
+551,2004,,"Delaware","Unknown","45-54 years","Male","Hispanic","Malignant neoplasms",2726,1470632,185.4,157.6,1.78,181.9,188.8,"",185.4,50,FALSE,157.6
+552,2009,,"California","Unknown","35-44 years","Male","Asian/Pacific Islander","Diseases of heart",340,650366,52.3,44.4,1.42,49.5,55.1,"",52.3,40,FALSE,44.4
+553,2003,,"Virginia","Unknown","85+ years","Female","Hispanic","Essential hypertension",732,1845124,39.7,39.7,0.73,38.2,41.1,"",39.7,90,FALSE,39.7
+554,2020,,"Colorado","Unknown","35-44 years","Male","Hispanic","Diseases of heart",549,1271000,43.2,36.7,0.92,41.4,45,"",43.2,40,FALSE,36.7
+555,2018,,"Minnesota","Unknown","25-34 years","Male","Hispanic","Malignant neoplasms",37,107462,34.4,29.3,2.83,28.9,40,"",34.4,30,FALSE,29.3
+556,2012,,"New Hampshire","Unknown","75-84 years","Female","Hispanic","Chronic liver disease and cirrhosis",752,1869868,40.2,40.2,0.73,38.8,41.7,"",40.2,80,FALSE,40.2
+557,2018,,"Georgia","Unknown","1-4 years","Female","Hispanic","Diseases of heart",152,341596,44.5,37.8,1.8,41,48,"",44.5,2.5,FALSE,37.8
+558,2017,,"Hawaii","Unknown","35-44 years","Male","Asian/Pacific Islander","COVID-19",175,1309486,13.4,11.4,0.51,12.4,14.4,"",13.4,40,FALSE,11.4
+559,2011,,"Nevada","Unknown","45-54 years","Male","Hispanic","Chronic lower respiratory diseases",584,1221247,47.8,40.6,0.99,45.9,49.8,"",47.8,50,FALSE,40.6
+560,2010,,"Montana","Unknown","35-44 years","Female","Hispanic","Cerebrovascular diseases",94,945534,9.9,8.5,0.51,8.9,10.9,"",9.9,40,FALSE,8.5
+561,2014,,"Delaware","Unknown","15-24 years","Female","Hispanic","Parkinson disease",18,1005386,1.8,1.5,0.21,1.4,2.2,"",1.8,20,FALSE,1.5
+562,2005,,"Texas","Unknown","25-34 years","Female","Asian/Pacific Islander","Influenza and pneumonia",83,1729321,4.8,4.1,0.26,4.3,5.3,"",4.8,30,FALSE,4.1
+563,2018,,"Nevada","Unknown","55-64 years","Male","Hispanic","Diabetes mellitus",270,625719,43.2,36.7,1.31,40.6,45.7,"",43.2,60,FALSE,36.7
+564,2004,,"Maine","Unknown","1-4 years","Female","Hispanic","Cerebrovascular diseases",197,1442062,13.7,11.6,0.49,12.7,14.6,"",13.7,2.5,FALSE,11.6
+565,2003,,"Michigan","Unknown","85+ years","Male","Hispanic","Essential hypertension",436,1077511,40.5,40.5,0.97,38.6,42.4,"",40.5,90,FALSE,40.5
+566,2020,,"South Carolina","Unknown","5-14 years","Female","Hispanic","Chronic lower respiratory diseases",50,631016,7.9,6.7,0.56,6.8,9,"",7.9,10,FALSE,6.7
+567,2009,,"New Hampshire","Unknown","65-74 years","Female","Hispanic","Chronic liver disease and cirrhosis",101,290906,34.7,29.5,1.73,31.3,38.1,"",34.7,70,FALSE,29.5
+568,2016,,"Montana","Unknown","65-74 years","Male","Hispanic","Chronic lower respiratory diseases",320,298242,107.3,91.2,3,101.4,113.2,"",107.3,70,FALSE,91.2
+569,2016,,"Georgia","Unknown","5-14 years","Male","American Indian/Alaska Native","Chronic lower respiratory diseases",44,447128,9.8,8.4,0.74,8.4,11.3,"",9.8,10,FALSE,8.4
+570,2015,,"Kentucky","Unknown","25-34 years","Male","American Indian/Alaska Native","Nephritis",49,1451640,3.4,2.9,0.24,2.9,3.8,"",3.4,30,FALSE,2.9
+571,2003,,"Pennsylvania","Unknown","75-84 years","Female","Hispanic","COVID-19",2157,986439,218.7,218.7,2.35,214.1,223.3,"",218.7,80,FALSE,218.7
+572,2012,,"Pennsylvania","Unknown","65-74 years","Male","Hispanic","Cerebrovascular diseases",1495,1319579,113.3,96.3,1.47,110.4,116.2,"",113.3,70,FALSE,96.3
+573,2015,,"Kentucky","Unknown","45-54 years","Male","Hispanic","Diabetes mellitus",447,1890555,23.6,20.1,0.56,22.5,24.7,"",23.6,50,FALSE,20.1
+574,2016,,"Missouri","Unknown","15-24 years","Male","Hispanic","Malignant neoplasms",155,365918,42.4,36,1.7,39,45.7,"",42.4,20,FALSE,36
+575,2020,,"Virginia","Unknown","35-44 years","Male","Asian/Pacific Islander","Septicemia",18,757153,2.4,2,0.28,1.8,2.9,"",2.4,40,FALSE,2
+576,2002,,"Maryland","Unknown","25-34 years","Female","Hispanic","COVID-19",52,402708,12.9,11,0.9,11.2,14.7,"",12.9,30,FALSE,11
+577,2007,,"Tennessee","Unknown","45-54 years","Male","Hispanic","Influenza and pneumonia",369,1710359,21.6,18.3,0.56,20.5,22.7,"",21.6,50,FALSE,18.3
+578,2003,,"Texas","Unknown","35-44 years","Male","Hispanic","Chronic lower respiratory diseases",17,157351,10.8,9.2,1.31,8.2,13.4,"",10.8,40,FALSE,9.2
+579,2017,,"California","Unknown","75-84 years","Female","Hispanic","Unintentional injury",3119,1741546,179.1,179.1,1.6,176,182.2,"",179.1,80,FALSE,179.1
+580,2003,,"California","Unknown","< 1 year","Male","Hispanic","Alzheimer disease",47,451711,10.4,8.8,0.76,8.9,11.9,"",10.4,0.5,FALSE,8.8
+581,1999,,"Vermont","Unknown","25-34 years","Female","Hispanic","Intentional self-harm",63,1412877,4.5,3.8,0.28,3.9,5,"",4.5,30,FALSE,3.8
+582,2020,,"North Carolina","Unknown","1-4 years","Female","Hispanic","Unintentional injury",163,1646284,9.9,8.4,0.39,9.1,10.7,"",9.9,2.5,FALSE,8.4
+583,2005,,"Michigan","Unknown","35-44 years","Male","Hispanic","Parkinson disease",34,1538706,2.2,1.9,0.19,1.8,2.6,"",2.2,40,FALSE,1.9
+585,2008,,"Michigan","Unknown","5-14 years","Female","Hispanic","Chronic lower respiratory diseases",90,840227,10.7,9.1,0.56,9.6,11.8,"",10.7,10,FALSE,9.1
+586,2004,,"Mississippi","Unknown","5-14 years","Male","Hispanic","Essential hypertension",55,1957514,2.8,2.4,0.19,2.4,3.2,"",2.8,10,FALSE,2.4
+587,2019,,"West Virginia","Unknown","45-54 years","Male","Hispanic","Alzheimer disease",65,217792,29.8,25.4,1.85,26.2,33.5,"",29.8,50,FALSE,25.4
+588,2001,,"Maine","Unknown","85+ years","Female","Hispanic","Unintentional injury",1684,961239,175.2,175.2,2.13,171,179.4,"",175.2,90,FALSE,175.2
+589,2011,,"Arizona","Unknown","55-64 years","Female","Hispanic","Nephritis",262,1193854,21.9,18.7,0.68,20.6,23.3,"",21.9,60,FALSE,18.7
+590,2016,,"Florida","Unknown","< 1 year","Female","Hispanic","Chronic liver disease and cirrhosis",7,260406,2.7,2.3,0.51,1.7,3.7,"",2.7,0.5,TRUE,2.3
+591,2013,,"Vermont","Unknown","25-34 years","Female","Hispanic","Diabetes mellitus",55,814245,6.8,5.7,0.46,5.9,7.6,"",6.8,30,FALSE,5.7
+592,2014,,"Illinois","Unknown","35-44 years","Male","Hispanic","Malignant neoplasms",472,1147162,41.1,35,0.95,39.3,43,"",41.1,40,FALSE,35
+593,1999,,"Delaware","Unknown","1-4 years","Female","Asian/Pacific Islander","Unintentional injury",66,466552,14.1,12,0.87,12.4,15.9,"",14.1,2.5,FALSE,12
+594,2000,,"District of Columbia","Unknown","5-14 years","Female","American Indian/Alaska Native","Septicemia",16,589214,2.7,2.3,0.34,2.1,3.4,"",2.7,10,FALSE,2.3
+595,1999,,"Connecticut","Unknown","45-54 years","Male","Hispanic","Diabetes mellitus",53,177860,29.8,25.3,2.05,25.8,33.8,"",29.8,50,FALSE,25.3
+596,2008,,"Minnesota","Unknown","15-24 years","Male","Hispanic","Alzheimer disease",160,1890040,8.5,7.2,0.33,7.8,9.1,"",8.5,20,FALSE,7.2
+597,2007,,"Montana","Unknown","85+ years","Female","Hispanic","Essential hypertension",755,1977873,38.2,38.2,0.69,36.8,39.5,"",38.2,90,FALSE,38.2
+598,2010,,"New Hampshire","Unknown","55-64 years","Male","Hispanic","Influenza and pneumonia",427,1427887,29.9,25.4,0.72,28.5,31.3,"",29.9,60,FALSE,25.4
+599,2013,,"Missouri","Unknown","85+ years","Male","Hispanic","Chronic liver disease and cirrhosis",460,1003572,45.8,45.8,1.07,43.7,47.9,"",45.8,90,FALSE,45.8
+600,2012,,"New Jersey","Unknown","55-64 years","Male","Hispanic","Cerebrovascular diseases",873,1322112,66,56.1,1.12,63.8,68.2,"",66,60,FALSE,56.1
+601,2017,,"New Mexico","Unknown","25-34 years","Male","Hispanic","COVID-19",44,339787,12.9,11,0.98,11,14.9,"",12.9,30,FALSE,11
+602,2005,,"Maryland","Unknown","< 1 year","Female","American Indian/Alaska Native","COVID-19",192,1109340,17.3,14.7,0.62,16.1,18.5,"",17.3,0.5,FALSE,14.7
+603,2003,,"Texas","Unknown","75-84 years","Male","Hispanic","Essential hypertension",575,1420177,40.5,40.5,0.84,38.8,42.1,"",40.5,80,FALSE,40.5
+604,2009,,"Oklahoma","Unknown","< 1 year","Male","Hispanic","Diabetes mellitus",117,1462927,8,6.8,0.37,7.3,8.7,"",8,0.5,FALSE,6.8
+605,2016,,"Louisiana","Unknown","35-44 years","Male","Hispanic","Diabetes mellitus",118,1885797,6.3,5.3,0.29,5.7,6.8,"",6.3,40,FALSE,5.3
+606,2012,,"New Mexico","Unknown","55-64 years","Female","Hispanic","Malignant neoplasms",4505,1588751,283.6,241,2.11,279.4,287.7,"",283.6,60,FALSE,241
+607,2014,,"Wyoming","Unknown","1-4 years","Male","Hispanic","Nephritis",66,1974943,3.3,2.8,0.21,2.9,3.7,"",3.3,2.5,FALSE,2.8
+608,2006,,"Indiana","Unknown","65-74 years","Female","Hispanic","Diseases of heart",6055,1125584,537.9,457.3,3.46,531.2,544.7,"",537.9,70,FALSE,457.3
+609,2020,,"Nebraska","Unknown","15-24 years","Female","Hispanic","Chronic lower respiratory diseases",16,155108,10.3,8.8,1.29,7.8,12.8,"",10.3,20,FALSE,8.8
+610,1999,,"Arizona","Unknown","1-4 years","Male","Hispanic","Nephritis",59,1416060,4.2,3.5,0.27,3.6,4.7,"",4.2,2.5,FALSE,3.5
+611,2009,,"California","Unknown","35-44 years","Male","Hispanic","Influenza and pneumonia",56,1247042,4.5,3.8,0.3,3.9,5.1,"",4.5,40,FALSE,3.8
+612,2003,,"Vermont","Unknown","55-64 years","Male","Hispanic","Parkinson disease",175,1065973,16.4,14,0.62,15.2,17.6,"",16.4,60,FALSE,14
+613,2004,,"Arkansas","Unknown","35-44 years","Female","Hispanic","Nephritis",27,694278,3.9,3.3,0.37,3.2,4.6,"",3.9,40,FALSE,3.3
+614,2010,,"Oklahoma","Unknown","5-14 years","Female","Hispanic","Diabetes mellitus",41,706503,5.8,4.9,0.45,4.9,6.7,"",5.8,10,FALSE,4.9
+615,2016,,"Alabama","Unknown","45-54 years","Female","Hispanic","Influenza and pneumonia",111,686290,16.2,13.7,0.77,14.7,17.7,"",16.2,50,FALSE,13.7
+616,2020,,"New Hampshire","Unknown","25-34 years","Male","Asian/Pacific Islander","Cerebrovascular diseases",30,268083,11.2,9.5,1.02,9.2,13.2,"",11.2,30,FALSE,9.5
+617,2000,,"Oklahoma","Unknown","1-4 years","Female","Hispanic","Diabetes mellitus",151,1946038,7.8,6.6,0.32,7.1,8.4,"",7.8,2.5,FALSE,6.6
+618,2007,,"District of Columbia","Unknown","5-14 years","Male","Hispanic","Essential hypertension",16,673179,2.4,2,0.3,1.8,3,"",2.4,10,FALSE,2
+619,2007,,"Washington","Unknown","< 1 year","Male","Hispanic","Cerebrovascular diseases",211,1916041,11,9.4,0.38,10.3,11.8,"",11,0.5,FALSE,9.4
+620,2012,,"Oklahoma","Unknown","55-64 years","Male","Hispanic","Influenza and pneumonia",294,796868,36.9,31.4,1.08,34.8,39,"",36.9,60,FALSE,31.4
+621,2001,,"Michigan","Unknown","45-54 years","Female","American Indian/Alaska Native","Essential hypertension",39,367384,10.6,9,0.85,8.9,12.3,"",10.6,50,FALSE,9
+622,2009,,"Ohio","Unknown","55-64 years","Female","Hispanic","Chronic lower respiratory diseases",490,643439,76.2,64.7,1.72,72.8,79.5,"",76.2,60,FALSE,64.7
+623,2011,,"Michigan","Unknown","5-14 years","Male","American Indian/Alaska Native","Diabetes mellitus",65,1014404,6.4,5.4,0.4,5.6,7.2,"",6.4,10,FALSE,5.4
+624,2006,,"Wyoming","Unknown","5-14 years","Male","Hispanic","Chronic lower respiratory diseases",78,864492,9,7.7,0.51,8,10,"",9,10,FALSE,7.7
+625,2014,,"Wyoming","Unknown","1-4 years","Female","Hispanic","Chronic lower respiratory diseases",87,820229,10.6,9,0.57,9.5,11.7,"",10.6,2.5,FALSE,9
+626,2012,,"Vermont","Unknown","45-54 years","Male","Asian/Pacific Islander","Septicemia",123,1232475,10,8.5,0.45,9.1,10.9,"",10,50,FALSE,8.5
+627,2015,,"New Hampshire","Unknown","< 1 year","Male","Hispanic","Intentional self-harm",14,379074,3.7,3.1,0.49,2.7,4.7,"",3.7,0.5,FALSE,3.1
+628,2004,,"Connecticut","Unknown","25-34 years","Female","Hispanic","Diabetes mellitus",98,1551917,6.3,5.4,0.32,5.7,6.9,"",6.3,30,FALSE,5.4
+629,2003,,"North Dakota","Unknown","85+ years","Female","Hispanic","Septicemia",30,65506,45.8,45.8,4.18,37.6,54,"",45.8,90,FALSE,45.8
+630,2004,,"Idaho","Unknown","55-64 years","Female","Hispanic","Chronic lower respiratory diseases",503,663164,75.8,64.5,1.69,72.5,79.2,"",75.8,60,FALSE,64.5
+631,1999,,"Delaware","Unknown","25-34 years","Male","Hispanic","Cerebrovascular diseases",66,460133,14.3,12.2,0.88,12.6,16.1,"",14.3,30,FALSE,12.2
+632,2016,,"North Carolina","Unknown","75-84 years","Male","Hispanic","Parkinson disease",401,1177373,34.1,34.1,0.85,32.4,35.7,"",34.1,80,FALSE,34.1
+633,2009,,"Montana","Unknown","65-74 years","Female","Hispanic","Influenza and pneumonia",161,281822,57.1,48.6,2.25,52.7,61.5,"",57.1,70,FALSE,48.6
+634,2003,,"Massachusetts","Unknown","15-24 years","Female","Hispanic","COVID-19",260,1799062,14.5,12.3,0.45,13.6,15.3,"",14.5,20,FALSE,12.3
+635,2002,,"Kentucky","Unknown","1-4 years","Male","Hispanic","Influenza and pneumonia",76,1456166,5.2,4.4,0.3,4.6,5.8,"",5.2,2.5,FALSE,4.4
+636,2007,,"Louisiana","Unknown","25-34 years","Male","Asian/Pacific Islander","Intentional self-harm",75,1985115,3.8,3.2,0.22,3.4,4.2,"",3.8,30,FALSE,3.2
+637,2005,,"Delaware","Unknown","75-84 years","Female","Hispanic","Diseases of heart",8648,1101600,785,785,4.22,776.8,793.3,"",785,80,FALSE,785
+638,2002,,"New Hampshire","Unknown","15-24 years","Female","Hispanic","Septicemia",20,748694,2.7,2.3,0.3,2.1,3.3,"",2.7,20,FALSE,2.3
+639,2008,,"Hawaii","Unknown","75-84 years","Male","Hispanic","Chronic lower respiratory diseases",3000,1754524,171,171,1.56,167.9,174,"",171,80,FALSE,171
+640,2015,,"Oregon","Unknown","45-54 years","Male","Hispanic","Diseases of heart",288,177542,162.2,137.9,4.78,152.8,171.6,"",162.2,50,FALSE,137.9
+641,2002,,"North Carolina","Unknown","75-84 years","Male","Hispanic","Alzheimer disease",1836,1192329,154,154,1.8,150.5,157.5,"",154,80,FALSE,154
+642,2013,,"Rhode Island","Unknown","45-54 years","Male","Hispanic","Diseases of heart",1832,954093,192,163.2,2.24,187.6,196.4,"",192,50,FALSE,163.2
+643,2015,,"Missouri","Unknown","65-74 years","Female","Hispanic","Malignant neoplasms",1424,300675,473.6,402.6,6.28,461.3,485.9,"",473.6,70,FALSE,402.6
+644,2019,,"Utah","Unknown","65-74 years","Male","Hispanic","Unintentional injury",825,681852,121,102.8,2.11,116.9,125.1,"",121,70,FALSE,102.8
+645,2016,,"Delaware","Unknown","55-64 years","Female","Hispanic","Septicemia",174,1241806,14,11.9,0.53,13,15.1,"",14,60,FALSE,11.9
+646,2004,,"Wisconsin","Unknown","85+ years","Female","Hispanic","Influenza and pneumonia",1030,1383852,74.4,74.4,1.16,72.2,76.7,"",74.4,90,FALSE,74.4
+647,2016,,"Hawaii","Unknown","15-24 years","Male","Hispanic","Alzheimer disease",44,494048,8.9,7.6,0.67,7.6,10.2,"",8.9,20,FALSE,7.6
+648,2018,,"Nebraska","Unknown","35-44 years","Male","Hispanic","Septicemia",22,815151,2.7,2.3,0.29,2.1,3.3,"",2.7,40,FALSE,2.3
+649,2015,,"Connecticut","Unknown","15-24 years","Male","Hispanic","Influenza and pneumonia",44,995858,4.4,3.8,0.33,3.8,5.1,"",4.4,20,FALSE,3.8
+650,2016,,"Florida","Unknown","15-24 years","Male","Hispanic","Parkinson disease",28,1427805,2,1.7,0.19,1.6,2.3,"",2,20,FALSE,1.7
+651,2010,,"Vermont","Unknown","55-64 years","Male","Hispanic","Septicemia",83,473685,17.5,14.9,0.96,15.6,19.4,"",17.5,60,FALSE,14.9
+652,2014,,"Maryland","Unknown","5-14 years","Male","Hispanic","Unintentional injury",220,1684005,13.1,11.1,0.44,12.2,13.9,"",13.1,10,FALSE,11.1
+653,2017,,"Colorado","Unknown","85+ years","Female","Hispanic","Diabetes mellitus",554,703741,78.7,78.7,1.67,75.4,82,"",78.7,90,FALSE,78.7
+654,2012,,"Virginia","Unknown","45-54 years","Female","Hispanic","Essential hypertension",195,1877129,10.4,8.8,0.37,9.7,11.1,"",10.4,50,FALSE,8.8
+655,2017,,"Wyoming","Unknown","5-14 years","Female","Hispanic","Essential hypertension",15,577018,2.6,2.2,0.34,1.9,3.3,"",2.6,10,FALSE,2.2
+656,2019,,"South Carolina","Unknown","75-84 years","Female","Asian/Pacific Islander","Alzheimer disease",35,28123,124.5,124.5,10.52,103.8,145.1,"",124.5,80,FALSE,124.5
+657,2012,,"Virginia","Unknown","45-54 years","Male","Hispanic","COVID-19",723,1447041,50,42.5,0.93,48.1,51.8,"",50,50,FALSE,42.5
+658,2002,,"Maine","Unknown","25-34 years","Female","Hispanic","Nephritis",72,1958147,3.7,3.1,0.22,3.3,4.1,"",3.7,30,FALSE,3.1
+659,1999,,"California","Unknown","1-4 years","Male","Hispanic","Alzheimer disease",104,1113131,9.3,7.9,0.46,8.4,10.2,"",9.3,2.5,FALSE,7.9
+660,2015,,"Connecticut","Unknown","15-24 years","Male","Asian/Pacific Islander","Unintentional injury",171,1331692,12.8,10.9,0.49,11.9,13.8,"",12.8,20,FALSE,10.9
+661,2004,,"West Virginia","Unknown","75-84 years","Female","Hispanic","Nephritis",472,745717,63.3,63.3,1.46,60.4,66.1,"",63.3,80,FALSE,63.3
+662,2018,,"Texas","Unknown","< 1 year","Female","Hispanic","COVID-19",57,372928,15.3,13,1.01,13.3,17.3,"",15.3,0.5,FALSE,13
+663,2011,,"South Dakota","Unknown","15-24 years","Female","Hispanic","Intentional self-harm",40,1139441,3.5,3,0.28,3,4.1,"",3.5,20,FALSE,3
+664,2003,,"Indiana","Unknown","1-4 years","Male","Hispanic","Septicemia",29,884659,3.3,2.8,0.3,2.7,3.9,"",3.3,2.5,FALSE,2.8
+665,2000,,"Colorado","Unknown","35-44 years","Male","Hispanic","Alzheimer disease",163,1784766,9.1,7.8,0.36,8.4,9.8,"",9.1,40,FALSE,7.8
+666,2004,,"Utah","Unknown","75-84 years","Female","Hispanic","Unintentional injury",315,144220,218.4,218.4,6.15,206.4,230.5,"",218.4,80,FALSE,218.4
+667,2001,,"Oregon","Unknown","5-14 years","Male","Hispanic","Intentional self-harm",56,1407903,4,3.4,0.27,3.5,4.5,"",4,10,FALSE,3.4
+668,2004,,"Delaware","Unknown","15-24 years","Female","Hispanic","Cerebrovascular diseases",186,1684825,11,9.4,0.4,10.2,11.8,"",11,20,FALSE,9.4
+669,2019,,"Illinois","Unknown","15-24 years","Male","Hispanic","Malignant neoplasms",156,388081,40.2,34.2,1.61,37,43.4,"",40.2,20,FALSE,34.2
+670,2018,,"South Dakota","Unknown","55-64 years","Female","Hispanic","Cerebrovascular diseases",263,368941,71.3,60.6,2.2,67,75.6,"",71.3,60,FALSE,60.6
+671,2002,,"North Dakota","Unknown","55-64 years","Male","Hispanic","Essential hypertension",304,1882857,16.1,13.7,0.46,15.2,17.1,"",16.1,60,FALSE,13.7
+672,2015,,"Wyoming","Unknown","85+ years","Male","Hispanic","Alzheimer disease",240,187094,128.3,128.3,4.14,120.2,136.4,"",128.3,90,FALSE,128.3
+673,2019,,"Washington","Unknown","85+ years","Male","Hispanic","Alzheimer disease",585,510706,114.5,114.5,2.37,109.9,119.2,"",114.5,90,FALSE,114.5
+674,2004,,"District of Columbia","Unknown","< 1 year","Male","Hispanic","Influenza and pneumonia",52,1124919,4.6,3.9,0.32,4,5.3,"",4.6,0.5,FALSE,3.9
+675,2010,,"South Carolina","Unknown","75-84 years","Male","Hispanic","Diseases of heart",3858,541605,712.3,712.3,5.73,701.1,723.6,"",712.3,80,FALSE,712.3
+676,2019,,"Vermont","Unknown","1-4 years","Male","Hispanic","Essential hypertension",11,558093,2,1.7,0.3,1.4,2.6,"",2,2.5,FALSE,1.7
+677,2002,,"North Dakota","Unknown","25-34 years","Male","Hispanic","Diseases of heart",301,563667,53.4,45.4,1.54,50.4,56.4,"",53.4,30,FALSE,45.4
+678,2008,,"New York","Unknown","< 1 year","Male","Hispanic","Chronic lower respiratory diseases",126,1079308,11.7,9.9,0.52,10.7,12.7,"",11.7,0.5,FALSE,9.9
+679,2018,,"Wisconsin","Unknown","55-64 years","Female","American Indian/Alaska Native","Chronic lower respiratory diseases",666,1090180,61.1,51.9,1.18,58.8,63.4,"",61.1,60,FALSE,51.9
+680,2017,,"New Mexico","Unknown","5-14 years","Female","Hispanic","Unintentional injury",38,327553,11.6,9.9,0.94,9.8,13.4,"",11.6,10,FALSE,9.9
+681,2011,,"Minnesota","Unknown","< 1 year","Female","Hispanic","Diseases of heart",340,706735,48.1,40.9,1.3,45.6,50.7,"",48.1,0.5,FALSE,40.9
+682,2003,,"Utah","Unknown","1-4 years","Male","Hispanic","Nephritis",45,1077627,4.2,3.5,0.31,3.6,4.8,"",4.2,2.5,FALSE,3.5
+683,2009,,"Ohio","Unknown","1-4 years","Female","American Indian/Alaska Native","Diabetes mellitus",2,32778,6.1,5.2,2.16,1.9,10.3,"",6.1,2.5,TRUE,5.2
+684,2014,,"North Carolina","Unknown","5-14 years","Male","Asian/Pacific Islander","COVID-19",114,853884,13.4,11.3,0.63,12.1,14.6,"",13.4,10,FALSE,11.3
+685,2003,,"Florida","Unknown","85+ years","Male","Hispanic","Essential hypertension",132,338557,39,39,1.7,35.7,42.3,"",39,90,FALSE,39
+686,2001,,"Idaho","Unknown","25-34 years","Female","Hispanic","Diseases of heart",1130,1872795,60.3,51.3,0.9,58.6,62.1,"",60.3,30,FALSE,51.3
+687,2012,,"Indiana","Unknown","65-74 years","Male","Hispanic","Chronic liver disease and cirrhosis",398,1276641,31.2,26.5,0.78,29.6,32.7,"",31.2,70,FALSE,26.5
+688,2005,,"Washington","Unknown","35-44 years","Male","Asian/Pacific Islander","Alzheimer disease",15,188900,7.9,6.7,1.03,5.9,9.9,"",7.9,40,FALSE,6.7
+689,2004,,"Alabama","Unknown","25-34 years","Male","Hispanic","Diseases of heart",1016,1792055,56.7,48.2,0.89,55,58.4,"",56.7,30,FALSE,48.2
+690,2003,,"Oregon","Unknown","55-64 years","Male","Hispanic","Chronic liver disease and cirrhosis",54,235840,22.9,19.5,1.56,19.8,26,"",22.9,60,FALSE,19.5
+691,1999,,"Kentucky","Unknown","15-24 years","Female","Hispanic","Influenza and pneumonia",106,1940960,5.5,4.6,0.27,4.9,6,"",5.5,20,FALSE,4.6
+692,1999,,"Texas","Unknown","75-84 years","Female","Hispanic","Unintentional injury",3137,1419074,221.1,221.1,1.97,217.2,224.9,"",221.1,80,FALSE,221.1
+693,2005,,"Virginia","Unknown","55-64 years","Female","Asian/Pacific Islander","Cerebrovascular diseases",240,334045,71.8,61.1,2.32,67.3,76.4,"",71.8,60,FALSE,61.1
+694,2008,,"Illinois","Unknown","25-34 years","Female","Hispanic","Malignant neoplasms",445,984464,45.2,38.4,1.07,43.1,47.3,"",45.2,30,FALSE,38.4
+695,2005,,"Hawaii","Unknown","25-34 years","Male","Hispanic","Diabetes mellitus",72,1001924,7.2,6.1,0.42,6.4,8,"",7.2,30,FALSE,6.1
+696,2012,,"Maine","Unknown","75-84 years","Female","Hispanic","Nephritis",834,1559184,53.5,53.5,0.93,51.7,55.3,"",53.5,80,FALSE,53.5
+697,2007,,"North Dakota","Unknown","75-84 years","Male","Hispanic","Unintentional injury",1558,813590,191.5,191.5,2.43,186.7,196.3,"",191.5,80,FALSE,191.5
+698,2012,,"New Hampshire","Unknown","35-44 years","Male","Hispanic","Essential hypertension",39,1559292,2.5,2.1,0.2,2.1,2.9,"",2.5,40,FALSE,2.1
+699,2019,,"Arkansas","Unknown","65-74 years","Male","Hispanic","Essential hypertension",243,1009556,24.1,20.5,0.77,22.6,25.6,"",24.1,70,FALSE,20.5
+700,2003,,"Missouri","Unknown","85+ years","Female","Hispanic","Diabetes mellitus",1591,1529549,104,104,1.3,101.5,106.6,"",104,90,FALSE,104
+701,2016,,"Virginia","Unknown","25-34 years","Male","Hispanic","Chronic lower respiratory diseases",176,1828346,9.6,8.2,0.36,8.9,10.3,"",9.6,30,FALSE,8.2
+702,2011,,"New Mexico","Unknown","45-54 years","Female","Hispanic","Malignant neoplasms",2095,1147267,182.6,155.2,1.99,178.7,186.5,"",182.6,50,FALSE,155.2
+703,2008,,"North Carolina","Unknown","65-74 years","Female","Hispanic","Essential hypertension",329,1305937,25.2,21.4,0.69,23.8,26.6,"",25.2,70,FALSE,21.4
+704,2000,,"Mississippi","Unknown","25-34 years","Female","Hispanic","Intentional self-harm",27,592200,4.6,3.9,0.44,3.7,5.4,"",4.6,30,FALSE,3.9
+705,2015,,"Montana","Unknown","85+ years","Female","Hispanic","Chronic lower respiratory diseases",507,301484,168.2,168.2,3.73,160.8,175.5,"",168.2,90,FALSE,168.2
+706,2017,,"Idaho","Unknown","85+ years","Male","Hispanic","COVID-19",1645,686333,239.7,239.7,2.95,233.9,245.5,"",239.7,90,FALSE,239.7
+707,2003,,"Missouri","Unknown","15-24 years","Male","Hispanic","COVID-19",289,1697851,17,14.5,0.5,16,18,"",17,20,FALSE,14.5
+708,2008,,"Oklahoma","Unknown","75-84 years","Female","Hispanic","COVID-19",3954,1673847,236.2,236.2,1.88,232.5,239.9,"",236.2,80,FALSE,236.2
+709,2012,,"Ohio","Unknown","25-34 years","Female","Hispanic","Influenza and pneumonia",88,1935724,4.5,3.9,0.24,4.1,5,"",4.5,30,FALSE,3.9
+710,2004,,"Oklahoma","Unknown","85+ years","Male","Hispanic","Unintentional injury",3301,1857332,177.7,177.7,1.55,174.7,180.8,"",177.7,90,FALSE,177.7
+711,2006,,"Georgia","Unknown","75-84 years","Female","Hispanic","Unintentional injury",2110,1080319,195.3,195.3,2.13,191.1,199.5,"",195.3,80,FALSE,195.3
+712,2005,,"Kentucky","Unknown","15-24 years","Male","Hispanic","Chronic lower respiratory diseases",116,1105990,10.5,8.9,0.49,9.5,11.4,"",10.5,20,FALSE,8.9
+713,2015,,"California","Unknown","75-84 years","Male","Hispanic","Septicemia",354,959167,36.9,36.9,0.98,35,38.8,"",36.9,80,FALSE,36.9
+714,2010,,"Georgia","Unknown","85+ years","Male","Asian/Pacific Islander","Parkinson disease",531,1715168,31,31,0.67,29.6,32.3,"",31,90,FALSE,31
+715,2014,,"Utah","Unknown","< 1 year","Male","Hispanic","Chronic liver disease and cirrhosis",16,530101,3,2.6,0.38,2.3,3.8,"",3,0.5,FALSE,2.6
+716,2014,,"Wyoming","Unknown","65-74 years","Male","Hispanic","Parkinson disease",441,1807914,24.4,20.7,0.58,23.3,25.5,"",24.4,70,FALSE,20.7
+717,2018,,"Minnesota","Unknown","1-4 years","Female","Hispanic","Parkinson disease",18,938642,1.9,1.6,0.23,1.5,2.4,"",1.9,2.5,FALSE,1.6
+718,2012,,"Maine","Unknown","45-54 years","Female","Hispanic","Essential hypertension",19,204333,9.3,7.9,1.07,7.2,11.4,"",9.3,50,FALSE,7.9
+719,2000,,"Missouri","Unknown","75-84 years","Male","Hispanic","Chronic liver disease and cirrhosis",944,1913122,49.3,49.3,0.8,47.8,50.9,"",49.3,80,FALSE,49.3
+720,2009,,"Mississippi","Unknown","5-14 years","Female","Hispanic","Intentional self-harm",10,264876,3.8,3.2,0.6,2.6,4.9,"",3.8,10,FALSE,3.2
+721,2012,,"New Hampshire","Unknown","65-74 years","Female","Hispanic","COVID-19",1857,1389130,133.7,113.6,1.55,130.6,136.7,"",133.7,70,FALSE,113.6
+722,2010,,"Texas","Unknown","45-54 years","Female","Hispanic","Diseases of heart",1528,657260,232.5,197.6,2.97,226.7,238.3,"",232.5,50,FALSE,197.6
+723,2005,,"Idaho","Unknown","1-4 years","Male","Hispanic","Diabetes mellitus",34,484451,7,6,0.6,5.8,8.2,"",7,2.5,FALSE,6
+724,2007,,"Massachusetts","Unknown","45-54 years","Female","Hispanic","Septicemia",134,1322447,10.1,8.6,0.44,9.3,11,"",10.1,50,FALSE,8.6
+726,2015,,"New Hampshire","Unknown","15-24 years","Female","Hispanic","Malignant neoplasms",355,719317,49.4,41.9,1.31,46.8,51.9,"",49.4,20,FALSE,41.9
+727,2005,,"Vermont","Unknown","1-4 years","Female","Hispanic","Chronic lower respiratory diseases",62,480308,12.9,11,0.82,11.3,14.5,"",12.9,2.5,FALSE,11
+728,2005,,"South Dakota","Unknown","85+ years","Male","Hispanic","Parkinson disease",324,995133,32.6,32.6,0.9,30.8,34.3,"",32.6,90,FALSE,32.6
+729,2009,,"Connecticut","Unknown","65-74 years","Female","Hispanic","Influenza and pneumonia",107,198632,53.9,45.8,2.6,48.8,59,"",53.9,70,FALSE,45.8
+730,2005,,"Mississippi","Unknown","75-84 years","Female","Hispanic","Alzheimer disease",864,738773,117,117,1.99,113.1,120.8,"",117,80,FALSE,117
+731,2007,,"Utah","Unknown","15-24 years","Male","Hispanic","Cerebrovascular diseases",251,1964000,12.8,10.9,0.4,12,13.6,"",12.8,20,FALSE,10.9
+732,2003,,"Kansas","Unknown","45-54 years","Female","Asian/Pacific Islander","Chronic liver disease and cirrhosis",76,546186,13.9,11.8,0.8,12.4,15.5,"",13.9,50,FALSE,11.8
+733,2003,,"Kansas","Unknown","65-74 years","Male","Hispanic","Chronic lower respiratory diseases",428,361069,118.5,100.8,2.86,112.9,124.2,"",118.5,70,FALSE,100.8
+734,2014,,"Oregon","Unknown","1-4 years","Female","American Indian/Alaska Native","Unintentional injury",207,1744858,11.9,10.1,0.41,11.1,12.7,"",11.9,2.5,FALSE,10.1
+735,2017,,"Florida","Unknown","1-4 years","Male","Hispanic","Septicemia",27,1053831,2.6,2.2,0.25,2.1,3,"",2.6,2.5,FALSE,2.2
+737,2011,,"South Dakota","Unknown","15-24 years","Female","Hispanic","Essential hypertension",19,805762,2.4,2,0.27,1.8,2.9,"",2.4,20,FALSE,2
+738,2020,,"Georgia","Unknown","25-34 years","Female","Hispanic","Chronic lower respiratory diseases",200,1879916,10.6,9,0.38,9.9,11.4,"",10.6,30,FALSE,9
+739,2004,,"Ohio","Unknown","1-4 years","Male","Hispanic","Diseases of heart",842,1531969,55,46.7,0.95,53.1,56.8,"",55,2.5,FALSE,46.7
+740,2009,,"Wisconsin","Unknown","15-24 years","Male","Hispanic","Nephritis",46,1184204,3.9,3.3,0.29,3.3,4.4,"",3.9,20,FALSE,3.3
+741,2011,,"Virginia","Unknown","55-64 years","Female","Hispanic","Essential hypertension",218,1354477,16.1,13.7,0.55,15,17.2,"",16.1,60,FALSE,13.7
+742,2007,,"Connecticut","Unknown","35-44 years","Male","Hispanic","Nephritis",63,1661048,3.8,3.2,0.24,3.3,4.3,"",3.8,40,FALSE,3.2
+743,2018,,"Illinois","Unknown","55-64 years","Female","Hispanic","Malignant neoplasms",4273,1719831,248.5,211.2,1.9,244.7,252.2,"",248.5,60,FALSE,211.2
+744,2003,,"North Dakota","Unknown","45-54 years","Female","Hispanic","Diseases of heart",3098,1753804,176.6,150.1,1.59,173.5,179.8,"",176.6,50,FALSE,150.1
+745,2007,,"Minnesota","Unknown","65-74 years","Male","Hispanic","Septicemia",139,473044,29.4,25,1.25,26.9,31.8,"",29.4,70,FALSE,25
+746,2010,,"Florida","Unknown","35-44 years","Female","Hispanic","Parkinson disease",35,1511277,2.3,2,0.2,1.9,2.7,"",2.3,40,FALSE,2
+747,2010,,"Kansas","Unknown","< 1 year","Male","Hispanic","Intentional self-harm",62,1805145,3.4,2.9,0.22,3,3.9,"",3.4,0.5,FALSE,2.9
+748,2016,,"Connecticut","Unknown","85+ years","Male","Hispanic","Diseases of heart",9587,1339589,715.7,715.7,3.65,708.5,722.8,"",715.7,90,FALSE,715.7
+749,2014,,"Colorado","Unknown","1-4 years","Male","Hispanic","Alzheimer disease",19,214440,8.9,7.5,1.02,6.9,10.9,"",8.9,2.5,FALSE,7.5
+750,2006,,"Virginia","Unknown","65-74 years","Male","American Indian/Alaska Native","Essential hypertension",181,781960,23.1,19.7,0.86,21.5,24.8,"",23.1,70,FALSE,19.7
+751,2020,,"Iowa","Unknown","15-24 years","Female","Hispanic","Alzheimer disease",104,1580143,6.6,5.6,0.32,5.9,7.2,"",6.6,20,FALSE,5.6
+752,2016,,"Texas","Unknown","1-4 years","Male","Hispanic","Malignant neoplasms",100,223326,44.8,38.1,2.24,40.4,49.2,"",44.8,2.5,FALSE,38.1
+753,2013,,"Hawaii","Unknown","5-14 years","Male","Hispanic","Influenza and pneumonia",33,706501,4.7,4,0.41,3.9,5.5,"",4.7,10,FALSE,4
+754,2019,,"Delaware","Unknown","65-74 years","Female","Hispanic","Nephritis",332,801697,41.4,35.2,1.14,39.2,43.6,"",41.4,70,FALSE,35.2
+755,2010,,"Oklahoma","Unknown","35-44 years","Male","Hispanic","Chronic lower respiratory diseases",196,1902790,10.3,8.8,0.37,9.6,11,"",10.3,40,FALSE,8.8
+756,2002,,"Hawaii","Unknown","55-64 years","Female","Hispanic","Nephritis",47,192517,24.4,20.8,1.78,20.9,27.9,"",24.4,60,FALSE,20.8
+757,2007,,"Nebraska","Unknown","15-24 years","Female","Hispanic","Diseases of heart",873,1876741,46.5,39.5,0.79,45,48.1,"",46.5,20,FALSE,39.5
+758,2015,,"West Virginia","Unknown","< 1 year","Female","American Indian/Alaska Native","Septicemia",39,1393073,2.8,2.4,0.22,2.4,3.2,"",2.8,0.5,FALSE,2.4
+759,2001,,"Texas","Unknown","75-84 years","Male","Hispanic","Diabetes mellitus",911,791548,115.1,115.1,1.91,111.4,118.8,"",115.1,80,FALSE,115.1
+760,2008,,"Florida","Unknown","45-54 years","Male","Hispanic","Cerebrovascular diseases",216,459335,47,40,1.6,43.9,50.2,"",47,50,FALSE,40
+761,2019,,"Rhode Island","Unknown","75-84 years","Male","Hispanic","Nephritis",503,982277,51.2,51.2,1.14,49,53.4,"",51.2,80,FALSE,51.2
+762,2002,,"Delaware","Unknown","65-74 years","Male","Hispanic","Parkinson disease",135,519502,26,22.1,1.12,23.8,28.2,"",26,70,FALSE,22.1
+764,2018,,"New Mexico","Unknown","1-4 years","Female","Hispanic","Septicemia",49,1966464,2.5,2.1,0.18,2.1,2.8,"",2.5,2.5,FALSE,2.1
+765,2003,,"New Jersey","Unknown","85+ years","Female","Hispanic","Intentional self-harm",331,683013,48.5,48.5,1.33,45.9,51.1,"",48.5,90,FALSE,48.5
+766,2000,,"California","Unknown","75-84 years","Male","Hispanic","Diabetes mellitus",1906,1941938,98.1,98.1,1.12,95.9,100.4,"",98.1,80,FALSE,98.1
+767,2011,,"Massachusetts","Unknown","65-74 years","Male","Hispanic","Chronic lower respiratory diseases",1693,1636601,103.4,87.9,1.26,101,105.9,"",103.4,70,FALSE,87.9
+769,2013,,"Oregon","Unknown","25-34 years","Female","Hispanic","Parkinson disease",11,595124,1.8,1.6,0.28,1.3,2.4,"",1.8,30,FALSE,1.6
+770,2002,,"North Carolina","Unknown","< 1 year","Male","Hispanic","Intentional self-harm",11,287721,3.8,3.2,0.58,2.7,5,"",3.8,0.5,FALSE,3.2
+771,2008,,"Wisconsin","Unknown","45-54 years","Female","Hispanic","Essential hypertension",186,1863341,10,8.5,0.37,9.3,10.7,"",10,50,FALSE,8.5
+772,2009,,"Alaska","Unknown","55-64 years","Male","Hispanic","Cerebrovascular diseases",464,622967,74.5,63.3,1.73,71.1,77.9,"",74.5,60,FALSE,63.3
+773,2016,,"Washington","Unknown","75-84 years","Male","Hispanic","Chronic liver disease and cirrhosis",503,1212462,41.5,41.5,0.92,39.7,43.3,"",41.5,80,FALSE,41.5
+774,1999,,"Iowa","Unknown","75-84 years","Male","Hispanic","Cerebrovascular diseases",1403,756757,185.4,185.4,2.47,180.5,190.2,"",185.4,80,FALSE,185.4
+775,1999,,"Ohio","Unknown","55-64 years","Male","Hispanic","Nephritis",115,422465,27.2,23.1,1.27,24.7,29.7,"",27.2,60,FALSE,23.1
+776,2009,,"Oregon","Unknown","45-54 years","Male","Hispanic","Essential hypertension",134,1619223,8.3,7,0.36,7.6,9,"",8.3,50,FALSE,7
+777,2006,,"Illinois","Unknown","1-4 years","Female","Hispanic","Alzheimer disease",114,1064664,10.7,9.1,0.5,9.7,11.7,"",10.7,2.5,FALSE,9.1
+778,2002,,"Illinois","Unknown","35-44 years","Male","Hispanic","COVID-19",96,668779,14.4,12.2,0.73,12.9,15.8,"",14.4,40,FALSE,12.2
+779,2019,,"Rhode Island","Unknown","55-64 years","Female","Hispanic","Influenza and pneumonia",164,514097,31.9,27.1,1.25,29.5,34.3,"",31.9,60,FALSE,27.1
+781,2020,,"Hawaii","Unknown","85+ years","Male","Hispanic","Septicemia",631,1817984,34.7,34.7,0.69,33.4,36.1,"",34.7,90,FALSE,34.7
+782,2020,,"Arizona","Unknown","55-64 years","Male","Hispanic","Diabetes mellitus",547,1338691,40.9,34.7,0.87,39.1,42.6,"",40.9,60,FALSE,34.7
+783,2004,,"Arkansas","Unknown","1-4 years","Female","Hispanic","Chronic lower respiratory diseases",195,1716449,11.4,9.7,0.41,10.6,12.2,"",11.4,2.5,FALSE,9.7
+784,2015,,"New Jersey","Unknown","< 1 year","Female","Hispanic","Chronic liver disease and cirrhosis",47,1853276,2.5,2.2,0.18,2.2,2.9,"",2.5,0.5,FALSE,2.2
+785,2007,,"New Jersey","Unknown","35-44 years","Female","Hispanic","Essential hypertension",25,1007410,2.5,2.1,0.25,2,3,"",2.5,40,FALSE,2.1
+786,2005,,"Utah","Unknown","45-54 years","Male","Hispanic","Influenza and pneumonia",92,447992,20.5,17.5,1.07,18.4,22.6,"",20.5,50,FALSE,17.5
+787,2014,,"Delaware","Unknown","45-54 years","Male","Asian/Pacific Islander","Unintentional injury",129,269813,47.8,40.6,2.1,43.7,51.9,"",47.8,50,FALSE,40.6
+788,2012,,"Maine","Unknown","< 1 year","Male","Hispanic","COVID-19",109,833889,13.1,11.1,0.63,11.8,14.3,"",13.1,0.5,FALSE,11.1
+789,2015,,"New Jersey","Unknown","35-44 years","Female","Hispanic","Chronic liver disease and cirrhosis",35,1238485,2.8,2.4,0.24,2.4,3.3,"",2.8,40,FALSE,2.4
+791,2011,,"Washington","Unknown","45-54 years","Female","Hispanic","Cerebrovascular diseases",828,1836325,45.1,38.3,0.78,43.6,46.6,"",45.1,50,FALSE,38.3
+792,2008,,"Nevada","Unknown","45-54 years","Male","Hispanic","Alzheimer disease",355,997122,35.6,30.3,0.94,33.8,37.5,"",35.6,50,FALSE,30.3
+793,2000,,"New Hampshire","Unknown","55-64 years","Female","Hispanic","Nephritis",303,1084531,27.9,23.7,0.8,26.4,29.5,"",27.9,60,FALSE,23.7
+794,2011,,"Wisconsin","Unknown","65-74 years","Male","Hispanic","COVID-19",1367,855598,159.8,135.8,2.16,155.5,164,"",159.8,70,FALSE,135.8
+795,2017,,"Delaware","Unknown","75-84 years","Male","American Indian/Alaska Native","Malignant neoplasms",4200,645996,650.2,650.2,5.02,640.3,660,"",650.2,80,FALSE,650.2
+796,2013,,"Nebraska","Unknown","< 1 year","Female","Hispanic","Intentional self-harm",20,651366,3.1,2.6,0.34,2.4,3.7,"",3.1,0.5,FALSE,2.6
+797,2001,,"New Mexico","Unknown","25-34 years","Female","American Indian/Alaska Native","Essential hypertension",18,687815,2.6,2.2,0.31,2,3.2,"",2.6,30,FALSE,2.2
+798,2000,,"North Carolina","Unknown","75-84 years","Male","Hispanic","Cerebrovascular diseases",2819,1466850,192.2,192.2,1.81,188.6,195.7,"",192.2,80,FALSE,192.2
+799,2014,,"Washington","Unknown","55-64 years","Male","Hispanic","Diabetes mellitus",860,1875223,45.9,39,0.78,44.3,47.4,"",45.9,60,FALSE,39
+800,2011,,"Kansas","Unknown","1-4 years","Female","Hispanic","Diseases of heart",331,667537,49.6,42.1,1.36,46.9,52.3,"",49.6,2.5,FALSE,42.1
+801,2018,,"Kansas","Unknown","< 1 year","Female","Hispanic","COVID-19",188,1612561,11.7,9.9,0.43,10.8,12.5,"",11.7,0.5,FALSE,9.9
+802,2002,,"Hawaii","Unknown","45-54 years","Male","Hispanic","Diseases of heart",1073,517218,207.5,176.3,3.17,201.2,213.7,"",207.5,50,FALSE,176.3
+803,2001,,"New Hampshire","Unknown","5-14 years","Male","Hispanic","Cerebrovascular diseases",157,1335691,11.8,10,0.47,10.8,12.7,"",11.8,10,FALSE,10
+804,2012,,"New Mexico","Unknown","< 1 year","Male","Hispanic","Chronic lower respiratory diseases",42,429940,9.8,8.3,0.75,8.3,11.2,"",9.8,0.5,FALSE,8.3
+805,2002,,"Kentucky","Unknown","75-84 years","Female","Hispanic","Parkinson disease",600,1682105,35.7,35.7,0.73,34.2,37.1,"",35.7,80,FALSE,35.7
+806,2019,,"Tennessee","Unknown","45-54 years","Male","Hispanic","Chronic lower respiratory diseases",535,1254999,42.6,36.2,0.92,40.8,44.4,"",42.6,50,FALSE,36.2
+807,2000,,"Iowa","Unknown","25-34 years","Female","American Indian/Alaska Native","Influenza and pneumonia",26,476989,5.5,4.6,0.53,4.4,6.5,"",5.5,30,FALSE,4.6
+808,2016,,"Idaho","Unknown","45-54 years","Female","Hispanic","Cerebrovascular diseases",479,1384663,34.6,29.4,0.79,33,36.1,"",34.6,50,FALSE,29.4
+809,2017,,"North Dakota","Unknown","55-64 years","Female","Hispanic","Intentional self-harm",312,1321727,23.6,20.1,0.67,22.3,24.9,"",23.6,60,FALSE,20.1
+810,2003,,"Wisconsin","Unknown","25-34 years","Female","Hispanic","Diabetes mellitus",89,1322657,6.7,5.7,0.36,6,7.4,"",6.7,30,FALSE,5.7
+811,2018,,"Wyoming","Unknown","35-44 years","Male","Hispanic","COVID-19",92,721261,12.8,10.8,0.66,11.5,14.1,"",12.8,40,FALSE,10.8
+812,2004,,"Ohio","Unknown","55-64 years","Male","Hispanic","Alzheimer disease",1105,1849561,59.7,50.8,0.9,58,61.5,"",59.7,60,FALSE,50.8
+813,2020,,"Maryland","Unknown","< 1 year","Male","Hispanic","Septicemia",23,929518,2.5,2.1,0.26,2,3,"",2.5,0.5,FALSE,2.1
+814,2011,,"Iowa","Unknown","85+ years","Male","Hispanic","Malignant neoplasms",10039,1548883,648.1,648.1,3.23,641.8,654.5,"",648.1,90,FALSE,648.1
+815,1999,,"North Dakota","Unknown","85+ years","Female","Hispanic","Essential hypertension",314,845351,37.1,37.1,1.05,35.1,39.2,"",37.1,90,FALSE,37.1
+816,2018,,"North Dakota","Unknown","1-4 years","Female","Hispanic","Unintentional injury",28,250273,11.2,9.5,1.06,9.1,13.3,"",11.2,2.5,FALSE,9.5
+817,2017,,"Florida","Unknown","55-64 years","Male","American Indian/Alaska Native","COVID-19",1629,1834118,88.8,75.5,1.1,86.7,91,"",88.8,60,FALSE,75.5
+818,2016,,"Wyoming","Unknown","45-54 years","Female","Hispanic","COVID-19",335,618360,54.2,46,1.48,51.3,57.1,"",54.2,50,FALSE,46
+819,2018,,"Georgia","Unknown","< 1 year","Male","Asian/Pacific Islander","Diabetes mellitus",44,858697,5.1,4.4,0.39,4.4,5.9,"",5.1,0.5,FALSE,4.4
+820,2007,,"Alabama","Unknown","75-84 years","Male","Asian/Pacific Islander","Chronic lower respiratory diseases",2843,1727369,164.6,164.6,1.54,161.6,167.6,"",164.6,80,FALSE,164.6
+821,2010,,"Minnesota","Unknown","75-84 years","Female","Hispanic","Unintentional injury",2468,1469262,168,168,1.69,164.7,171.3,"",168,80,FALSE,168
+822,2006,,"South Dakota","Unknown","1-4 years","Female","Hispanic","Nephritis",32,761065,4.2,3.6,0.37,3.5,4.9,"",4.2,2.5,FALSE,3.6
+823,2008,,"Connecticut","Unknown","55-64 years","Male","Hispanic","Unintentional injury",1416,1730410,81.8,69.6,1.09,79.7,84,"",81.8,60,FALSE,69.6
+824,2002,,"Alaska","Unknown","55-64 years","Female","Hispanic","Essential hypertension",301,1794070,16.8,14.3,0.48,15.8,17.7,"",16.8,60,FALSE,14.3
+825,2016,,"South Dakota","Unknown","15-24 years","Female","Hispanic","Diabetes mellitus",17,274742,6.2,5.3,0.75,4.7,7.7,"",6.2,20,FALSE,5.3
+826,2010,,"New Hampshire","Unknown","45-54 years","Male","Hispanic","Cerebrovascular diseases",351,758964,46.2,39.3,1.23,43.8,48.7,"",46.2,50,FALSE,39.3
+827,1999,,"Vermont","Unknown","65-74 years","Female","Hispanic","Chronic liver disease and cirrhosis",266,763550,34.8,29.6,1.07,32.7,36.9,"",34.8,70,FALSE,29.6
+828,2005,,"Connecticut","Unknown","5-14 years","Male","American Indian/Alaska Native","Cerebrovascular diseases",216,1940930,11.1,9.5,0.38,10.4,11.9,"",11.1,10,FALSE,9.5
+830,2007,,"Oklahoma","Unknown","5-14 years","Female","Hispanic","Cerebrovascular diseases",81,692617,11.7,9.9,0.65,10.4,13,"",11.7,10,FALSE,9.9
+831,2000,,"Washington","Unknown","85+ years","Female","Hispanic","Influenza and pneumonia",708,920041,77,77,1.45,74.1,79.8,"",77,90,FALSE,77
+832,2012,,"Florida","Unknown","15-24 years","Female","Hispanic","Essential hypertension",32,1481103,2.2,1.8,0.19,1.8,2.5,"",2.2,20,FALSE,1.8
+833,2014,,"New Mexico","Unknown","65-74 years","Male","Hispanic","Cerebrovascular diseases",1971,1809510,108.9,92.6,1.23,106.5,111.3,"",108.9,70,FALSE,92.6
+834,2006,,"Maryland","Unknown","1-4 years","Male","Hispanic","Septicemia",35,1220304,2.9,2.4,0.24,2.4,3.3,"",2.9,2.5,FALSE,2.4
+835,2002,,"Hawaii","Unknown","85+ years","Male","Hispanic","Alzheimer disease",2320,1559456,148.8,148.8,1.54,145.7,151.8,"",148.8,90,FALSE,148.8
+836,2010,,"Kansas","Unknown","< 1 year","Female","Hispanic","COVID-19",252,1838037,13.7,11.7,0.43,12.9,14.6,"",13.7,0.5,FALSE,11.7
+837,2018,,"Alabama","Unknown","25-34 years","Male","Hispanic","Septicemia",29,1126285,2.6,2.2,0.24,2.1,3,"",2.6,30,FALSE,2.2
+838,2011,,"Kentucky","Unknown","1-4 years","Male","Hispanic","Parkinson disease",36,1606287,2.2,1.9,0.19,1.9,2.6,"",2.2,2.5,FALSE,1.9
+839,2001,,"Montana","Unknown","55-64 years","Male","Asian/Pacific Islander","Cerebrovascular diseases",70,82067,85.3,72.5,5.1,75.3,95.3,"",85.3,60,FALSE,72.5
+840,2000,,"South Carolina","Unknown","65-74 years","Male","American Indian/Alaska Native","Influenza and pneumonia",735,1349149,54.5,46.3,1,52.5,56.4,"",54.5,70,FALSE,46.3
+841,2020,,"Minnesota","Unknown","75-84 years","Male","Hispanic","Chronic liver disease and cirrhosis",109,284699,38.3,38.3,1.83,34.7,41.9,"",38.3,80,FALSE,38.3
+842,2005,,"Iowa","Unknown","15-24 years","Male","Hispanic","Diabetes mellitus",52,745140,7,5.9,0.48,6,7.9,"",7,20,FALSE,5.9
+843,2014,,"New Hampshire","Unknown","5-14 years","Female","Hispanic","COVID-19",226,1662113,13.6,11.6,0.45,12.7,14.5,"",13.6,10,FALSE,11.6
+844,2006,,"Vermont","Unknown","1-4 years","Male","Hispanic","Alzheimer disease",139,1500944,9.3,7.9,0.39,8.5,10,"",9.3,2.5,FALSE,7.9
+845,2008,,"California","Unknown","1-4 years","Female","Hispanic","Diseases of heart",484,1073432,45.1,38.3,1.02,43.1,47.1,"",45.1,2.5,FALSE,38.3
+846,2020,,"Maine","Unknown","45-54 years","Male","Hispanic","Chronic liver disease and cirrhosis",94,824951,11.4,9.7,0.59,10.2,12.5,"",11.4,50,FALSE,9.7
+847,2018,,"South Carolina","Unknown","1-4 years","Male","Hispanic","Diabetes mellitus",116,1783231,6.5,5.5,0.3,5.9,7.1,"",6.5,2.5,FALSE,5.5
+848,2000,,"Montana","Unknown","35-44 years","Female","Hispanic","Diseases of heart",276,522818,52.8,44.9,1.59,49.7,55.9,"",52.8,40,FALSE,44.9
+849,2002,,"Colorado","Unknown","25-34 years","Female","Hispanic","Essential hypertension",18,614892,2.9,2.5,0.34,2.3,3.6,"",2.9,30,FALSE,2.5
+850,2001,,"Ohio","Unknown","85+ years","Female","Hispanic","Diabetes mellitus",1553,1555098,99.9,99.9,1.27,97.4,102.3,"",99.9,90,FALSE,99.9
+851,2001,,"Pennsylvania","Unknown","75-84 years","Female","Hispanic","Influenza and pneumonia",1519,1768046,85.9,85.9,1.1,83.8,88.1,"",85.9,80,FALSE,85.9
+852,2014,,"North Carolina","Unknown","25-34 years","Male","Hispanic","Malignant neoplasms",660,1433210,46.1,39.1,0.9,44.3,47.8,"",46.1,30,FALSE,39.1
+853,2003,,"Iowa","Unknown","75-84 years","Female","Hispanic","Septicemia",560,1263924,44.3,44.3,0.94,42.5,46.1,"",44.3,80,FALSE,44.3
+854,2014,,"West Virginia","Unknown","45-54 years","Female","Hispanic","COVID-19",1030,1786015,57.7,49,0.9,55.9,59.4,"",57.7,50,FALSE,49
+855,2020,,"Utah","Unknown","15-24 years","Male","Asian/Pacific Islander","Chronic lower respiratory diseases",159,1660875,9.6,8.1,0.38,8.8,10.3,"",9.6,20,FALSE,8.1
+856,1999,,"Kentucky","Unknown","1-4 years","Female","Hispanic","COVID-19",70,470012,14.9,12.7,0.89,13.1,16.6,"",14.9,2.5,FALSE,12.7
+857,2010,,"Georgia","Unknown","55-64 years","Female","American Indian/Alaska Native","Septicemia",245,1204284,20.3,17.3,0.65,19.1,21.6,"",20.3,60,FALSE,17.3
+858,2008,,"Utah","Unknown","< 1 year","Female","Hispanic","Diseases of heart",808,1750976,46.1,39.2,0.81,44.6,47.7,"",46.1,0.5,FALSE,39.2
+859,2005,,"Wyoming","Unknown","5-14 years","Male","Hispanic","Alzheimer disease",16,173729,9.2,7.8,1.15,7,11.5,"",9.2,10,FALSE,7.8
+860,2016,,"Virginia","Unknown","25-34 years","Male","Hispanic","Influenza and pneumonia",52,1267459,4.1,3.5,0.28,3.5,4.7,"",4.1,30,FALSE,3.5
+861,2010,,"Louisiana","Unknown","15-24 years","Female","Hispanic","Influenza and pneumonia",52,1148482,4.5,3.8,0.31,3.9,5.1,"",4.5,20,FALSE,3.8
+862,2013,,"Colorado","Unknown","35-44 years","Female","Hispanic","Diseases of heart",359,770865,46.6,39.6,1.23,44.2,49,"",46.6,40,FALSE,39.6
+863,2003,,"Oregon","Unknown","25-34 years","Female","Hispanic","Intentional self-harm",42,1160342,3.6,3.1,0.28,3.1,4.2,"",3.6,30,FALSE,3.1
+864,2020,,"Washington","Unknown","25-34 years","Female","Hispanic","Diseases of heart",818,1883129,43.4,36.9,0.76,41.9,44.9,"",43.4,30,FALSE,36.9
+865,1999,,"Nevada","Unknown","25-34 years","Female","Hispanic","COVID-19",46,271460,16.9,14.4,1.25,14.5,19.4,"",16.9,30,FALSE,14.4
+867,2016,,"New Mexico","Unknown","15-24 years","Male","Hispanic","Nephritis",47,1302203,3.6,3.1,0.26,3.1,4.1,"",3.6,20,FALSE,3.1
+869,2009,,"Minnesota","Unknown","85+ years","Male","Hispanic","Nephritis",941,1638471,57.4,57.4,0.94,55.6,59.3,"",57.4,90,FALSE,57.4
+870,1999,,"West Virginia","Unknown","55-64 years","Female","Hispanic","Unintentional injury",1300,1397176,93,79.1,1.29,90.5,95.6,"",93,60,FALSE,79.1
+871,2001,,"Oregon","Unknown","65-74 years","Female","Hispanic","Parkinson disease",470,1972472,23.8,20.3,0.55,22.8,24.9,"",23.8,70,FALSE,20.3
+872,2016,,"Indiana","Unknown","45-54 years","Male","American Indian/Alaska Native","Cerebrovascular diseases",640,1467889,43.6,37.1,0.86,41.9,45.3,"",43.6,50,FALSE,37.1
+873,2000,,"Kansas","Unknown","65-74 years","Male","Hispanic","Influenza and pneumonia",75,112633,66.6,56.6,3.84,59.1,74.1,"",66.6,70,FALSE,56.6
+874,2006,,"Mississippi","Unknown","1-4 years","Female","Hispanic","Intentional self-harm",36,1145671,3.1,2.7,0.26,2.6,3.7,"",3.1,2.5,FALSE,2.7
+875,2003,,"Rhode Island","Unknown","75-84 years","Male","American Indian/Alaska Native","Septicemia",29,74528,38.9,38.9,3.61,31.8,46,"",38.9,80,FALSE,38.9
+876,2020,,"Kentucky","Unknown","25-34 years","Female","American Indian/Alaska Native","Malignant neoplasms",738,1773332,41.6,35.4,0.77,40.1,43.1,"",41.6,30,FALSE,35.4
+877,2014,,"Kentucky","Unknown","45-54 years","Female","Hispanic","Unintentional injury",527,995920,52.9,45,1.15,50.7,55.2,"",52.9,50,FALSE,45
+878,2009,,"Louisiana","Unknown","75-84 years","Female","Asian/Pacific Islander","Unintentional injury",994,475257,209.1,209.1,3.32,202.6,215.7,"",209.1,80,FALSE,209.1
+880,2020,,"Minnesota","Unknown","45-54 years","Male","Hispanic","Nephritis",238,1661936,14.3,12.2,0.46,13.4,15.2,"",14.3,50,FALSE,12.2
+881,2003,,"New Hampshire","Unknown","85+ years","Female","Hispanic","COVID-19",3377,1431519,235.9,235.9,2.03,231.9,239.9,"",235.9,90,FALSE,235.9
+882,2000,,"North Dakota","Unknown","25-34 years","Male","Hispanic","Chronic lower respiratory diseases",189,1438973,13.1,11.2,0.48,12.2,14.1,"",13.1,30,FALSE,11.2
+883,2018,,"California","Unknown","25-34 years","Female","Hispanic","Nephritis",25,833350,3,2.5,0.3,2.4,3.6,"",3,30,FALSE,2.5
+884,2005,,"South Dakota","Unknown","55-64 years","Female","Hispanic","Unintentional injury",332,407480,81.5,69.3,2.24,77.1,85.9,"",81.5,60,FALSE,69.3
+885,2004,,"Oklahoma","Unknown","5-14 years","Male","Asian/Pacific Islander","Essential hypertension",14,467768,3,2.5,0.4,2.2,3.8,"",3,10,FALSE,2.5
+886,2005,,"Arkansas","Unknown","75-84 years","Male","Hispanic","Alzheimer disease",1317,927269,142,142,1.96,138.2,145.9,"",142,80,FALSE,142
+887,2007,,"Nevada","Unknown","1-4 years","Male","Hispanic","Cerebrovascular diseases",19,152148,12.5,10.6,1.43,9.7,15.3,"",12.5,2.5,FALSE,10.6
+888,2020,,"Iowa","Unknown","25-34 years","Male","Hispanic","COVID-19",237,1819706,13,11.1,0.42,12.2,13.9,"",13,30,FALSE,11.1
+890,2009,,"New Mexico","Unknown","85+ years","Male","Hispanic","Malignant neoplasms",11530,1621971,710.9,710.9,3.31,704.4,717.4,"",710.9,90,FALSE,710.9
+892,2009,,"Georgia","Unknown","65-74 years","Male","Hispanic","Influenza and pneumonia",280,595950,47,39.9,1.4,44.2,49.7,"",47,70,FALSE,39.9
+893,2010,,"Oklahoma","Unknown","75-84 years","Male","Hispanic","Chronic liver disease and cirrhosis",807,1619679,49.8,49.8,0.88,48.1,51.5,"",49.8,80,FALSE,49.8
+894,2007,,"Tennessee","Unknown","1-4 years","Male","Hispanic","Alzheimer disease",160,1687395,9.5,8.1,0.37,8.7,10.2,"",9.5,2.5,FALSE,8.1
+895,2001,,"Maryland","Unknown","5-14 years","Male","Hispanic","Nephritis",69,1427748,4.8,4.1,0.29,4.3,5.4,"",4.8,10,FALSE,4.1
+896,2013,,"Illinois","Unknown","< 1 year","Female","Hispanic","Intentional self-harm",44,1267813,3.5,2.9,0.26,3,4,"",3.5,0.5,FALSE,2.9
+897,2011,,"Pennsylvania","Unknown","1-4 years","Male","Hispanic","Alzheimer disease",98,1254361,7.8,6.6,0.39,7,8.6,"",7.8,2.5,FALSE,6.6
+898,2007,,"Oklahoma","Unknown","15-24 years","Male","Hispanic","COVID-19",204,1429810,14.3,12.1,0.5,13.3,15.2,"",14.3,20,FALSE,12.1
+899,2000,,"New Hampshire","Unknown","15-24 years","Female","Hispanic","Malignant neoplasms",170,403721,42.1,35.8,1.61,38.9,45.3,"",42.1,20,FALSE,35.8
+900,2018,,"New Hampshire","Unknown","35-44 years","Female","Hispanic","Nephritis",19,518411,3.7,3.1,0.42,2.8,4.5,"",3.7,40,FALSE,3.1
+901,2019,,"Montana","Unknown","35-44 years","Female","Hispanic","Cerebrovascular diseases",80,939999,8.5,7.2,0.48,7.6,9.4,"",8.5,40,FALSE,7.2
+902,2012,,"Kentucky","Unknown","25-34 years","Male","Hispanic","Chronic lower respiratory diseases",114,1054259,10.8,9.2,0.51,9.8,11.8,"",10.8,30,FALSE,9.2
+903,2011,,"South Carolina","Unknown","5-14 years","Female","Hispanic","Unintentional injury",73,635433,11.5,9.8,0.67,10.2,12.8,"",11.5,10,FALSE,9.8
+904,2016,,"Delaware","Unknown","1-4 years","Male","Hispanic","Diseases of heart",730,1460346,50,42.5,0.93,48.2,51.8,"",50,2.5,FALSE,42.5
+905,2000,,"District of Columbia","Unknown","65-74 years","Female","Hispanic","Malignant neoplasms",8297,1665317,498.2,423.5,2.73,492.9,503.6,"",498.2,70,FALSE,423.5
+906,2010,,"Pennsylvania","Unknown","75-84 years","Female","Hispanic","Influenza and pneumonia",978,1373018,71.2,71.2,1.14,69,73.5,"",71.2,80,FALSE,71.2
+907,2000,,"Maryland","Unknown","15-24 years","Female","Hispanic","Diseases of heart",59,110625,53.3,45.3,3.47,46.5,60.1,"",53.3,20,FALSE,45.3
+908,2013,,"New York","Unknown","55-64 years","Male","Hispanic","Essential hypertension",110,678731,16.2,13.8,0.77,14.7,17.7,"",16.2,60,FALSE,13.8
+909,2018,,"Massachusetts","Unknown","45-54 years","Female","American Indian/Alaska Native","COVID-19",720,1517238,47.5,40.3,0.88,45.7,49.2,"",47.5,50,FALSE,40.3
+910,2014,,"Missouri","Unknown","65-74 years","Male","American Indian/Alaska Native","Essential hypertension",16,68598,23.3,19.8,2.92,17.6,29,"",23.3,70,FALSE,19.8
+911,2016,,"Nebraska","Unknown","55-64 years","Female","Hispanic","Diabetes mellitus",20,39537,50.6,43,5.66,39.5,61.7,"",50.6,60,FALSE,43
+912,2015,,"Oklahoma","Unknown","15-24 years","Female","Hispanic","Cerebrovascular diseases",13,113587,11.4,9.7,1.59,8.3,14.6,"",11.4,20,FALSE,9.7
+913,2014,,"New Jersey","Unknown","5-14 years","Female","Hispanic","Malignant neoplasms",547,1046933,52.2,44.4,1.12,50.1,54.4,"",52.2,10,FALSE,44.4
+914,2003,,"Louisiana","Unknown","75-84 years","Male","Hispanic","Diseases of heart",9363,1081076,866.1,866.1,4.48,857.3,874.9,"",866.1,80,FALSE,866.1
+915,2003,,"Minnesota","Unknown","65-74 years","Male","Hispanic","Chronic liver disease and cirrhosis",344,1103111,31.2,26.5,0.84,29.5,32.8,"",31.2,70,FALSE,26.5
+916,2018,,"West Virginia","Unknown","< 1 year","Female","Hispanic","Alzheimer disease",130,1550075,8.4,7.1,0.37,7.7,9.1,"",8.4,0.5,FALSE,7.1
+917,2008,,"Oklahoma","Unknown","65-74 years","Male","Hispanic","Malignant neoplasms",4638,929504,499,424.1,3.66,491.8,506.2,"",499,70,FALSE,424.1
+918,2004,,"North Dakota","Unknown","15-24 years","Male","Hispanic","Nephritis",14,382265,3.7,3.1,0.49,2.7,4.6,"",3.7,20,FALSE,3.1
+919,2010,,"Iowa","Unknown","< 1 year","Female","Hispanic","Alzheimer disease",46,527263,8.7,7.4,0.64,7.5,10,"",8.7,0.5,FALSE,7.4
+920,2006,,"Kansas","Unknown","55-64 years","Female","Hispanic","COVID-19",940,1044171,90,76.5,1.47,87.1,92.9,"",90,60,FALSE,76.5
+921,2010,,"South Carolina","Unknown","25-34 years","Female","Hispanic","Malignant neoplasms",642,1496830,42.9,36.5,0.85,41.2,44.5,"",42.9,30,FALSE,36.5
+922,2014,,"Illinois","Unknown","25-34 years","Female","Hispanic","Intentional self-harm",45,1443524,3.1,2.6,0.23,2.7,3.6,"",3.1,30,FALSE,2.6
+923,2003,,"Kansas","Unknown","15-24 years","Female","Hispanic","Septicemia",33,1121391,2.9,2.5,0.26,2.4,3.4,"",2.9,20,FALSE,2.5
+924,2004,,"Minnesota","Unknown","55-64 years","Female","Hispanic","Influenza and pneumonia",148,431541,34.3,29.2,1.41,31.5,37.1,"",34.3,60,FALSE,29.2
+925,2013,,"California","Unknown","75-84 years","Male","Hispanic","Influenza and pneumonia",779,951723,81.9,81.9,1.47,79,84.7,"",81.9,80,FALSE,81.9
+926,2014,,"Iowa","Unknown","1-4 years","Female","Hispanic","Diabetes mellitus",27,440600,6.1,5.2,0.59,5,7.3,"",6.1,2.5,FALSE,5.2
+927,2011,,"Michigan","Unknown","5-14 years","Male","Hispanic","Septicemia",19,726893,2.6,2.2,0.3,2,3.2,"",2.6,10,FALSE,2.2
+928,2004,,"Maryland","Unknown","< 1 year","Male","Hispanic","Chronic lower respiratory diseases",108,897245,12,10.2,0.58,10.9,13.2,"",12,0.5,FALSE,10.2
+930,2009,,"Mississippi","Unknown","85+ years","Male","Hispanic","Chronic liver disease and cirrhosis",112,251978,44.4,44.4,2.1,40.3,48.6,"",44.4,90,FALSE,44.4
+932,2008,,"Oregon","Unknown","65-74 years","Female","Asian/Pacific Islander","Influenza and pneumonia",64,128640,49.8,42.3,3.11,43.7,55.8,"",49.8,70,FALSE,42.3
+933,2008,,"Idaho","Unknown","< 1 year","Male","Hispanic","Parkinson disease",28,1219489,2.3,2,0.22,1.9,2.7,"",2.3,0.5,FALSE,2
+934,2003,,"Alaska","Unknown","15-24 years","Female","Hispanic","Diabetes mellitus",63,959094,6.6,5.6,0.41,5.8,7.4,"",6.6,20,FALSE,5.6
+935,2000,,"Utah","Unknown","65-74 years","Male","Hispanic","Nephritis",977,1975921,49.4,42,0.79,47.9,51,"",49.4,70,FALSE,42
+936,2014,,"West Virginia","Unknown","85+ years","Male","Hispanic","Chronic lower respiratory diseases",2749,1619260,169.8,169.8,1.62,166.6,172.9,"",169.8,90,FALSE,169.8
+937,2017,,"Nebraska","Unknown","85+ years","Male","Hispanic","Cerebrovascular diseases",1403,934692,150.1,150.1,2,146.2,154,"",150.1,90,FALSE,150.1
+938,2006,,"Indiana","Unknown","5-14 years","Female","Hispanic","Chronic liver disease and cirrhosis",17,502383,3.4,2.9,0.41,2.6,4.2,"",3.4,10,FALSE,2.9
+939,2016,,"Idaho","Unknown","1-4 years","Male","Hispanic","Influenza and pneumonia",25,567285,4.4,3.7,0.44,3.5,5.3,"",4.4,2.5,FALSE,3.7
+940,2006,,"Oklahoma","Unknown","55-64 years","Female","Hispanic","Nephritis",215,901919,23.8,20.3,0.81,22.2,25.4,"",23.8,60,FALSE,20.3
+941,2005,,"Florida","Unknown","55-64 years","Male","Hispanic","Septicemia",265,1336152,19.8,16.9,0.61,18.6,21,"",19.8,60,FALSE,16.9
+942,2011,,"South Carolina","Unknown","35-44 years","Male","Hispanic","Septicemia",34,1252605,2.7,2.3,0.23,2.3,3.2,"",2.7,40,FALSE,2.3
+943,1999,,"New York","Unknown","35-44 years","Male","Hispanic","Parkinson disease",16,598630,2.7,2.3,0.33,2,3.3,"",2.7,40,FALSE,2.3
+944,2016,,"Illinois","Unknown","75-84 years","Female","Hispanic","Intentional self-harm",514,1140259,45.1,45.1,0.99,43.1,47,"",45.1,80,FALSE,45.1
+945,2005,,"North Dakota","Unknown","65-74 years","Female","Hispanic","Alzheimer disease",74,83734,88.4,75.1,5.14,78.3,98.4,"",88.4,70,FALSE,75.1
+946,2012,,"Florida","Unknown","1-4 years","Female","Hispanic","Chronic liver disease and cirrhosis",13,457290,2.8,2.4,0.39,2.1,3.6,"",2.8,2.5,FALSE,2.4
+947,2005,,"Minnesota","Unknown","1-4 years","Female","Hispanic","Essential hypertension",48,1852659,2.6,2.2,0.19,2.2,3,"",2.6,2.5,FALSE,2.2
+948,2014,,"Delaware","Unknown","35-44 years","Female","Hispanic","Septicemia",29,1045405,2.8,2.4,0.26,2.3,3.3,"",2.8,40,FALSE,2.4
+949,2010,,"Indiana","Unknown","25-34 years","Female","Hispanic","Diseases of heart",299,582540,51.3,43.6,1.48,48.4,54.2,"",51.3,30,FALSE,43.6
+950,2009,,"Illinois","Unknown","45-54 years","Female","Hispanic","COVID-19",870,1553699,56,47.6,0.95,54.1,57.9,"",56,50,FALSE,47.6
+952,1999,,"South Dakota","Unknown","< 1 year","Female","Hispanic","Essential hypertension",38,1487944,2.6,2.2,0.21,2.1,3,"",2.6,0.5,FALSE,2.2
+953,2009,,"Idaho","Unknown","55-64 years","Male","Hispanic","Influenza and pneumonia",167,530645,31.5,26.8,1.22,29.1,33.9,"",31.5,60,FALSE,26.8
+954,2004,,"Utah","Unknown","< 1 year","Male","Hispanic","Nephritis",39,980113,4,3.4,0.32,3.4,4.6,"",4,0.5,FALSE,3.4
+955,2009,,"California","Unknown","25-34 years","Female","Hispanic","Parkinson disease",15,740599,2,1.7,0.26,1.5,2.5,"",2,30,FALSE,1.7
+956,2017,,"Wyoming","Unknown","55-64 years","Male","Hispanic","Intentional self-harm",408,1882571,21.7,18.4,0.54,20.6,22.7,"",21.7,60,FALSE,18.4
+957,2001,,"Ohio","Unknown","15-24 years","Male","Hispanic","Cerebrovascular diseases",52,395646,13.1,11.2,0.91,11.4,14.9,"",13.1,20,FALSE,11.2
+958,2004,,"New Mexico","Unknown","85+ years","Female","Hispanic","Influenza and pneumonia",271,339853,79.7,79.7,2.42,75,84.5,"",79.7,90,FALSE,79.7
+959,2006,,"Ohio","Unknown","75-84 years","Female","Hispanic","Diseases of heart",4706,575869,817.2,817.2,5.96,805.5,828.9,"",817.2,80,FALSE,817.2
+960,2020,,"West Virginia","Unknown","55-64 years","Female","Hispanic","Nephritis",170,842720,20.2,17.1,0.77,18.7,21.7,"",20.2,60,FALSE,17.1
+961,2005,,"West Virginia","Unknown","45-54 years","Male","Hispanic","Intentional self-harm",37,265733,13.9,11.8,1.14,11.7,16.2,"",13.9,50,FALSE,11.8
+962,2014,,"Arizona","Unknown","85+ years","Female","Hispanic","Diabetes mellitus",1521,1761979,86.3,86.3,1.11,84.2,88.5,"",86.3,90,FALSE,86.3
+963,2009,,"Hawaii","Unknown","45-54 years","Female","Asian/Pacific Islander","Cerebrovascular diseases",79,159574,49.5,42.1,2.78,44,55,"",49.5,50,FALSE,42.1
+964,2006,,"Washington","Unknown","55-64 years","Female","Hispanic","Nephritis",436,1651070,26.4,22.4,0.63,25.2,27.6,"",26.4,60,FALSE,22.4
+965,2016,,"North Carolina","Unknown","45-54 years","Male","Hispanic","Septicemia",38,417698,9.1,7.7,0.74,7.7,10.5,"",9.1,50,FALSE,7.7
+966,2008,,"Delaware","Unknown","85+ years","Male","Hispanic","Influenza and pneumonia",562,738618,76.1,76.1,1.6,72.9,79.2,"",76.1,90,FALSE,76.1
+967,2010,,"Georgia","Unknown","55-64 years","Female","Hispanic","Septicemia",332,1757492,18.9,16.1,0.52,17.9,19.9,"",18.9,60,FALSE,16.1
+968,2006,,"Michigan","Unknown","75-84 years","Female","Hispanic","Chronic lower respiratory diseases",1562,865223,180.5,180.5,2.28,176.1,185,"",180.5,80,FALSE,180.5
+970,2015,,"New Mexico","Unknown","35-44 years","Male","Hispanic","Parkinson disease",15,747594,2,1.7,0.26,1.5,2.5,"",2,40,FALSE,1.7
+971,2007,,"Connecticut","Unknown","85+ years","Male","Asian/Pacific Islander","Chronic lower respiratory diseases",814,448268,181.6,181.6,3.18,175.4,187.8,"",181.6,90,FALSE,181.6
+974,2013,,"West Virginia","Unknown","65-74 years","Male","Hispanic","COVID-19",363,203129,178.7,151.9,4.69,169.5,187.9,"",178.7,70,FALSE,151.9
+975,2011,,"West Virginia","Unknown","< 1 year","Male","Hispanic","Intentional self-harm",33,799723,4.1,3.5,0.36,3.4,4.8,"",4.1,0.5,FALSE,3.5
+976,2016,,"Wyoming","Unknown","< 1 year","Female","Hispanic","Cerebrovascular diseases",137,1301836,10.5,8.9,0.45,9.6,11.4,"",10.5,0.5,FALSE,8.9
+977,2001,,"Michigan","Unknown","75-84 years","Male","Hispanic","Alzheimer disease",603,441599,136.5,136.5,2.78,131.1,142,"",136.5,80,FALSE,136.5
+978,2003,,"Vermont","Unknown","1-4 years","Male","Hispanic","Septicemia",20,608790,3.3,2.8,0.37,2.6,4,"",3.3,2.5,FALSE,2.8
+979,2013,,"Rhode Island","Unknown","85+ years","Female","Hispanic","Septicemia",52,118201,44,44,3.05,38,50,"",44,90,FALSE,44
+981,2009,,"Massachusetts","Unknown","75-84 years","Female","Hispanic","Alzheimer disease",39,29990,130,130,10.41,109.6,150.5,"",130,80,FALSE,130
+982,2014,,"Mississippi","Unknown","85+ years","Female","Hispanic","Malignant neoplasms",8158,1342224,607.8,607.8,3.36,601.2,614.4,"",607.8,90,FALSE,607.8
+983,2000,,"District of Columbia","Unknown","85+ years","Male","Hispanic","Alzheimer disease",798,630448,126.6,126.6,2.24,122.2,131,"",126.6,90,FALSE,126.6
+984,2019,,"Montana","Unknown","85+ years","Male","Hispanic","Diseases of heart",98,14391,681,681,34.39,613.6,748.4,"",681,90,FALSE,681
+986,2000,,"Georgia","Unknown","5-14 years","Male","Hispanic","Cerebrovascular diseases",116,868200,13.4,11.4,0.62,12.1,14.6,"",13.4,10,FALSE,11.4
+987,2011,,"Oklahoma","Unknown","75-84 years","Male","Hispanic","Diabetes mellitus",1096,1006738,108.9,108.9,1.64,105.6,112.1,"",108.9,80,FALSE,108.9
+988,2004,,"Oklahoma","Unknown","55-64 years","Male","Hispanic","Chronic liver disease and cirrhosis",331,1731501,19.1,16.2,0.53,18.1,20.1,"",19.1,60,FALSE,16.2
+989,2002,,"Montana","Unknown","75-84 years","Male","Hispanic","Unintentional injury",391,219974,177.7,177.7,4.49,168.9,186.6,"",177.7,80,FALSE,177.7
+990,2012,,"Georgia","Unknown","45-54 years","Female","Hispanic","Essential hypertension",18,181713,9.9,8.4,1.17,7.6,12.2,"",9.9,50,FALSE,8.4
+991,2004,,"Texas","Unknown","5-14 years","Female","Hispanic","Cerebrovascular diseases",17,145978,11.6,9.9,1.41,8.9,14.4,"",11.6,10,FALSE,9.9
+992,2003,,"Kansas","Unknown","< 1 year","Male","American Indian/Alaska Native","Chronic liver disease and cirrhosis",41,1307608,3.1,2.7,0.24,2.7,3.6,"",3.1,0.5,FALSE,2.7
+993,2011,,"Colorado","Unknown","< 1 year","Male","Hispanic","Unintentional injury",124,1083883,11.4,9.7,0.51,10.4,12.4,"",11.4,0.5,FALSE,9.7
+994,2004,,"Arkansas","Unknown","< 1 year","Male","Hispanic","Malignant neoplasms",354,747992,47.3,40.2,1.26,44.9,49.8,"",47.3,0.5,FALSE,40.2
+995,2007,,"North Carolina","Unknown","85+ years","Female","Hispanic","COVID-19",3208,1284619,249.7,249.7,2.2,245.4,254,"",249.7,90,FALSE,249.7
+996,2012,,"Rhode Island","Unknown","25-34 years","Male","Hispanic","Chronic liver disease and cirrhosis",42,1486251,2.8,2.4,0.22,2.4,3.3,"",2.8,30,FALSE,2.4
+997,2012,,"Michigan","Unknown","25-34 years","Female","Hispanic","Malignant neoplasms",797,1701336,46.8,39.8,0.83,45.2,48.5,"",46.8,30,FALSE,39.8
+998,2015,,"South Dakota","Unknown","85+ years","Male","Hispanic","Essential hypertension",179,532704,33.6,33.6,1.26,31.1,36.1,"",33.6,90,FALSE,33.6
+999,2001,,"South Carolina","Unknown","75-84 years","Male","American Indian/Alaska Native","Alzheimer disease",1132,787510,143.7,143.7,2.14,139.6,147.9,"",143.7,80,FALSE,143.7
+1000,2003,,"Idaho","Unknown","1-4 years","Female","Hispanic","Malignant neoplasms",367,891383,41.2,35,1.07,39.1,43.3,"",41.2,2.5,FALSE,35
+1001,2009,,"Hawaii","Unknown","65-74 years","Female","Hispanic","Septicemia",189,575361,32.8,27.9,1.19,30.5,35.2,"",32.8,70,FALSE,27.9
+1002,2010,,"New Mexico","Unknown","25-34 years","Female","Hispanic","Intentional self-harm",28,744472,3.8,3.2,0.36,3.1,4.5,"",3.8,30,FALSE,3.2
+1003,2014,,"Maine","Unknown","35-44 years","Female","Hispanic","COVID-19",82,611520,13.4,11.4,0.74,12,14.9,"",13.4,40,FALSE,11.4
+1004,2014,,"South Carolina","Unknown","55-64 years","Male","Hispanic","Parkinson disease",45,369699,12.2,10.3,0.91,10.4,14,"",12.2,60,FALSE,10.3
+1005,2018,,"Hawaii","Unknown","< 1 year","Male","Hispanic","Septicemia",37,1313357,2.8,2.4,0.23,2.4,3.3,"",2.8,0.5,FALSE,2.4
+1006,2018,,"Kansas","Unknown","75-84 years","Male","Asian/Pacific Islander","Septicemia",177,453265,39.1,39.1,1.47,36.2,41.9,"",39.1,80,FALSE,39.1
+1007,2003,,"Florida","Unknown","1-4 years","Female","Hispanic","Parkinson disease",30,1224680,2.4,2.1,0.22,2,2.9,"",2.4,2.5,FALSE,2.1
+1008,2000,,"Colorado","Unknown","85+ years","Female","Hispanic","Cerebrovascular diseases",3005,1530165,196.4,196.4,1.79,192.9,199.9,"",196.4,90,FALSE,196.4
+1009,2018,,"New York","Unknown","35-44 years","Female","Hispanic","Malignant neoplasms",360,862185,41.8,35.5,1.1,39.6,43.9,"",41.8,40,FALSE,35.5
+1010,2015,,"Vermont","Unknown","65-74 years","Male","Hispanic","Diseases of heart",2311,465405,496.6,422.1,5.16,486.4,506.7,"",496.6,70,FALSE,422.1
+1011,2020,,"Virginia","Unknown","15-24 years","Male","Hispanic","Unintentional injury",212,1693864,12.5,10.6,0.43,11.7,13.4,"",12.5,20,FALSE,10.6
+1012,2002,,"Montana","Unknown","45-54 years","Female","Hispanic","Unintentional injury",779,1463079,53.2,45.3,0.95,51.4,55.1,"",53.2,50,FALSE,45.3
+1013,2013,,"Louisiana","Unknown","15-24 years","Female","Hispanic","Diabetes mellitus",123,1866363,6.6,5.6,0.3,6,7.2,"",6.6,20,FALSE,5.6
+1014,2020,,"Maryland","Unknown","55-64 years","Male","Hispanic","Essential hypertension",119,767942,15.5,13.2,0.71,14.1,16.9,"",15.5,60,FALSE,13.2
+1015,2003,,"Florida","Unknown","1-4 years","Male","Hispanic","Alzheimer disease",96,1032174,9.3,7.9,0.47,8.4,10.2,"",9.3,2.5,FALSE,7.9
+1016,2010,,"Georgia","Unknown","65-74 years","Female","Hispanic","Chronic lower respiratory diseases",463,417383,110.9,94.3,2.58,105.9,116,"",110.9,70,FALSE,94.3
+1017,2017,,"Montana","Unknown","75-84 years","Female","Asian/Pacific Islander","Chronic lower respiratory diseases",2631,1646475,159.8,159.8,1.56,156.7,162.8,"",159.8,80,FALSE,159.8
+1018,2013,,"Maryland","Unknown","25-34 years","Female","Hispanic","Essential hypertension",14,610525,2.3,1.9,0.31,1.7,2.9,"",2.3,30,FALSE,1.9
+1019,2019,,"New Hampshire","Unknown","25-34 years","Male","Hispanic","COVID-19",119,920092,12.9,11,0.59,11.8,14.1,"",12.9,30,FALSE,11
+1020,2020,,"Ohio","Unknown","1-4 years","Male","Hispanic","Intentional self-harm",7,244870,2.9,2.4,0.54,1.8,3.9,"",2.9,2.5,TRUE,2.4
+1022,2007,,"New Hampshire","Unknown","15-24 years","Female","Hispanic","Unintentional injury",140,1068350,13.1,11.1,0.55,12,14.2,"",13.1,20,FALSE,11.1
+1023,2005,,"Kansas","Unknown","85+ years","Female","Hispanic","Chronic lower respiratory diseases",2951,1940106,152.1,152.1,1.4,149.4,154.8,"",152.1,90,FALSE,152.1
+1024,2000,,"Illinois","Unknown","1-4 years","Female","Asian/Pacific Islander","COVID-19",48,258483,18.6,15.8,1.34,15.9,21.2,"",18.6,2.5,FALSE,15.8
+1025,2009,,"New Hampshire","Unknown","55-64 years","Male","Hispanic","Essential hypertension",46,277504,16.6,14.1,1.22,14.2,19,"",16.6,60,FALSE,14.1
+1026,2001,,"Louisiana","Unknown","45-54 years","Male","Hispanic","Nephritis",244,1486664,16.4,14,0.53,15.4,17.4,"",16.4,50,FALSE,14
+1027,2012,,"Mississippi","Unknown","5-14 years","Female","Hispanic","Influenza and pneumonia",65,1416813,4.6,3.9,0.28,4,5.1,"",4.6,10,FALSE,3.9
+1028,2015,,"Colorado","Unknown","75-84 years","Male","Hispanic","Cerebrovascular diseases",3263,1940102,168.2,168.2,1.47,165.3,171.1,"",168.2,80,FALSE,168.2
+1029,1999,,"New Mexico","Unknown","35-44 years","Male","American Indian/Alaska Native","COVID-19",15,100877,14.9,12.6,1.92,11.1,18.6,"",14.9,40,FALSE,12.6
+1030,2007,,"North Carolina","Unknown","55-64 years","Male","Hispanic","Essential hypertension",77,428659,18,15.3,1.02,16,20,"",18,60,FALSE,15.3
+1031,2006,,"Kentucky","Unknown","25-34 years","Female","Hispanic","Unintentional injury",224,1946375,11.5,9.8,0.38,10.8,12.3,"",11.5,30,FALSE,9.8
+1032,2006,,"Massachusetts","Unknown","65-74 years","Female","Hispanic","Essential hypertension",33,119559,27.6,23.5,2.4,22.9,32.3,"",27.6,70,FALSE,23.5
+1033,1999,,"Pennsylvania","Unknown","75-84 years","Female","Hispanic","Cerebrovascular diseases",1660,883693,187.8,187.8,2.31,183.3,192.4,"",187.8,80,FALSE,187.8
+1034,2011,,"Iowa","Unknown","5-14 years","Male","Hispanic","COVID-19",185,1267887,14.6,12.4,0.54,13.5,15.6,"",14.6,10,FALSE,12.4
+1035,2017,,"New York","Unknown","55-64 years","Male","Hispanic","Influenza and pneumonia",592,1779990,33.3,28.3,0.68,31.9,34.6,"",33.3,60,FALSE,28.3
+1036,2011,,"Wyoming","Unknown","35-44 years","Female","Asian/Pacific Islander","Septicemia",37,1582802,2.3,2,0.19,2,2.7,"",2.3,40,FALSE,2
+1037,2009,,"Colorado","Unknown","35-44 years","Female","Hispanic","Septicemia",39,1413546,2.8,2.3,0.22,2.3,3.2,"",2.8,40,FALSE,2.3
+1038,1999,,"Missouri","Unknown","45-54 years","Male","Hispanic","Malignant neoplasms",1669,829195,201.3,171.1,2.46,196.5,206.1,"",201.3,50,FALSE,171.1
+1039,2019,,"New Jersey","Unknown","< 1 year","Female","Hispanic","Septicemia",9,331692,2.7,2.3,0.45,1.8,3.6,"",2.7,0.5,TRUE,2.3
+1040,2006,,"Alabama","Unknown","25-34 years","Male","Hispanic","Alzheimer disease",54,522217,10.3,8.8,0.7,9,11.7,"",10.3,30,FALSE,8.8
+1042,2004,,"Nebraska","Unknown","15-24 years","Male","Hispanic","Parkinson disease",31,1422324,2.2,1.9,0.2,1.8,2.6,"",2.2,20,FALSE,1.9
+1043,2010,,"Utah","Unknown","45-54 years","Male","Hispanic","Unintentional injury",419,778805,53.8,45.7,1.31,51.2,56.4,"",53.8,50,FALSE,45.7
+1044,2017,,"Georgia","Unknown","75-84 years","Male","Hispanic","Cerebrovascular diseases",2019,1235986,163.4,163.4,1.82,159.8,166.9,"",163.4,80,FALSE,163.4
+1045,2012,,"Minnesota","Unknown","5-14 years","Male","Hispanic","Nephritis",32,880072,3.6,3.1,0.32,3,4.3,"",3.6,10,FALSE,3.1
+1047,2009,,"Indiana","Unknown","< 1 year","Female","Hispanic","Chronic liver disease and cirrhosis",27,847383,3.2,2.7,0.31,2.6,3.8,"",3.2,0.5,FALSE,2.7
+1048,2003,,"Utah","Unknown","75-84 years","Female","Hispanic","Diabetes mellitus",920,957994,96,96,1.58,92.9,99.1,"",96,80,FALSE,96
+1049,2019,,"Texas","Unknown","5-14 years","Female","Hispanic","Influenza and pneumonia",21,453240,4.6,3.9,0.51,3.6,5.6,"",4.6,10,FALSE,3.9
+1050,2001,,"Montana","Unknown","75-84 years","Male","Asian/Pacific Islander","Chronic lower respiratory diseases",1748,924586,189.1,189.1,2.26,184.6,193.5,"",189.1,80,FALSE,189.1
+1051,2004,,"Connecticut","Unknown","85+ years","Male","Hispanic","Chronic liver disease and cirrhosis",360,771571,46.7,46.7,1.23,44.2,49.1,"",46.7,90,FALSE,46.7
+1052,1999,,"Washington","Unknown","35-44 years","Male","Hispanic","Intentional self-harm",47,1349301,3.5,3,0.25,3,4,"",3.5,40,FALSE,3
+1053,2001,,"Mississippi","Unknown","45-54 years","Male","Hispanic","Chronic lower respiratory diseases",295,688185,42.9,36.4,1.25,40.4,45.3,"",42.9,50,FALSE,36.4
+1054,2009,,"West Virginia","Unknown","45-54 years","Male","Hispanic","Cerebrovascular diseases",270,688176,39.2,33.3,1.19,36.9,41.6,"",39.2,50,FALSE,33.3
+1055,2011,,"Montana","Unknown","55-64 years","Male","American Indian/Alaska Native","Parkinson disease",67,533215,12.6,10.7,0.77,11.1,14.1,"",12.6,60,FALSE,10.7
+1056,2006,,"South Carolina","Unknown","15-24 years","Male","Hispanic","Influenza and pneumonia",31,643938,4.8,4.1,0.43,4,5.7,"",4.8,20,FALSE,4.1
+1057,2014,,"Oregon","Unknown","1-4 years","Male","Hispanic","Essential hypertension",13,550652,2.4,2,0.33,1.7,3,"",2.4,2.5,FALSE,2
+1058,2014,,"California","Unknown","25-34 years","Male","Hispanic","Parkinson disease",31,1494525,2.1,1.8,0.19,1.7,2.4,"",2.1,30,FALSE,1.8
+1059,2016,,"Idaho","Unknown","1-4 years","Female","Hispanic","Chronic liver disease and cirrhosis",10,330682,3,2.6,0.48,2.1,4,"",3,2.5,FALSE,2.6
+1060,2009,,"Oregon","Unknown","25-34 years","Male","Hispanic","COVID-19",18,123613,14.6,12.4,1.72,11.2,17.9,"",14.6,30,FALSE,12.4
+1061,2007,,"Wyoming","Unknown","45-54 years","Female","Hispanic","Intentional self-harm",129,1000610,12.9,11,0.57,11.8,14,"",12.9,50,FALSE,11
+1062,2003,,"Maryland","Unknown","25-34 years","Female","Hispanic","Intentional self-harm",75,1847248,4.1,3.5,0.23,3.6,4.5,"",4.1,30,FALSE,3.5
+1063,2001,,"Massachusetts","Unknown","5-14 years","Male","Hispanic","Influenza and pneumonia",45,974529,4.6,3.9,0.34,3.9,5.3,"",4.6,10,FALSE,3.9
+1064,2006,,"Nebraska","Unknown","25-34 years","Male","Hispanic","COVID-19",12,78535,15.3,13,2.21,11,19.6,"",15.3,30,FALSE,13
+1065,2009,,"Alaska","Unknown","25-34 years","Male","Hispanic","Diabetes mellitus",125,1855983,6.7,5.7,0.3,6.1,7.3,"",6.7,30,FALSE,5.7
+1066,2003,,"Oklahoma","Unknown","65-74 years","Male","Hispanic","Septicemia",295,1022628,28.8,24.5,0.84,27.2,30.5,"",28.8,70,FALSE,24.5
+1067,2007,,"Kansas","Unknown","5-14 years","Female","Hispanic","Essential hypertension",19,704949,2.7,2.3,0.31,2.1,3.3,"",2.7,10,FALSE,2.3
+1068,2013,,"Louisiana","Unknown","< 1 year","Female","Hispanic","Cerebrovascular diseases",94,889492,10.6,9,0.54,9.5,11.6,"",10.6,0.5,FALSE,9
+1069,2006,,"Utah","Unknown","45-54 years","Female","Hispanic","Alzheimer disease",168,482717,34.8,29.6,1.34,32.2,37.4,"",34.8,50,FALSE,29.6
+1070,2011,,"Ohio","Unknown","< 1 year","Male","Hispanic","Chronic lower respiratory diseases",142,1390129,10.2,8.7,0.43,9.4,11.1,"",10.2,0.5,FALSE,8.7
+1071,2004,,"Montana","Unknown","55-64 years","Female","Hispanic","Diseases of heart",3364,1042340,322.7,274.3,2.78,317.3,328.2,"",322.7,60,FALSE,274.3
+1072,2014,,"Michigan","Unknown","75-84 years","Male","Hispanic","Chronic liver disease and cirrhosis",489,1609964,30.4,30.4,0.69,29,31.7,"",30.4,80,FALSE,30.4
+1073,2017,,"New Jersey","Unknown","75-84 years","Male","Hispanic","Unintentional injury",2802,1833104,152.9,152.9,1.44,150,155.7,"",152.9,80,FALSE,152.9
+1074,2012,,"Nebraska","Unknown","< 1 year","Male","Hispanic","Diabetes mellitus",31,499286,6.2,5.3,0.56,5.1,7.3,"",6.2,0.5,FALSE,5.3
+1075,2013,,"Texas","Unknown","85+ years","Female","Hispanic","Malignant neoplasms",3528,595441,592.5,592.5,4.99,582.7,602.3,"",592.5,90,FALSE,592.5
+1076,2004,,"Alaska","Unknown","25-34 years","Male","Hispanic","Unintentional injury",213,1521281,14,11.9,0.48,13.1,14.9,"",14,30,FALSE,11.9
+1077,2004,,"Nebraska","Unknown","35-44 years","Male","Hispanic","Essential hypertension",49,1814263,2.7,2.3,0.19,2.3,3.1,"",2.7,40,FALSE,2.3
+1078,2004,,"Oregon","Unknown","75-84 years","Female","Hispanic","Diabetes mellitus",1575,1511728,104.2,104.2,1.31,101.6,106.8,"",104.2,80,FALSE,104.2
+1079,2008,,"Indiana","Unknown","45-54 years","Male","Hispanic","Diseases of heart",2788,1630946,170.9,145.3,1.62,167.8,174.1,"",170.9,50,FALSE,145.3
+1080,2014,,"Tennessee","Unknown","5-14 years","Male","Hispanic","Unintentional injury",14,131464,10.6,9.1,1.42,7.9,13.4,"",10.6,10,FALSE,9.1
+1081,2014,,"Arizona","Unknown","85+ years","Female","Hispanic","Malignant neoplasms",4903,829104,591.4,591.4,4.22,583.1,599.6,"",591.4,90,FALSE,591.4
+1083,2000,,"Delaware","Unknown","65-74 years","Male","Hispanic","Chronic lower respiratory diseases",956,785879,121.6,103.4,1.97,117.8,125.5,"",121.6,70,FALSE,103.4
+1084,2010,,"Florida","Unknown","45-54 years","Female","Hispanic","Influenza and pneumonia",365,1912014,19.1,16.2,0.5,18.1,20.1,"",19.1,50,FALSE,16.2
+1085,2000,,"New Jersey","Unknown","85+ years","Male","Hispanic","Alzheimer disease",235,159755,147.1,147.1,4.8,137.7,156.5,"",147.1,90,FALSE,147.1
+1086,2014,,"West Virginia","Unknown","1-4 years","Female","Hispanic","Diseases of heart",633,1384270,45.7,38.9,0.91,43.9,47.5,"",45.7,2.5,FALSE,38.9
+1087,2007,,"Nebraska","Unknown","85+ years","Male","Hispanic","Cerebrovascular diseases",1078,645348,167,167,2.54,162.1,172,"",167,90,FALSE,167
+1088,2009,,"Michigan","Unknown","1-4 years","Male","Hispanic","Essential hypertension",19,687972,2.8,2.3,0.32,2.1,3.4,"",2.8,2.5,FALSE,2.3
+1089,2017,,"Michigan","Unknown","1-4 years","Male","Asian/Pacific Islander","Unintentional injury",97,892308,10.9,9.2,0.55,9.8,12,"",10.9,2.5,FALSE,9.2
+1090,2012,,"Utah","Unknown","85+ years","Male","Hispanic","Nephritis",900,1669431,53.9,53.9,0.9,52.1,55.7,"",53.9,90,FALSE,53.9
+1091,2012,,"Missouri","Unknown","15-24 years","Female","Hispanic","Influenza and pneumonia",76,1811843,4.2,3.6,0.24,3.7,4.7,"",4.2,20,FALSE,3.6
+1092,2020,,"Illinois","Unknown","1-4 years","Male","Hispanic","Chronic liver disease and cirrhosis",24,1033963,2.3,2,0.24,1.9,2.8,"",2.3,2.5,FALSE,2
+1093,2017,,"Iowa","Unknown","45-54 years","Male","Asian/Pacific Islander","Unintentional injury",662,1464507,45.2,38.4,0.88,43.5,46.9,"",45.2,50,FALSE,38.4
+1094,2016,,"Iowa","Unknown","5-14 years","Female","Hispanic","COVID-19",235,1721009,13.7,11.6,0.45,12.8,14.5,"",13.7,10,FALSE,11.6
+1095,2007,,"South Carolina","Unknown","65-74 years","Male","Hispanic","Essential hypertension",275,1003753,27.4,23.3,0.83,25.8,29,"",27.4,70,FALSE,23.3
+1096,2019,,"Texas","Unknown","35-44 years","Male","Hispanic","Malignant neoplasms",283,745754,37.9,32.3,1.13,35.7,40.2,"",37.9,40,FALSE,32.3
+1097,2012,,"Louisiana","Unknown","55-64 years","Female","Hispanic","Alzheimer disease",1095,1807015,60.6,51.5,0.92,58.8,62.4,"",60.6,60,FALSE,51.5
+1098,2015,,"Ohio","Unknown","25-34 years","Male","Hispanic","COVID-19",65,454447,14.3,12.2,0.89,12.6,16,"",14.3,30,FALSE,12.2
+1099,2008,,"Iowa","Unknown","1-4 years","Male","Hispanic","Essential hypertension",29,1139760,2.5,2.2,0.24,2.1,3,"",2.5,2.5,FALSE,2.2
+1100,2001,,"Wyoming","Unknown","55-64 years","Male","Hispanic","Unintentional injury",979,1087912,90,76.5,1.44,87.2,92.8,"",90,60,FALSE,76.5
+1101,2010,,"New Mexico","Unknown","1-4 years","Female","Hispanic","Nephritis",28,676381,4.1,3.5,0.39,3.4,4.9,"",4.1,2.5,FALSE,3.5
+1102,2016,,"Arizona","Unknown","85+ years","Male","Hispanic","Unintentional injury",263,137576,191.2,191.2,5.89,179.6,202.7,"",191.2,90,FALSE,191.2
+1103,2020,,"Montana","Unknown","35-44 years","Male","Hispanic","Chronic liver disease and cirrhosis",14,613626,2.3,1.9,0.3,1.7,2.9,"",2.3,40,FALSE,1.9
+1104,2008,,"Iowa","Unknown","35-44 years","Male","Hispanic","Intentional self-harm",36,1042604,3.5,2.9,0.29,2.9,4,"",3.5,40,FALSE,2.9
+1105,2012,,"New Jersey","Unknown","45-54 years","Female","Hispanic","Nephritis",10,70946,14.1,12,2.23,9.7,18.5,"",14.1,50,FALSE,12
+1106,2003,,"New Mexico","Unknown","< 1 year","Male","Hispanic","Chronic liver disease and cirrhosis",40,1138715,3.5,3,0.28,3,4.1,"",3.5,0.5,FALSE,3
+1107,2015,,"New York","Unknown","1-4 years","Male","Hispanic","Chronic liver disease and cirrhosis",24,763257,3.1,2.7,0.32,2.5,3.8,"",3.1,2.5,FALSE,2.7
+1108,2007,,"West Virginia","Unknown","35-44 years","Female","Hispanic","Unintentional injury",195,1618323,12,10.2,0.43,11.2,12.9,"",12,40,FALSE,10.2
+1109,2000,,"Idaho","Unknown","55-64 years","Male","American Indian/Alaska Native","Diseases of heart",2584,701692,368.3,313,3.62,361.2,375.4,"",368.3,60,FALSE,313
+1110,2005,,"Minnesota","Unknown","15-24 years","Male","Hispanic","Septicemia",45,1619927,2.8,2.4,0.21,2.4,3.2,"",2.8,20,FALSE,2.4
+1111,2020,,"New Hampshire","Unknown","55-64 years","Male","Hispanic","Essential hypertension",211,1486734,14.2,12.1,0.49,13.2,15.1,"",14.2,60,FALSE,12.1
+1112,2006,,"New Jersey","Unknown","< 1 year","Female","Hispanic","Septicemia",17,604896,2.8,2.4,0.34,2.1,3.5,"",2.8,0.5,FALSE,2.4
+1113,2006,,"New Mexico","Unknown","45-54 years","Female","Hispanic","Nephritis",89,553024,16.1,13.7,0.85,14.4,17.8,"",16.1,50,FALSE,13.7
+1114,2017,,"Arkansas","Unknown","1-4 years","Male","Hispanic","Diseases of heart",826,1769644,46.7,39.7,0.81,45.1,48.3,"",46.7,2.5,FALSE,39.7
+1115,2011,,"Ohio","Unknown","55-64 years","Female","Hispanic","Nephritis",365,1522714,24,20.4,0.63,22.7,25.2,"",24,60,FALSE,20.4
+1116,2019,,"West Virginia","Unknown","75-84 years","Male","Hispanic","Septicemia",648,1659694,39,39,0.77,37.5,40.5,"",39,80,FALSE,39
+1117,2005,,"Delaware","Unknown","1-4 years","Male","Hispanic","Cerebrovascular diseases",240,1965435,12.2,10.4,0.39,11.4,13,"",12.2,2.5,FALSE,10.4
+1118,2005,,"Iowa","Unknown","45-54 years","Male","Hispanic","Influenza and pneumonia",69,360109,19.2,16.3,1.15,16.9,21.4,"",19.2,50,FALSE,16.3
+1119,2009,,"Virginia","Unknown","45-54 years","Female","Hispanic","Diabetes mellitus",189,665228,28.4,24.1,1.03,26.4,30.4,"",28.4,50,FALSE,24.1
+1120,2013,,"Utah","Unknown","45-54 years","Male","Hispanic","Diabetes mellitus",353,1335302,26.4,22.5,0.7,25.1,27.8,"",26.4,50,FALSE,22.5
+1121,2018,,"Tennessee","Unknown","65-74 years","Male","Hispanic","Chronic lower respiratory diseases",1026,1010821,101.5,86.3,1.58,98.4,104.6,"",101.5,70,FALSE,86.3
+1122,2009,,"West Virginia","Unknown","55-64 years","Male","Hispanic","COVID-19",1674,1568827,106.7,90.7,1.3,104.1,109.3,"",106.7,60,FALSE,90.7
+1123,2012,,"California","Unknown","15-24 years","Female","Hispanic","Cerebrovascular diseases",78,787786,9.9,8.4,0.56,8.8,11,"",9.9,20,FALSE,8.4
+1124,2015,,"Kansas","Unknown","75-84 years","Female","American Indian/Alaska Native","Chronic lower respiratory diseases",1779,1207088,147.4,147.4,1.75,144,150.8,"",147.4,80,FALSE,147.4
+1125,1999,,"Pennsylvania","Unknown","15-24 years","Male","Hispanic","Intentional self-harm",60,1599872,3.8,3.2,0.24,3.3,4.2,"",3.8,20,FALSE,3.2
+1126,2016,,"Rhode Island","Unknown","1-4 years","Female","Hispanic","Diseases of heart",689,1566460,44,37.4,0.84,42.3,45.6,"",44,2.5,FALSE,37.4
+1127,1999,,"New Jersey","Unknown","85+ years","Female","Hispanic","Intentional self-harm",390,666091,58.6,58.6,1.48,55.6,61.5,"",58.6,90,FALSE,58.6
+1128,2016,,"South Carolina","Unknown","35-44 years","Female","Hispanic","Chronic lower respiratory diseases",13,127021,10.2,8.7,1.42,7.5,13,"",10.2,40,FALSE,8.7
+1129,2005,,"New Jersey","Unknown","35-44 years","Male","Hispanic","Alzheimer disease",96,902857,10.6,9,0.54,9.6,11.7,"",10.6,40,FALSE,9
+1130,2007,,"Ohio","Unknown","25-34 years","Female","Hispanic","Alzheimer disease",105,1065125,9.9,8.4,0.48,8.9,10.8,"",9.9,30,FALSE,8.4
+1131,2005,,"North Dakota","Unknown","5-14 years","Female","Hispanic","Chronic liver disease and cirrhosis",49,1328474,3.7,3.1,0.26,3.2,4.2,"",3.7,10,FALSE,3.1
+1132,2010,,"Idaho","Unknown","< 1 year","Male","Hispanic","Diabetes mellitus",53,688881,7.7,6.5,0.53,6.7,8.7,"",7.7,0.5,FALSE,6.5
+1133,2020,,"New Mexico","Unknown","55-64 years","Female","Hispanic","Chronic lower respiratory diseases",791,1190942,66.4,56.5,1.18,64.1,68.7,"",66.4,60,FALSE,56.5
+1134,2015,,"Iowa","Unknown","35-44 years","Male","Hispanic","COVID-19",100,673865,14.8,12.6,0.74,13.4,16.3,"",14.8,40,FALSE,12.6
+1135,2011,,"New Mexico","Unknown","45-54 years","Male","Asian/Pacific Islander","Parkinson disease",162,1687382,9.6,8.2,0.38,8.9,10.3,"",9.6,50,FALSE,8.2
+1136,2014,,"Nevada","Unknown","5-14 years","Male","Hispanic","Nephritis",35,990224,3.5,3,0.3,2.9,4.1,"",3.5,10,FALSE,3
+1137,2003,,"Massachusetts","Unknown","< 1 year","Male","American Indian/Alaska Native","Malignant neoplasms",73,135289,54,45.9,3.16,47.8,60.1,"",54,0.5,FALSE,45.9
+1138,2010,,"Nebraska","Unknown","85+ years","Female","Hispanic","Chronic lower respiratory diseases",2563,1461855,175.3,175.3,1.73,171.9,178.7,"",175.3,90,FALSE,175.3
+1140,2015,,"California","Unknown","85+ years","Male","Hispanic","COVID-19",3740,1871497,199.8,199.8,1.63,196.6,203,"",199.8,90,FALSE,199.8
+1141,2014,,"Montana","Unknown","45-54 years","Male","American Indian/Alaska Native","Nephritis",162,1088700,14.9,12.6,0.58,13.7,16,"",14.9,50,FALSE,12.6
+1143,2003,,"District of Columbia","Unknown","35-44 years","Male","American Indian/Alaska Native","COVID-19",198,1190747,16.6,14.1,0.59,15.5,17.8,"",16.6,40,FALSE,14.1
+1144,1999,,"Hawaii","Unknown","15-24 years","Female","Hispanic","Malignant neoplasms",134,249835,53.6,45.6,2.32,49.1,58.2,"",53.6,20,FALSE,45.6
+1145,2013,,"Florida","Unknown","25-34 years","Male","Hispanic","Chronic liver disease and cirrhosis",38,1258368,3,2.6,0.24,2.5,3.5,"",3,30,FALSE,2.6
+1146,2003,,"Delaware","Unknown","15-24 years","Male","Hispanic","Malignant neoplasms",295,583186,50.6,43,1.47,47.7,53.5,"",50.6,20,FALSE,43
+1147,2015,,"South Dakota","Unknown","55-64 years","Female","Hispanic","Unintentional injury",1289,1689049,76.3,64.9,1.06,74.2,78.4,"",76.3,60,FALSE,64.9
+1148,2004,,"New Mexico","Unknown","85+ years","Male","Hispanic","Intentional self-harm",208,360991,57.6,57.6,2,53.7,61.5,"",57.6,90,FALSE,57.6
+1149,2000,,"South Carolina","Unknown","1-4 years","Male","Hispanic","Alzheimer disease",132,1362759,9.7,8.2,0.42,8.9,10.5,"",9.7,2.5,FALSE,8.2
+1150,2006,,"Massachusetts","Unknown","35-44 years","Male","American Indian/Alaska Native","Malignant neoplasms",228,466168,48.9,41.6,1.62,45.7,52.1,"",48.9,40,FALSE,41.6
+1151,2014,,"Nebraska","Unknown","35-44 years","Female","Hispanic","Alzheimer disease",34,381390,8.9,7.6,0.76,7.4,10.4,"",8.9,40,FALSE,7.6
+1152,2015,,"North Dakota","Unknown","75-84 years","Female","Hispanic","Chronic liver disease and cirrhosis",541,1355384,39.9,39.9,0.86,38.2,41.6,"",39.9,80,FALSE,39.9
+1153,2009,,"Washington","Unknown","5-14 years","Female","Hispanic","Diseases of heart",701,1331568,52.6,44.7,0.99,50.7,54.6,"",52.6,10,FALSE,44.7
+1154,2002,,"New Hampshire","Unknown","35-44 years","Female","Hispanic","Chronic liver disease and cirrhosis",45,1512168,3,2.5,0.22,2.5,3.4,"",3,40,FALSE,2.5
+1155,2013,,"Oklahoma","Unknown","75-84 years","Male","Asian/Pacific Islander","Intentional self-harm",467,871735,53.6,53.6,1.24,51.1,56,"",53.6,80,FALSE,53.6
+1156,2001,,"Massachusetts","Unknown","15-24 years","Male","Hispanic","Cerebrovascular diseases",166,1501335,11.1,9.4,0.43,10.2,11.9,"",11.1,20,FALSE,9.4
+1157,2007,,"Connecticut","Unknown","25-34 years","Female","Hispanic","Alzheimer disease",9,100267,9,7.6,1.5,6,11.9,"",9,30,TRUE,7.6
+1158,2014,,"Utah","Unknown","1-4 years","Male","Hispanic","Chronic liver disease and cirrhosis",19,760191,2.5,2.1,0.29,1.9,3.1,"",2.5,2.5,FALSE,2.1
+1159,2000,,"Massachusetts","Unknown","75-84 years","Male","Hispanic","Cerebrovascular diseases",242,125723,192.5,192.5,6.19,180.4,204.6,"",192.5,80,FALSE,192.5
+1160,2010,,"South Dakota","Unknown","5-14 years","Female","Hispanic","Alzheimer disease",66,851930,7.7,6.6,0.48,6.8,8.7,"",7.7,10,FALSE,6.6
+1162,2017,,"Idaho","Unknown","75-84 years","Male","Hispanic","Chronic liver disease and cirrhosis",734,1595684,46,46,0.85,44.3,47.7,"",46,80,FALSE,46
+1163,1999,,"Colorado","Unknown","65-74 years","Male","Hispanic","Parkinson disease",305,1162153,26.2,22.3,0.75,24.8,27.7,"",26.2,70,FALSE,22.3
+1164,2019,,"Washington","Unknown","55-64 years","Female","Hispanic","Alzheimer disease",412,785894,52.4,44.6,1.29,49.9,55,"",52.4,60,FALSE,44.6
+1165,2014,,"Oklahoma","Unknown","35-44 years","Male","Hispanic","Cerebrovascular diseases",41,362330,11.3,9.6,0.88,9.6,13,"",11.3,40,FALSE,9.6
+1166,2009,,"Nebraska","Unknown","< 1 year","Male","Hispanic","Diseases of heart",632,1223993,51.6,43.9,1.03,49.6,53.6,"",51.6,0.5,FALSE,43.9
+1167,2010,,"Colorado","Unknown","25-34 years","Female","Hispanic","Influenza and pneumonia",83,1862163,4.5,3.8,0.24,4,4.9,"",4.5,30,FALSE,3.8
+1168,2006,,"Maryland","Unknown","85+ years","Male","Hispanic","Unintentional injury",3259,1703559,191.3,191.3,1.68,188,194.6,"",191.3,90,FALSE,191.3
+1169,2014,,"Michigan","Unknown","75-84 years","Female","Hispanic","Unintentional injury",591,322331,183.4,183.4,3.77,176,190.7,"",183.4,80,FALSE,183.4
+1170,2017,,"Arizona","Unknown","85+ years","Female","Hispanic","Essential hypertension",583,1856150,31.4,31.4,0.65,30.1,32.7,"",31.4,90,FALSE,31.4
+1171,2009,,"Indiana","Unknown","35-44 years","Male","Hispanic","Nephritis",33,942546,3.5,3,0.3,2.9,4.1,"",3.5,40,FALSE,3
+1172,2006,,"New Jersey","Unknown","55-64 years","Male","Asian/Pacific Islander","Diabetes mellitus",264,576627,45.8,38.9,1.41,43,48.5,"",45.8,60,FALSE,38.9
+1173,2018,,"West Virginia","Unknown","5-14 years","Male","Hispanic","Diabetes mellitus",98,1764796,5.6,4.7,0.28,5,6.1,"",5.6,10,FALSE,4.7
+1174,2013,,"Louisiana","Unknown","85+ years","Male","Hispanic","Parkinson disease",263,836843,31.4,31.4,0.97,29.5,33.3,"",31.4,90,FALSE,31.4
+1176,2019,,"Minnesota","Unknown","5-14 years","Male","Hispanic","COVID-19",42,360475,11.7,9.9,0.9,9.9,13.4,"",11.7,10,FALSE,9.9
+1177,2013,,"Georgia","Unknown","45-54 years","Female","Hispanic","Chronic lower respiratory diseases",63,152716,41.3,35.1,2.6,36.2,46.3,"",41.3,50,FALSE,35.1
+1178,2016,,"Illinois","Unknown","15-24 years","Male","Hispanic","Cerebrovascular diseases",149,1416012,10.5,8.9,0.43,9.7,11.4,"",10.5,20,FALSE,8.9
+1179,1999,,"Oregon","Unknown","25-34 years","Male","Hispanic","Septicemia",26,895040,2.9,2.5,0.28,2.3,3.5,"",2.9,30,FALSE,2.5
+1181,2010,,"New Mexico","Unknown","75-84 years","Female","Hispanic","Nephritis",335,647063,51.8,51.8,1.41,49,54.5,"",51.8,80,FALSE,51.8
+1182,2003,,"Wisconsin","Unknown","1-4 years","Female","Hispanic","Unintentional injury",99,707383,14,11.9,0.7,12.6,15.4,"",14,2.5,FALSE,11.9
+1183,2004,,"Hawaii","Unknown","65-74 years","Male","Hispanic","Essential hypertension",395,1394347,28.3,24.1,0.71,26.9,29.7,"",28.3,70,FALSE,24.1
+1184,2011,,"Nevada","Unknown","85+ years","Male","Hispanic","Chronic lower respiratory diseases",3162,1725373,183.3,183.3,1.63,180.1,186.5,"",183.3,90,FALSE,183.3
+1185,2012,,"Idaho","Unknown","25-34 years","Male","Hispanic","Septicemia",27,1003165,2.7,2.3,0.26,2.2,3.2,"",2.7,30,FALSE,2.3
+1186,2018,,"California","Unknown","15-24 years","Female","Hispanic","Nephritis",59,1802042,3.3,2.8,0.21,2.9,3.7,"",3.3,20,FALSE,2.8
+1187,2009,,"Wisconsin","Unknown","35-44 years","Female","Hispanic","Diabetes mellitus",86,1379547,6.2,5.3,0.34,5.6,6.9,"",6.2,40,FALSE,5.3
+1188,2015,,"Utah","Unknown","25-34 years","Female","Hispanic","Chronic lower respiratory diseases",29,265806,10.9,9.3,1.01,8.9,12.9,"",10.9,30,FALSE,9.3
+1189,2003,,"Illinois","Unknown","75-84 years","Male","Asian/Pacific Islander","Intentional self-harm",502,1040425,48.2,48.2,1.08,46.1,50.4,"",48.2,80,FALSE,48.2
+1190,2007,,"Alaska","Unknown","35-44 years","Female","Hispanic","Cerebrovascular diseases",62,612137,10.1,8.6,0.64,8.9,11.4,"",10.1,40,FALSE,8.6
+1191,2017,,"Massachusetts","Unknown","25-34 years","Female","Hispanic","Essential hypertension",15,680747,2.2,1.9,0.28,1.6,2.8,"",2.2,30,FALSE,1.9
+1192,2002,,"California","Unknown","< 1 year","Male","Hispanic","Diseases of heart",953,1693698,56.3,47.8,0.91,54.5,58.1,"",56.3,0.5,FALSE,47.8
+1194,2012,,"Montana","Unknown","25-34 years","Male","Hispanic","Unintentional injury",28,215203,13,11.1,1.23,10.6,15.4,"",13,30,FALSE,11.1
+1195,2002,,"Arkansas","Unknown","55-64 years","Male","Asian/Pacific Islander","Essential hypertension",3,15232,19.7,16.7,5.69,8.6,30.8,"",19.7,60,TRUE,16.7
+1196,2020,,"Missouri","Unknown","85+ years","Female","Hispanic","Alzheimer disease",682,553590,123.2,123.2,2.36,118.6,127.8,"",123.2,90,FALSE,123.2
+1197,2000,,"Arkansas","Unknown","15-24 years","Male","Hispanic","Chronic liver disease and cirrhosis",60,1871409,3.2,2.7,0.21,2.8,3.6,"",3.2,20,FALSE,2.7
+1198,2016,,"Wyoming","Unknown","< 1 year","Male","Hispanic","Influenza and pneumonia",98,1955825,5,4.3,0.25,4.5,5.5,"",5,0.5,FALSE,4.3
+1199,2009,,"Vermont","Unknown","< 1 year","Female","Hispanic","Alzheimer disease",74,803939,9.2,7.8,0.54,8.2,10.3,"",9.2,0.5,FALSE,7.8
+1200,2004,,"Georgia","Unknown","25-34 years","Male","Hispanic","Intentional self-harm",18,459650,3.9,3.3,0.46,3,4.8,"",3.9,30,FALSE,3.3
